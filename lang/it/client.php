@@ -173,10 +173,6 @@ return [
             'tooltip' => '',
         ],
         'submit' => [
-<<<<<<< .merge_file_IcvpGk
-            'tooltip' => 'submit',
-            'icon' => 'submit',
-=======
             'label' => 'submit',
             'icon' => 'submit',
             'tooltip' => '',
@@ -185,7 +181,6 @@ return [
             'label' => 'Aggiorna da indirizzo',
             'failed_title' => 'Geocoding non riuscito',
             'success_title' => 'Coordinate aggiornate dall\'indirizzo',
->>>>>>> .merge_file_rSUHnZ
         ],
     ],
     'fields' => [
@@ -220,7 +215,6 @@ return [
             'label' => 'Distanza',
         ],
         'distance_km' => [
-<<<<<<< .merge_file_IcvpGk
             'label' => 'km',
         ],
         'last_rx_control_date' => [
@@ -237,9 +231,6 @@ return [
         ],
         'last_health_authorization_date' => [
             'label' => 'Ultima autorizzazione sanitaria',
-=======
-            'label' => 'Km',
->>>>>>> .merge_file_rSUHnZ
         ],
         'is_active' => [
             'label' => 'Attivo',
@@ -421,18 +412,6 @@ return [
         'contact' => [
             'label' => 'Contatto',
         ],
-        'last_rx_control_date' => [
-            'label' => 'Ultimo controllo RX',
-        ],
-        'last_intraoral_control_date' => [
-            'label' => 'Ultimo controllo endorale',
-        ],
-        'last_electromedical_control_date' => [
-            'label' => 'Ultimo controllo elettromedicali',
-        ],
-        'last_health_authorization_date' => [
-            'label' => 'Ultima autorizzazione sanitaria',
-        ],
         'isActive' => [
             'description' => 'isActive',
             'helper_text' => '',
@@ -557,54 +536,6 @@ return [
             'label' => 'Autorizzazione sanitaria',
         ],
     ],
-<<<<<<< .merge_file_IcvpGk
-    'messages' => [
-        'coordinates_batch_summary' => 'Elaborati :processed clienti. Coordinate aggiornate per :success.',
-        'coordinates_batch_warning' => 'Aggiornamento coordinate completato con errori',
-        'coordinates_batch_success' => 'Coordinate aggiornate con successo',
-        'coordinates_updated' => 'Coordinate aggiornate con successo',
-        'coordinates_update_failed' => 'Aggiornamento coordinate fallito',
-        'import_success' => 'Importazione completata con successo',
-        'import_failed' => 'Importazione fallita',
-    ],
-    'model' => [
-        'label' => 'Cliente',
-        'plural' => 'Clienti',
-    ],
-    'sections' => [
-        'contacts' => [
-            'heading' => 'Contatti',
-            'label' => 'Contatti',
-        ],
-        'address_info' => [
-            'label' => 'Indirizzo',
-        ],
-        'address' => [
-            'heading' => 'address',
-            'label' => 'address',
-        ],
-        'company' => [
-            'heading' => 'company',
-            'label' => 'Informazioni Azienda',
-        ],
-        'contact_info' => [
-            'label' => 'Informazioni Contatto',
-        ],
-        'additional_info' => [
-            'label' => 'Informazioni Aggiuntive',
-        ],
-        'tech_planner::client' => [
-            'sections' => [
-                'additional_info' => [
-                    'label' => [
-                        'heading' => 'tech_planner::client.sections.additional_info.label',
-                    ],
-                ],
-            ],
-        ],
-    ],
-    'label' => 'client',
-=======
     'map' => [
         'markers_shown' => 'Mostrati :count marker di clienti con coordinate',
         'aria_label' => 'Mappa dei clienti',
@@ -631,5 +562,5 @@ return [
         'viamichelin' => 'Apri in ViaMichelin',
         'missing' => 'Coordinate non disponibili. Completa l’indirizzo e usa “Aggiorna da indirizzo” nella sezione Coordinate.',
     ],
->>>>>>> .merge_file_rSUHnZ
 ];
+
