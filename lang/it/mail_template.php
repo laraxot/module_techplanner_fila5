@@ -202,11 +202,6 @@ return [
         'createAnother' => [
             'label' => 'createAnother',
             'icon' => 'createAnother',
-            'tooltip' => '',
-        ],
-        'createAnother' => [
-            'label' => 'createAnother',
-            'icon' => 'createAnother',
             'tooltip' => 'createAnother',
         ],
     ],
