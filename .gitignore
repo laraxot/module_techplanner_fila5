@@ -133,6 +133,7 @@ rector.php
 phpinsights.php
 .php-cs-fixer.php
 .php-cs-fixer.dist.php
+<<<<<<< .merge_file_8MwGVD
 <<<<<<< .merge_file_CKCvTt
 
 # screenshot di comparazione visiva (artefatti locali)
@@ -143,3 +144,8 @@ tests/coverage-*.*
 docs/archive/
 docs/screenshots/
 >>>>>>> .merge_file_FdPGNn
+=======
+tests/coverage-*.*
+docs/archive/
+docs/screenshots/
+>>>>>>> .merge_file_X9iAPF
