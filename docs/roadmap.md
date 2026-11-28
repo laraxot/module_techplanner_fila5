@@ -77,3 +77,16 @@ generici non hanno gli oggetti di conformità.
   `stories/clients-distance-sort.story.md`
 - Wiki: `wiki/entities/control.md`, `wiki/entities/client.md`,
   `wiki/concepts/competitor-landscape.md`
+
+## Governance milestone su GitHub (2026-11-28)
+
+Il backlog di prodotto viene distribuito in sei milestone di **rilascio/capability** proposte (non ancora create nel sito), oltre alle due esistenti per qualità tecnica. Ogni milestone ha almeno una issue con criteri di accettazione e gate ECC. Non introdurre scadenze prima di avere capacità/owner confermati.
+
+- **M1 — Ciclo visite e promemoria**: [#8](https://github.com/laraxot/module_techplanner_fila5/issues/8) e [#11](https://github.com/laraxot/module_techplanner_fila5/issues/11).
+- **M1.1 — Rapportino firmato e PDF**: [#9](https://github.com/laraxot/module_techplanner_fila5/issues/9).
+- **M2 — Agenda e dispatch tecnici**: [#6](https://github.com/laraxot/module_techplanner_fila5/issues/6).
+- **M2.1 — Storico asset per matricola**: [#10](https://github.com/laraxot/module_techplanner_fila5/issues/10).
+- **M2.2 — Checklist controlli versionate**: [#12](https://github.com/laraxot/module_techplanner_fila5/issues/12).
+- **M3 — KPI e reporting audit-ready**: [#7](https://github.com/laraxot/module_techplanner_fila5/issues/7).
+
+Stato effettivo e procedure: [GitHub Operations index](github-ops/00-index.md), epic [#2](https://github.com/laraxot/module_techplanner_fila5/issues/2). Le milestone oggi esistenti sono soltanto `PHPStan level 10 zero errori` e `Harness docs standardization`.
