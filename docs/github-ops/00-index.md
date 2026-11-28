@@ -4,44 +4,56 @@ type: index
 module: TechPlanner
 created: 2026-11-28
 updated: 2026-11-28
-qmd: "TechPlanner github milestone roadmap M1 M2 M3 bmad ecc second brain"
+qmd: "TechPlanner github milestone roadmap M0 M1 M2 M3 bmad ecc second brain"
 ---
 
 # Milestone e roadmap GitHub — TechPlanner
 
-Fonte di verità delle priorità: [docs/roadmap.md](../roadmap.md), epic [#2](https://github.com/laraxot/module_techplanner_fila5/issues/2); le prove tecniche restano nelle issue e nei contract owner-locali.
+Fonte di verità: [docs/roadmap.md](../roadmap.md), [milestones.md](./milestones.md), epic [#2](https://github.com/laraxot/module_techplanner_fila5/issues/2).
 
-## Stato reale verificato il 2026-11-28
+## RCA (2026-11-28)
 
-**2 milestone effettivamente presenti su GitHub, entrambe aperte:**
+Solo **2** milestone GitHub (harness + PHPStan) mentre la roadmap prodotto P1–P3 non era proiettata. Causa: modellazione “solo quality gates”, non bug piattaforma. Dettaglio: [milestones.md](./milestones.md).
 
-| Milestone esistente | Issue collegate | Gate |
+## Milestone esistenti (UI)
+
+| Milestone | Issue | Gate |
 | --- | --- | --- |
-| [PHPStan level 10 zero errori](https://github.com/laraxot/module_techplanner_fila5/milestone/2) | #3, #5 | Analisi statica e CI riproducibili |
-| [Harness docs standardization](https://github.com/laraxot/module_techplanner_fila5/milestone/1) | #4 | Copertura reale invarianti Pest |
+| [Harness docs standardization](https://github.com/laraxot/module_techplanner_fila5/milestone/1) | #4 | Contracts / Pest invariants |
+| [PHPStan level 10 zero errori](https://github.com/laraxot/module_techplanner_fila5/milestone/2) | #3, #5 | PHPStan + CI |
 
-## Sei nuove milestone proposte (ancora da creare nella UI)
+Da assorbire sotto **M0 — Quality gates always-on** quando M0 viene creato in UI.
 
-I titoli sotto sono **target di pianificazione, non milestone create**. Nessuna scadenza è stata inventata.
+## Milestone prodotto da creare (UI o REST)
 
-| Priorità | Titolo esatto | Issue target | Criterio di chiusura |
-| --- | --- | --- | --- |
-| P1 | M1 — Ciclo visite e promemoria | [#8](https://github.com/laraxot/module_techplanner_fila5/issues/8), [#11](https://github.com/laraxot/module_techplanner_fila5/issues/11) | Notifiche idempotenti, appointment state machine, test |
-| P1 | M1.1 — Rapportino firmato e PDF | [#9](https://github.com/laraxot/module_techplanner_fila5/issues/9) | Firma tracciabile, PDF e privacy verificati |
-| P2 | M2 — Agenda e dispatch tecnici | [#6](https://github.com/laraxot/module_techplanner_fila5/issues/6) | Assegnazioni senza conflitti, calendario e UX mobile |
-| P2 | M2.1 — Storico asset per matricola | [#10](https://github.com/laraxot/module_techplanner_fila5/issues/10) | Timeline cliente-device-control verificabile |
-| P2 | M2.2 — Checklist controlli versionate | [#12](https://github.com/laraxot/module_techplanner_fila5/issues/12) | Checklist per tipo con versione, allegati e test |
-| P3 | M3 — KPI e reporting audit-ready | [#7](https://github.com/laraxot/module_techplanner_fila5/issues/7) | KPI espliciti e export con autorizzazione/audit |
+Il connettore non espone `create_milestone`. Finché non esistono in UI, il conteggio resta 2.
 
-## Governance operativa
+| Title | Issue child (epic #2) | Exit |
+| --- | --- | --- |
+| M0 — Quality gates always-on | #3, #4, #5 | CI + PHPStan + contracts demonstrated |
+| M1 — Ciclo di vita visite (P1) | #13, #14, #15 | Promemoria + rapportino + appointment potenziato |
+| M2 — Pianificazione e asset (P2) | #16, #17, #18 | Dispatch + storico device + checklist |
+| M3 — Reporting e KPI (P2/P3) | #19, #20 | KPI + export audit-ready |
 
-1. Creare le sei milestone nella UI GitHub: il connettore GitHub collegato permette read/issue/write, ma **non espone il metodo create milestone**. Il browser pubblico in questa sessione non è autenticato; finché non viene creato realmente, il conteggio resta 2.
-2. Creata una milestone, assegnare le rispettive issue usando il numero milestone GitHub restituito dal sito. Non assegnare date arbitrarie o numeri inventati.
-3. Mantenere [epic #2](https://github.com/laraxot/module_techplanner_fila5/issues/2) come panoramica cross-milestone, senza spostarlo a caso in una milestone.
-4. Ogni issue deve avere acceptance criteria, story BMAD owner-local, ADR solo per trade-off durevoli, contract per Action con effetti, prove ECC Pest/PHPStan eseguite o debito dichiarato.
-5. Second Brain: indicizzare epic, roadmap e contract tramite QMD/Graphify nell'ambiente effettivo; non trattare un link o un test menzionato come prova verde.
-6. A chiusura dei gate aggiornare issue, milestone e questo indice. La sola creazione delle milestone non completa alcun requisito di prodotto.
+## Child issues create sotto epic #2
+
+- #13 M1 promemoria Notify
+- #14 M1 rapportino PDF/firma
+- #15 M1 appointment potenziato
+- #16 M2 dispatch/agenda
+- #17 M2 storico matricola
+- #18 M2 checklist controllo
+- #19 M3 KPI
+- #20 M3 export audit-ready
+
+## Governance
+
+1. Creare le 4 milestone prodotto in UI; poi assegnare le issue con il **numero reale** restituito da GitHub.
+2. Epic #2 resta panoramica cross-milestone.
+3. Ogni issue: AC + BMAD + ECC (Pest/PHPStan o debito esplicito).
+4. Confronto sano: `module_ai_fila5` ha già milestone di fase (es. M3 outreach); TechPlanner deve allinearsi a quel pattern.
+5. Projects V2: 403 integration finché lo scope `project` non è sul token utente.
 
 ## Non obiettivi
 
-Niente fatturazione/preventivi, route optimization complessa o SaaS multi-tenant in questa roadmap: sono esplicitamente esclusi da [docs/roadmap.md](../roadmap.md).
+Fatturazione, route optimization pesante, multi-tenant SaaS — esclusi da roadmap.
