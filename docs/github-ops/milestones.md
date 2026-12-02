@@ -1,8 +1,18 @@
 # GitHub milestones — TechPlanner (second brain)
 
-**Updated:** 2026-12-02  
+**Updated:** 2026-12-02 (sera)  
 **Repo:** `laraxot/module_techplanner_fila5`  
 **Quota target:** ≥ **10 milestones**; per milestone ≥ **10 issues** + ≥ **10 discussions**.
+
+## Stato reale (2026-12-02, sera)
+
+- **20 milestone** su GitHub, tutte con almeno 10 issue: le 10 canoniche qui sotto (M0–M9) più 10 create in parallelo da un
+  altro agente (M1 «Ciclo visite e promemoria», M1.1, M2, M2.1, M2.2, M3 «KPI, reporting e audit-ready», M4, M5,
+  «Harness docs standardization», «PHPStan level 10 zero errori»). Le due milestone storiche 1 e 2 sono state rinominate in M0 e M1.
+- **Discussion:** 200 testi pronti in `.github/discussions-queue/` (10 per milestone). Le pubblica l'Action
+  `publish-discussions` appena **Discussions è attivo** (Settings → Features → Discussions), poi «Run workflow».
+  Da questa sessione le impostazioni del repo non si possono cambiare.
+- Le milestone doppie per tema vanno unite quando Marco sceglie quale serie tenere.
 
 ## Hard blockers (agent / MCP)
 
