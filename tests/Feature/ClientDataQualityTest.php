@@ -3,7 +3,6 @@
 declare(strict_types=1);
 
 use Filament\Actions\Imports\Models\Import;
-use Illuminate\Database\Migrations\Migration;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Validator;
 use Modules\Geo\Filament\Forms\Components\AddressSection;
@@ -20,8 +19,15 @@ uses(TestCase::class);
  * FUN-04 (reimportare un file aggiorna invece di duplicare).
  */
 
-dataset('valid-vat', ['06363391001', 'IT06363391001', '0636 3391 001']);
-dataset('invalid-vat', ['06363391002', '0636339100', 'ABCDEFGHIJK', '']);
+dataset('valid-vat', [
+    '06363391001', 'IT06363391001', '0636 3391 001', "it\t06363391001\n",
+    // zeri iniziali: la partita IVA resta una stringa di 11 cifre
+    '00000000018', '00123456782', '99999999990',
+]);
+dataset('invalid-vat', [
+    '06363391002', '0636339100', 'ABCDEFGHIJK', '',
+    '00123456780', '123456782', '063633910010', 'FR06363391001', 'ITIT06363391001', '06363391001A',
+]);
 
 it('accepts valid Italian VAT numbers', function (string $vat): void {
     expect(ItalianVatNumberRule::isValid($vat))->toBeTrue();
@@ -33,11 +39,31 @@ it('rejects mistyped VAT numbers', function (string $vat): void {
 
 it('accepts personal and company fiscal codes, omocodia included', function (string $code): void {
     expect(ItalianFiscalCodeRule::isValid($code))->toBeTrue();
-})->with(['RSSMRA85T10A562S', 'rssmra85t10a562s', '06363391001']);
+})->with([
+    'RSSMRA85T10A562S', 'rssmra85t10a562s', 'RSS MRA 85T10 A562S', '06363391001', '00123456782',
+    // i sette livelli di omocodia (cifre sostituite da destra), ognuno col proprio carattere di controllo
+    'RSSMRA85T10A56NH', 'RSSMRA85T10A5SNT', 'RSSMRA85T10ARSNO', 'RSSMRA85T1LARSNR',
+    'RSSMRA85TMLARSNC', 'RSSMRA8RTMLARSNO', 'RSSMRAURTMLARSNL',
+]);
 
 it('rejects wrong fiscal codes', function (string $code): void {
     expect(ItalianFiscalCodeRule::isValid($code))->toBeFalse();
-})->with(['RSSMRA85T10A562T', 'RSSMRA85T10A562', '06363391002']);
+})->with([
+    'RSSMRA85T10A562T', 'RSSMRA85T10A562', 'RSSMRA85T10A562SS', '06363391002',
+    'RSSMRA85T10A56NS', // omocodia col carattere di controllo dell'originale
+    // carattere di controllo corretto per la stringa scritta: li rifiuta solo il formato
+    'RSSMRAA5T10A562A', // lettera fuori dalla tabella di omocodia al posto di una cifra
+    'RSSMRA85F10A562R', // lettera del mese inesistente
+]);
+
+it('rejects non string values even when their digits would pass', function (mixed $value): void {
+    $validator = Validator::make(
+        ['vat_number' => $value, 'tax_code' => $value],
+        ['vat_number' => [new ItalianVatNumberRule()], 'tax_code' => [new ItalianFiscalCodeRule()]],
+    );
+
+    expect($validator->errors()->keys())->toBe(['vat_number', 'tax_code']);
+})->with([99999999990, true]);
 
 it('reports an Italian message and lets empty values through', function (): void {
     app()->setLocale('it');
