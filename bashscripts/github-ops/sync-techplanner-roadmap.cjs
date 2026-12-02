@@ -217,6 +217,17 @@ async function main() {
       ms.number)).filter(x => !x.pull_request);
     coverage.push({title:track.milestone,number:ms.number,issues:assigned.length});
   }
+  // Other workflows may already own additional milestones.
+  // Verify ALL milestones in the repository, not just the ten declared tracks.
+  const currentMilestones = await pages('/repos/' + repo + '/milestones?state=all');
+  const extraMilestones = currentMilestones.filter(
+    ms => !config.tracks.some(t => t.milestone === ms.title)
+  );
+  for (const ms of extraMilestones) {
+    const assigned = (await pages('/repos/' + repo + '/issues?state=all&milestone=' +
+      ms.number)).filter(x => !x.pull_request);
+    coverage.push({title: ms.title, number: ms.number, issues: assigned.length});
+  }
   say('Copertura milestone issue:', JSON.stringify(coverage));
   if (coverage.some(x => x.issues < 10)) throw new Error('Milestones with fewer than 10 issues');
 
@@ -231,7 +242,7 @@ async function main() {
     if (!category) throw new Error('Create a non-announcement Discussion category in GitHub Settings');
     const existing = new Map();
     for (const d of discussions.existingDiscussions) {
-      const match = d.title.match(/^\[(TP-[A-Z]+-[0-9]{2})\]/);
+      const match = d.title.match(/^\[(TP-[A-Z0-9]+-[0-9]{2})\]/);
       if (match) existing.set(match[1], d);
     }
     for (const entry of topicLinks) {
@@ -253,15 +264,64 @@ async function main() {
         await delay(1100);
       }
     }
+    // For milestones created by a parallel operator, use their actual linked
+    // issues as the source for ten additional, grounded design discussions.
+    for (const ms of extraMilestones) {
+      const assigned = (await pages('/repos/' + repo + '/issues?state=all&milestone=' +
+        ms.number)).filter(x => !x.pull_request).sort((a,b) => a.number-b.number);
+      if (assigned.length < 10) throw new Error('Insufficient issues for ' + ms.title);
+      for (let index = 0; index < 10; index++) {
+        const issue = assigned[index];
+        const key = 'TP-MS' + ms.number + '-' + String(index+1).padStart(2,'0');
+        if (existing.has(key)) continue;
+        const body = [
+          '<!-- techplanner-discussion:' + key + ' -->',
+          '## Decisione da discutere',
+          'Come progettare, verificare e prioritizzare: ' + issue.title + '?',
+          '',
+          '## Problema reale',
+          (issue.body || '').slice(0, 3500),
+          '',
+          '## Alternative',
+          '1. Riutilizzare i componenti esistenti senza duplicazioni.',
+          '2. Estendere il contratto owner-local solo se i casi limite lo richiedono.',
+          '3. Rinviare fino a evidenza di utilizzo.',
+          '',
+          '## Evidenze richieste',
+          'Compatibilita Xot/Filament/nwidart, test Pest/PHPStan, audit GDPR, rollback.',
+          '',
+          'Milestone: ' + ms.html_url,
+          'Issue: ' + issue.html_url,
+          'Traccia: ' + key,
+        ].join('\n');
+        const response = await graphql(
+          'mutation($input:CreateDiscussionInput!){createDiscussion(input:$input){discussion{number url title}}}',
+          {input:{repositoryId:discussions.id, categoryId:category.id,
+            title:'['+key+'] '+issue.title, body}}
+        );
+        const created = response.createDiscussion.discussion;
+        existing.set(key, created);
+        createdDiscussions++;
+        say('Discussione milestone extra:', key, created.url);
+        await delay(1100);
+      }
+    }
     for (const track of config.tracks) {
       const n = track.topics.filter(topic => existing.has(topic.key)).length;
       if (n < 10) throw new Error('Fewer than 10 discussions for ' + track.id);
       say('Discussioni ' + track.id + ':', n);
     }
+    for (const ms of extraMilestones) {
+      const n = Array.from({length:10},(_,i) =>
+        'TP-MS'+ms.number+'-'+String(i+1).padStart(2,'0'))
+        .filter(key => existing.has(key)).length;
+      if (n < 10) throw new Error('Fewer than 10 discussions for extra milestone ' + ms.title);
+      say('Discussioni extra ' + ms.title + ':', n);
+    }
   }
 
   say('RISULTATO:', JSON.stringify({
-    milestones:milestoneByTitle.size,
+    milestones:currentMilestones.length,
     createdMilestones, createdIssues, assignedIssues,
     createdDiscussions, discussionsEnabled
   }));
