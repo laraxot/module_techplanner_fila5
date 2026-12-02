@@ -1,0 +1,36 @@
+name: TechPlanner roadmap coverage
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [dev]
+    paths:
+      - bashscripts/github-ops/**
+      - .github/workflows/techplanner-roadmap.yml
+
+concurrency:
+  group: techplanner-roadmap-dev
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  issues: write
+  discussions: write
+
+jobs:
+  provision:
+    name: Synchronize milestone, issues and discussions
+    if: github.ref == 'refs/heads/dev'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout dev
+        uses: actions/checkout@v4
+      - name: Configure Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Synchronize roadmap (idempotent)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node bashscripts/github-ops/sync-techplanner-roadmap.cjs
