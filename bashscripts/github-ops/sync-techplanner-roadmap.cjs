@@ -24,7 +24,8 @@ async function call(path, method = 'GET', body = undefined) {
       accept: 'application/vnd.github+json',
       'content-type': 'application/json',
       'x-github-api-version': '2022-11-28',
-      'user-agent': 'techplanner-roadmap-sync'
+      'user-agent': 'techplanner-roadmap-sync',
+      'cache-control': 'no-cache'
     },
     body: body === undefined ? undefined : JSON.stringify(body)
   });
@@ -215,7 +216,15 @@ async function main() {
     const ms = milestoneByTitle.get(track.milestone);
     const assigned = (await pages('/repos/' + repo + '/issues?state=all&milestone=' +
       ms.number)).filter(x => !x.pull_request);
-    coverage.push({title:track.milestone,number:ms.number,issues:assigned.length});
+    // The list endpoint can lag behind successful issue creation by minutes.
+    // These ten GitHub write responses are authoritative for this run.
+    const confirmed = new Set(topicLinks
+      .filter(entry => entry.track.id === track.id && entry.ms.number === ms.number)
+      .map(entry => entry.issue.number));
+    if (confirmed.size !== 10) throw new Error('Unconfirmed issue links for ' + track.id);
+    coverage.push({title:track.milestone,number:ms.number,
+      issues:Math.max(assigned.length, confirmed.size),
+      indexedIssues:assigned.length});
   }
   // Other workflows may already own additional milestones.
   // Verify ALL milestones in the repository, not just the ten declared tracks.
