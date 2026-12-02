@@ -1,0 +1,699 @@
+{
+  "schemaVersion": 1,
+  "repository": "laraxot/module_techplanner_fila5",
+  "branch": "dev",
+  "generatedOn": "2026-12-02",
+  "note": "Le discussions non sono assegnabili nativamente a milestone; l'associazione è tramite titolo, testo e link.",
+  "tracks": [
+    {
+      "id": "HARN",
+      "milestone": "Harness docs standardization",
+      "description": "ADR, contracts, BMAD, ECC e Second Brain owner-local",
+      "scope": "Governance degli artefatti docs/adr, docs/contracts, docs/architecture, docs/harness, docs/bmad, docs/ecc, docs/wiki",
+      "gate": "Ogni invariante cita un test Pest reale o un debito; ADR e contract con indici coerenti, verificabili in CI",
+      "topics": [
+        {
+          "key": "TP-HARN-01",
+          "task": "Copertura invarianti Pest per tutti i contratti",
+          "decision": "Come trattare invarianti non dimostrate senza dichiarare copertura inesistente?",
+          "existingIssue": 4
+        },
+        {
+          "key": "TP-HARN-02",
+          "task": "Audit ADR e decisioni di dominio",
+          "decision": "Quali decisioni meritano un ADR, e quali sono semplici convenzioni?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-HARN-03",
+          "task": "Contratti Actions per appuntamenti e controlli",
+          "decision": "Dove termina la responsabilità delle Actions e dove iniziano gli effetti Notify?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-HARN-04",
+          "task": "Indici docs e link bidirezionali",
+          "decision": "Quale indice deve essere la fonte autorevole senza duplicare contenuti?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-HARN-05",
+          "task": "Regole AGENTS.md concise e verificabili",
+          "decision": "Quali istruzioni minime vanno replicate da root ai moduli nwidart?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-HARN-06",
+          "task": "BMAD story format con scope e must_not_change",
+          "decision": "Quali approvazioni richiedono le modifiche a dati di controllo sanitario?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-HARN-07",
+          "task": "ECC evidenze riproducibili di esecuzione",
+          "decision": "Come distinguere test dichiarati, test eseguiti e prove storiche?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-HARN-08",
+          "task": "Second Brain docs/wiki con QMD Graphify",
+          "decision": "Quali entità, concetti e collegamenti conviene indicizzare nella wiki?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-HARN-09",
+          "task": "Runbook harness e rollback delle Actions",
+          "decision": "Quale procedura di rollback evita perdita di dati in migrazioni operative?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-HARN-10",
+          "task": "Verifica automatica documentazione in CI",
+          "decision": "Quali controlli markdown e crosslink hanno il miglior rapporto segnale-rumore?",
+          "existingIssue": null
+        }
+      ]
+    },
+    {
+      "id": "QLT",
+      "milestone": "PHPStan level 10 zero errori",
+      "description": "PHPStan, Pest, CI, packaging e quality gate del modulo",
+      "scope": "Quality gates per PHP 8.4, Laravel, Filament, nwidart e dipendenze condivise",
+      "gate": "PHPStan level 10 e Pest passanti su commit verificato; nessun controllo solo presunto",
+      "topics": [
+        {
+          "key": "TP-QLT-01",
+          "task": "PHPStan livello 10 su tutte le classi TechPlanner",
+          "decision": "Quali errori di tipi generici meritano refactoring e quali phpdoc?",
+          "existingIssue": 5
+        },
+        {
+          "key": "TP-QLT-02",
+          "task": "Ripristino CI Pest e PHPStan sul branch dev",
+          "decision": "CI nel repository modulo o nel monorepo base: quale è più affidabile?",
+          "existingIssue": 3
+        },
+        {
+          "key": "TP-QLT-03",
+          "task": "Test isolati per conflitti appuntamento",
+          "decision": "Quale dataset minimo prova davvero i confini semichiusi e stati terminali?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-QLT-04",
+          "task": "Test autorizzazione Filament Resources",
+          "decision": "Quale matrice di ruoli deve bloccare CRUD, export e bulk action?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-QLT-05",
+          "task": "Factory e seeder non produttivi attendibili",
+          "decision": "Come generare scenari sanitari plausibili senza dati personali reali?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-QLT-06",
+          "task": "Audit regressioni migration controls",
+          "decision": "Quale strategia di upgrade schema evita migrate:fresh e perdita storici?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-QLT-07",
+          "task": "Analisi statica di moduli e dipendenze",
+          "decision": "Come riconoscere regressioni dovute a cambi Xot, Notify, Geo e User?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-QLT-08",
+          "task": "Controlli package composer e installazione testbench",
+          "decision": "Quali pacchetti sono richiesti, opzionali o erroneamente dichiarati?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-QLT-09",
+          "task": "Baseline performance su query critiche",
+          "decision": "Quali soglie N+1 e tempi massimi hanno valore operativo?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-QLT-10",
+          "task": "Gating di pull request e release candidate",
+          "decision": "Quali evidenze minime rendono un rilascio approvabile?",
+          "existingIssue": null
+        }
+      ]
+    },
+    {
+      "id": "VIS",
+      "milestone": "M1 — Ciclo visite e promemoria",
+      "description": "Appuntamenti, esito, rinnovi, promemoria e customer journey",
+      "scope": "Dalla pianificazione visita alla chiusura esito, notifiche e storico per cliente",
+      "gate": "Stati coerenti, notifiche idempotenti, conflitti evitati, test di fuso e autorizzazioni",
+      "topics": [
+        {
+          "key": "TP-VIS-01",
+          "task": "Promemoria appuntamenti via Notify con deduplica",
+          "decision": "Quanti promemoria e su quali canali sono accettabili per un cliente sanitario?",
+          "existingIssue": 8
+        },
+        {
+          "key": "TP-VIS-02",
+          "task": "Stati ed esiti appuntamento collegati a controls",
+          "decision": "Quali transizioni devono essere reversibili e come conservarne l'audit?",
+          "existingIssue": 11
+        },
+        {
+          "key": "TP-VIS-03",
+          "task": "Conferma e riprogrammazione appuntamento cliente",
+          "decision": "Chi può riprogrammare e quando occorre avvisare il tecnico?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-VIS-04",
+          "task": "Conflitti d'agenda con intervalli semichiusi",
+          "decision": "Un cambio durata può invalidare prenotazioni adiacenti?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-VIS-05",
+          "task": "Gestione appuntamenti annullati e no-show",
+          "decision": "Come distinguere annullamento, mancata presenza e rinvio nel reporting?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-VIS-06",
+          "task": "Note tecniche strutturate sulla visita",
+          "decision": "Quali campi tecnici servono senza rendere il form ingestibile su mobile?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-VIS-07",
+          "task": "Storico visite completo per cliente",
+          "decision": "Come mantenere timeline cronologica senza mostrare dati non autorizzati?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-VIS-08",
+          "task": "Promemoria pre-scadenza per visite periodiche",
+          "decision": "Quando è opportuno trasformare una scadenza controllo in visita pianificata?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-VIS-09",
+          "task": "Integrazione visite e comunicazioni cliente",
+          "decision": "Quali messaggi vanno in Notify e quali richiedono PEC o conferma manuale?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-VIS-10",
+          "task": "Verifica mobile e accessibilità del calendario visita",
+          "decision": "Come operare con rete scarsa e schermi piccoli senza introdurre perdita dati?",
+          "existingIssue": null
+        }
+      ]
+    },
+    {
+      "id": "RPT",
+      "milestone": "M1.1 — Rapportini firmati e PDF",
+      "description": "Rapporti di intervento, firme, allegati e archiviazione",
+      "scope": "Rapportini probatori e consultabili, con firma, versionamento e privacy",
+      "gate": "PDF riproducibili, firma tracciata, ACL e retention collaudate",
+      "topics": [
+        {
+          "key": "TP-RPT-01",
+          "task": "Rapportino intervento con firma cliente e PDF",
+          "decision": "Firma grafometrica semplice o conferma elettronica: quali prove documentali servono?",
+          "existingIssue": 9
+        },
+        {
+          "key": "TP-RPT-02",
+          "task": "Modelli rapportino per tipi di controllo",
+          "decision": "Conviene un template comune con sezioni o modelli diversi per RX ed elettromedicali?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-RPT-03",
+          "task": "Allegati fotografici e documenti prova",
+          "decision": "Quali immagini possono essere conservate senza eccedere la minimizzazione dati?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-RPT-04",
+          "task": "Versionamento documenti dopo correzioni",
+          "decision": "Si deve generare nuova revisione o modificare PDF originale?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-RPT-05",
+          "task": "Firma tecnico e controfirma cliente",
+          "decision": "Quale sequenza di firme evita documenti incompleti?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-RPT-06",
+          "task": "Download protetto e condivisione rapportini",
+          "decision": "Come condividere con il referente senza URL pubblici permanenti?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-RPT-07",
+          "task": "Numerazione e identificazione univoca rapportini",
+          "decision": "È utile un numero progressivo globale o per cliente/anno?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-RPT-08",
+          "task": "Generazione asincrona PDF e gestione retry",
+          "decision": "Come evitare PDF duplicati e garantire idempotenza delle code?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-RPT-09",
+          "task": "Conservazione, eliminazione e audit accessi",
+          "decision": "Come definire retention differenziate per rapporti e allegati?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-RPT-10",
+          "task": "Test render PDF e verifica dati mancanti",
+          "decision": "Quali snapshot e controlli evidenziano PDF formalmente validi ma incompleti?",
+          "existingIssue": null
+        }
+      ]
+    },
+    {
+      "id": "DSP",
+      "milestone": "M2 — Agenda e dispatch tecnici",
+      "description": "Pianificazione risorse, disponibilità e geografia delle visite",
+      "scope": "Distribuzione interventi tra tecnici, disponibilità, aree e stati operativi",
+      "gate": "Nessun doppio-booking silenzioso, assignee coerente e calendario usabile",
+      "topics": [
+        {
+          "key": "TP-DSP-01",
+          "task": "Agenda e dispatch per tecnico con assegnazione",
+          "decision": "Calendario a giorni o board per tecnici: quale risolve prima il lavoro reale?",
+          "existingIssue": 6
+        },
+        {
+          "key": "TP-DSP-02",
+          "task": "Disponibilità oraria e blocchi di assenza",
+          "decision": "Come distinguere ferie, malattia, formazione e slot già prenotati?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-DSP-03",
+          "task": "Cambio tecnico con storico assegnazioni",
+          "decision": "Chi va avvisato quando un intervento cambia assegnatario?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-DSP-04",
+          "task": "Vista giornaliera con filtri e priorità",
+          "decision": "Quale set minimo di filtri permette al coordinatore di agire in pochi tocchi?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-DSP-05",
+          "task": "Gestione spostamenti con buffer tra visite",
+          "decision": "Quanto buffer tra appuntamenti è configurabile senza routing complesso?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-DSP-06",
+          "task": "Dashboard operativo appuntamenti scoperti",
+          "decision": "Come evidenziare interventi senza tecnico, in ritardo o con conflitto?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-DSP-07",
+          "task": "Azioni bulk per riassegnazione interventi",
+          "decision": "Quali cambi massivi sono sicuri e quali richiedono conferma individuale?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-DSP-08",
+          "task": "Notifiche tecnici su variazione programma",
+          "decision": "Quando un cambio agenda deve notificare e quando è rumore?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-DSP-09",
+          "task": "Drag and drop calendario con controllo collisioni",
+          "decision": "Lo spostamento grafico deve essere ottimistico o confermato dal server?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-DSP-10",
+          "task": "Test concorrenza nella pianificazione",
+          "decision": "Quali race condition possono creare due assegnazioni contemporanee?",
+          "existingIssue": null
+        }
+      ]
+    },
+    {
+      "id": "AST",
+      "milestone": "M2.1 — Storico asset per matricola",
+      "description": "Registry apparecchi, controlli periodici e verifica seriali",
+      "scope": "Ciclo di vita Device/Machine e relazione con Client, Control e Appointment",
+      "gate": "Timeline affidabile e nessuna associazione dispositivo-cliente errata",
+      "topics": [
+        {
+          "key": "TP-AST-01",
+          "task": "Storico controlli per matricola e cliente",
+          "decision": "Una matricola duplicata fra produttori è un conflitto o una combinazione valida?",
+          "existingIssue": 10
+        },
+        {
+          "key": "TP-AST-02",
+          "task": "Anagrafica apparecchi con stato del ciclo di vita",
+          "decision": "Quali stati descrivono installato, fuori servizio, ceduto e dismesso?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-AST-03",
+          "task": "Importazione dispositivi preesistenti",
+          "decision": "Come riconciliare dati legacy senza duplicare controlli?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-AST-04",
+          "task": "Storico proprietà e trasferimenti tra clienti",
+          "decision": "Come preservare il precedente proprietario senza esporre dati indebiti?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-AST-05",
+          "task": "Collegamento device-control-appointment",
+          "decision": "La verifica appartiene al dispositivo, alla visita o a entrambi?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-AST-06",
+          "task": "Scadenze garanzia e manutenzione dispositivo",
+          "decision": "Quali intervalli sono contrattuali e quali sono stabiliti per singolo asset?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-AST-07",
+          "task": "Ricerca rapida seriale e QR inventario",
+          "decision": "Un QR è utile per apparecchiatura tecnica o crea costi non necessari?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-AST-08",
+          "task": "Allegati manuali, certificati e fotografie asset",
+          "decision": "Quali documenti devono avere versioni, scadenze e permessi?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-AST-09",
+          "task": "Deduplica e fusione record apparecchi",
+          "decision": "Quando una fusione è consentita senza perdere provenienza e audit?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-AST-10",
+          "task": "Audit integrity e test relazioni asset",
+          "decision": "Quali vincoli DB bloccano ownership errata e orfani?",
+          "existingIssue": null
+        }
+      ]
+    },
+    {
+      "id": "CTRL",
+      "milestone": "M2.2 — Controlli, checklist e scadenze",
+      "description": "Controlli RX, elettromedicali, intraorali e autorizzazioni",
+      "scope": "Controlli unificati tramite Parental, checklist per tipo e scadenze reali",
+      "gate": "Invarianti normative validate da esperti, prossime date e documenti riproducibili",
+      "topics": [
+        {
+          "key": "TP-CTRL-01",
+          "task": "Checklist versionate per tipologie di controllo",
+          "decision": "Schema JSON flessibile o campi tipizzati per misure sensibili?",
+          "existingIssue": 12
+        },
+        {
+          "key": "TP-CTRL-02",
+          "task": "Scadenze controllo e regole per tipologia",
+          "decision": "Quale fonte regola cadenze senza assumere dodici mesi per ogni caso?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-CTRL-03",
+          "task": "Validazione risultati e misure dei controlli RX",
+          "decision": "Come distinguere dato misurato e giudizio di conformità firmato da tecnico?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-CTRL-04",
+          "task": "Checklist verifiche elettromedicali",
+          "decision": "Quali parametri e riferimenti tecnici richiedono unità e tolleranze versionate?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-CTRL-05",
+          "task": "Controlli intraorali e ricorrenze specifiche",
+          "decision": "Quale classificazione consente differenze tra installazioni e apparecchi?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-CTRL-06",
+          "task": "Autorizzazioni sanitarie e documenti scadenza",
+          "decision": "Come tracciare rinnovi, enti emittenti e date senza falsa conformità?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-CTRL-07",
+          "task": "Vista controlli imminenti e scaduti",
+          "decision": "Quali colori e stati sono comprensibili e accessibili?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-CTRL-08",
+          "task": "Promemoria controlli al cliente e all'ufficio",
+          "decision": "Chi riceve il digest e come prevenire invii ripetuti o fuori orario?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-CTRL-09",
+          "task": "Storico rettifiche e risultati controlli",
+          "decision": "Come rendere immutabile la prova originale e registrare la correzione?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-CTRL-10",
+          "task": "Filtri salvati per controllo assente o scaduto",
+          "decision": "Quali viste operative servono realmente al personale di controllo?",
+          "existingIssue": null
+        }
+      ]
+    },
+    {
+      "id": "KPI",
+      "milestone": "M3 — KPI, reporting e audit-ready",
+      "description": "Dashboard, export, indicatori e audit operativi",
+      "scope": "Visibilità misurabile su visite, ritardi, controlli e produttività",
+      "gate": "KPI con formule documentate, output verificabile e accessi tracciati",
+      "topics": [
+        {
+          "key": "TP-KPI-01",
+          "task": "KPI produttività tecnica ed export audit",
+          "decision": "Come rappresentare produttività senza premiare visite incomplete?",
+          "existingIssue": 7
+        },
+        {
+          "key": "TP-KPI-02",
+          "task": "Metriche controlli scaduti per cliente",
+          "decision": "Qual è il denominatore per confrontare clienti con parchi differenti?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-KPI-03",
+          "task": "Tempo tra scadenza e visita effettiva",
+          "decision": "Usare media, mediana o percentili per ritardi operativi?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-KPI-04",
+          "task": "Dashboard filtri periodi e tipologie",
+          "decision": "Quali grafici servono in produzione rispetto a semplici tabelle?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-KPI-05",
+          "task": "Export CSV sicuro e normalizzato",
+          "decision": "Come prevenire CSV injection e perdita di formattazione delle date?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-KPI-06",
+          "task": "Report PDF cliente per audit interno",
+          "decision": "Quali sezioni servono per dimostrare la catena dei controlli eseguiti?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-KPI-07",
+          "task": "Tracciabilità fonti per ogni indicatore",
+          "decision": "Come spiegare quali record hanno prodotto un valore KPI?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-KPI-08",
+          "task": "Report schedulato per referente interno",
+          "decision": "Quale periodicità è utile senza disseminare dati personali via email?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-KPI-09",
+          "task": "Comparazione periodi e indicatori di trend",
+          "decision": "Come evitare confronti falsati da nuovi clienti o asset migrati?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-KPI-10",
+          "task": "Test numerici e autorizzazioni reporting",
+          "decision": "Quali fixture coprono edge case e permessi di accesso per export massivo?",
+          "existingIssue": null
+        }
+      ]
+    },
+    {
+      "id": "GEO",
+      "milestone": "M4 — Clienti, geografia e comunicazioni",
+      "description": "CRM tecnico, indirizzi, prossimità, anagrafiche e contatti",
+      "scope": "Gestione Client e UX di tecnici/ufficio, coordinate, recapiti e comunicazioni",
+      "gate": "Anagrafiche corrette, geocoding sicuro, filtri di distanza e privacy",
+      "topics": [
+        {
+          "key": "TP-GEO-01",
+          "task": "Audit anagrafica clienti e dati obbligatori",
+          "decision": "Quali informazioni sono davvero necessarie per un nuovo studio sanitario?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-GEO-02",
+          "task": "Deduplicazione clienti per identificativi",
+          "decision": "Quando partita IVA e sede operativa identificano soggetti distinti?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-GEO-03",
+          "task": "Geocoding controllato senza perdita dati",
+          "decision": "Cosa fare quando coordinate e indirizzo normalizzato non coincidono?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-GEO-04",
+          "task": "Ordinamento clienti per distanza da origine",
+          "decision": "Distanza in linea d'aria o strada: quando basta il primo modello?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-GEO-05",
+          "task": "Mappa interventi con marker e filtri",
+          "decision": "Quali informazioni possono apparire in popup senza violare la privacy?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-GEO-06",
+          "task": "Gestione più sedi e referenti per cliente",
+          "decision": "Modello singolo cliente con sedi o entità distinte collegate?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-GEO-07",
+          "task": "Storico contatti email PEC telefono WhatsApp",
+          "decision": "Quali recapiti sono verificati e quali richiedono consenso per notifiche?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-GEO-08",
+          "task": "Azioni massive su coordinate e notifiche",
+          "decision": "Come aggiungere dry-run, audit e limiti alle bulk action?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-GEO-09",
+          "task": "Ricerca clienti per area, stato e prossimità",
+          "decision": "Quali indici DB servono per evitare liste lente a migliaia di record?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-GEO-10",
+          "task": "Test mobile di anagrafiche e mappe",
+          "decision": "Come misurare usabilità e accessibilità su dispositivi reali?",
+          "existingIssue": null
+        }
+      ]
+    },
+    {
+      "id": "GOV",
+      "milestone": "M5 — Sicurezza, GDPR, manuali e produzione",
+      "description": "Privacy, accessi, documentazione utenti, seeders e rilascio",
+      "scope": "Prontezza operativa, sicurezza, compliance dati e manualistica con screenshot reali",
+      "gate": "RBAC verificato, retention esplicita, backup e ripristino provati, manuali con prove runtime",
+      "topics": [
+        {
+          "key": "TP-GOV-01",
+          "task": "Abilitazione e governance GitHub Discussions",
+          "decision": "Quali categorie e regole di moderazione facilitano decisioni senza duplicare issue?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-GOV-02",
+          "task": "Matrice ruoli e permessi per risorse sensibili",
+          "decision": "Quale separazione serve tra admin, coordinatore, tecnico e cliente?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-GOV-03",
+          "task": "GDPR retention contatti e allegati",
+          "decision": "Quali categorie dati hanno finalità, accesso e conservazione dichiarati?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-GOV-04",
+          "task": "Audit accessi e modifiche ai controlli",
+          "decision": "Quali operazioni devono generare log non modificabile dagli operatori?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-GOV-05",
+          "task": "Backup database e restore verificabile",
+          "decision": "Come dimostrare che un backup è ripristinabile senza toccare produzione?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-GOV-06",
+          "task": "Manuale amministratore con screenshot reali",
+          "decision": "Quali percorsi amministrativi devono essere dimostrati su dati seedati?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-GOV-07",
+          "task": "Manuale tecnico con screenshot reali",
+          "decision": "Quali flussi end-to-end riprodurre da mobile senza mockup?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-GOV-08",
+          "task": "Manuale referente cliente con screenshot reali",
+          "decision": "Quali funzioni cliente sono realmente disponibili e autorizzate?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-GOV-09",
+          "task": "Factories seeders e dataset demo non sensibile",
+          "decision": "Quali scenari rappresentativi servono senza copiare clienti reali?",
+          "existingIssue": null
+        },
+        {
+          "key": "TP-GOV-10",
+          "task": "Checklist go-live, incident response e rollback",
+          "decision": "Chi autorizza release e come si torna indietro dopo una regressione?",
+          "existingIssue": null
+        }
+      ]
+    }
+  ]
+}
