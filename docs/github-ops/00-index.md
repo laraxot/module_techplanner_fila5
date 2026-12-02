@@ -1,59 +1,68 @@
 ---
-title: "GitHub operations — TechPlanner milestone board"
+title: "GitHub operations — TechPlanner roadmap e milestone"
 type: index
 module: TechPlanner
 created: 2026-11-28
-updated: 2026-11-28
-qmd: "TechPlanner github milestone roadmap M0 M1 M2 M3 bmad ecc second brain"
+updated: 2026-12-02
+qmd: "TechPlanner github roadmap milestone issues discussions governance bmad ecc"
 ---
 
-# Milestone e roadmap GitHub — TechPlanner
+# GitHub Operations: roadmap TechPlanner
 
-Fonte di verità: [docs/roadmap.md](../roadmap.md), [milestones.md](./milestones.md), epic [#2](https://github.com/laraxot/module_techplanner_fila5/issues/2).
+Fonte del dominio: [docs/roadmap.md](../roadmap.md) · [Epic #2](https://github.com/laraxot/module_techplanner_fila5/issues/2).
 
-## RCA (2026-11-28)
+## Diagnosi storica
 
-Solo **2** milestone GitHub (harness + PHPStan) mentre la roadmap prodotto P1–P3 non era proiettata. Causa: modellazione “solo quality gates”, non bug piattaforma. Dettaglio: [milestones.md](./milestones.md).
+Al 28 novembre 2026 esistevano soltanto due milestone, entrambe tecniche (harness e PHPStan).
+Il backlog prodotto era contenuto nelle issue #6–#20 ma non coordinato con milestone di rilascio.
+Questo è un problema di governance e pianificazione, non un difetto di GitHub.
 
-## Milestone esistenti (UI)
+## Obiettivo vincolante 10 × 10 × 10
 
-| Milestone | Issue | Gate |
+- **Almeno 10 milestone**.
+- **Almeno 10 issue** collegate con campo GitHub Milestone a ciascuna.
+- **Almeno 10 GitHub Discussions** riferite a ciascuna milestone tramite chiave `[TP-...]`, link alla milestone e link alla issue.
+- **Non è possibile assegnare nativamente una Discussion al campo Milestone**: il collegamento è semantico e documentale, non una proprietà GitHub.
+
+La fonte dichiarativa delle 100 coppie issue/decisione è
+[bashscripts/github-ops/techplanner-roadmap.json](../../bashscripts/github-ops/techplanner-roadmap.json).
+Il provisioning ripetibile è nello
+[script](../../bashscripts/github-ops/sync-techplanner-roadmap.cjs) e nel
+[workflow GitHub Actions](../../.github/workflows/techplanner-roadmap.yml).
+
+| Codice | Milestone GitHub | Numero obiettivo |
 | --- | --- | --- |
-| [Harness docs standardization](https://github.com/laraxot/module_techplanner_fila5/milestone/1) | #4 | Contracts / Pest invariants |
-| [PHPStan level 10 zero errori](https://github.com/laraxot/module_techplanner_fila5/milestone/2) | #3, #5 | PHPStan + CI |
+| HARN | [Harness docs standardization](https://github.com/laraxot/module_techplanner_fila5/milestone/1) | ≥10 issue, ≥10 discussions |
+| QLT | [PHPStan level 10 zero errori](https://github.com/laraxot/module_techplanner_fila5/milestone/2) | ≥10 issue, ≥10 discussions |
+| VIS | M1 — Ciclo visite e promemoria | ≥10 issue, ≥10 discussions |
+| RPT | M1.1 — Rapportini firmati e PDF | ≥10 issue, ≥10 discussions |
+| DSP | M2 — Agenda e dispatch tecnici | ≥10 issue, ≥10 discussions |
+| AST | M2.1 — Storico asset per matricola | ≥10 issue, ≥10 discussions |
+| CTRL | M2.2 — Controlli, checklist e scadenze | ≥10 issue, ≥10 discussions |
+| KPI | M3 — KPI, reporting e audit-ready | ≥10 issue, ≥10 discussions |
+| GEO | M4 — Clienti, geografia e comunicazioni | ≥10 issue, ≥10 discussions |
+| GOV | M5 — Sicurezza, GDPR, manuali e produzione | ≥10 issue, ≥10 discussions |
 
-Da assorbire sotto **M0 — Quality gates always-on** quando M0 viene creato in UI.
+Le prime due sono milestone preesistenti; le altre otto sono create dal workflow solo dopo conferma API. Nessuna scadenza fittizia.
 
-## Milestone prodotto da creare (UI o REST)
+## Blocchi e verifica
 
-Il connettore non espone `create_milestone`. Finché non esistono in UI, il conteggio resta 2.
+**Discussions risulta disattivata nelle impostazioni del repository al 2 dicembre 2026.**
+Occorre attivarla da Settings > General > Features > Discussions e assicurare una categoria General/Ideas.
+È un prerequisito amministrativo; il connettore GitHub non espone l'aggiornamento delle impostazioni.
 
-| Title | Issue child (epic #2) | Exit |
-| --- | --- | --- |
-| M0 — Quality gates always-on | #3, #4, #5 | CI + PHPStan + contracts demonstrated |
-| M1 — Ciclo di vita visite (P1) | #13, #14, #15 | Promemoria + rapportino + appointment potenziato |
-| M2 — Pianificazione e asset (P2) | #16, #17, #18 | Dispatch + storico device + checklist |
-| M3 — Reporting e KPI (P2/P3) | #19, #20 | KPI + export audit-ready |
+Il job con permessi `issues: write`, `discussions: write` e `contents: read`
+verifica i numeri reali, riutilizza le issue selezionate e crea soltanto quelle mancanti.
+Quando le Discussions non sono attive, provisiona le issue/milestone e poi termina con errore chiaro;
+non riporta il target 10×10×10 come raggiunto.
 
-## Child issues create sotto epic #2
+[Apri GitHub Actions](https://github.com/laraxot/module_techplanner_fila5/actions/workflows/techplanner-roadmap.yml) ·
+[Manuale di esercizio](../../bashscripts/docs/techplanner-roadmap-sync.md) ·
+[Milestone](https://github.com/laraxot/module_techplanner_fila5/milestones) ·
+[Discussions](https://github.com/laraxot/module_techplanner_fila5/discussions).
 
-- #13 M1 promemoria Notify
-- #14 M1 rapportino PDF/firma
-- #15 M1 appointment potenziato
-- #16 M2 dispatch/agenda
-- #17 M2 storico matricola
-- #18 M2 checklist controllo
-- #19 M3 KPI
-- #20 M3 export audit-ready
+## Backlog preesistente e non obiettivi
 
-## Governance
-
-1. Creare le 4 milestone prodotto in UI; poi assegnare le issue con il **numero reale** restituito da GitHub.
-2. Epic #2 resta panoramica cross-milestone.
-3. Ogni issue: AC + BMAD + ECC (Pest/PHPStan o debito esplicito).
-4. Confronto sano: `module_ai_fila5` ha già milestone di fase (es. M3 outreach); TechPlanner deve allinearsi a quel pattern.
-5. Projects V2: 403 integration finché lo scope `project` non è sul token utente.
-
-## Non obiettivi
-
-Fatturazione, route optimization pesante, multi-tenant SaaS — esclusi da roadmap.
+L'epic #2 e le issue #6–#20 restano consultabili per storico; contenuti funzionalmente simili
+non vanno considerati progressi duplicati. I nuovi item hanno chiave stabile e requisiti verificabili.
+Niente fatturazione, route optimization complessa o multi-tenant SaaS senza nuova decisione esplicita.
