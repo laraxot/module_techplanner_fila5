@@ -36,21 +36,21 @@
                             "title": "Autorizzazioni Sanitarie",
                             "description": "Supporto completo per ottenere e mantenere le autorizzazioni sanitarie necessarie per studi dentistici e cliniche veterinarie con apparecchiature radiologiche.",
                             "icon": "heroicon-o-shield-check",
-                            "url": "{{ route('container0.index',['container0'=>'services']) }}",
+                            "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'documentazione']) }}",
                             "cta": "Scopri di più"
                         },
                         {
-                            "title": "Controllo Apparecchi RX ed Elettromedicali",
+                            "title": "Controllo apparecchiature radiografiche ed elettromedicali",
                             "description": "Verifiche periodiche di sicurezza e funzionalità su apparecchiature radiologiche (RX, OPT, CBCT) e dispositivi elettromedicali (IEC 62353).",
                             "icon": "heroicon-o-wrench-screwdriver",
-                            "url": "{{ route('container0.index',['container0'=>'services']) }}",
+                            "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'controllo-apparecchiature-radiografiche']) }}",
                             "cta": "Scopri di più"
                         },
                         {
                             "title": "Documenti di Valutazione del Rischio",
                             "description": "Redazione e aggiornamento di tutti i documenti obbligatori: DVR, relazioni tecniche, nomine degli esperti di radioprotezione e registri di controllo.",
                             "icon": "heroicon-o-clipboard-document",
-                            "url": "{{ route('container0.index',['container0'=>'services']) }}",
+                            "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'documentazione']) }}",
                             "cta": "Scopri di più"
                         }
                     ]

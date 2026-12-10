@@ -29,19 +29,19 @@
                             "title": "Autorizzazioni Sanitarie",
                             "description": "Assistenza completa per l'ottenimento e il rinnovo delle autorizzazioni sanitarie per studi dentistici e cliniche veterinarie con apparecchiature radiologiche.",
                             "image": "/images/stock/unsplash-1450101499163-c8848c66ca85-600x400.jpg",
-                            "url": "{{ route('container0.index',['container0'=>'contacts']) }}"
+                            "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'documentazione']) }}"
                         },
                         {
-                            "title": "Controllo Apparecchi RX ed Elettromedicali",
+                            "title": "Controllo apparecchiature radiografiche ed elettromedicali",
                             "description": "Verifiche periodiche di sicurezza su apparecchiature radiologiche (RX endorale, OPT, CBCT) e dispositivi elettromedicali secondo IEC 62353.",
                             "image": "/images/stock/unsplash-1576091160550-2173dba999ef-600x400.jpg",
-                            "url": "{{ route('container0.index',['container0'=>'contacts']) }}"
+                            "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'controllo-apparecchiature-radiografiche']) }}"
                         },
                         {
                             "title": "Documenti di Valutazione del Rischio",
                             "description": "Redazione di DVR, relazioni tecniche, nomine degli esperti di radioprotezione e tutta la documentazione obbligatoria per la conformità normativa.",
                             "image": "/images/stock/unsplash-1584515933487-779824d29309-600x400.jpg",
-                            "url": "{{ route('container0.index',['container0'=>'contacts']) }}"
+                            "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'documentazione']) }}"
                         }
                     ]
                 }

@@ -44,10 +44,10 @@
                             "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'radioprotezione']) }}"
                         },
                         {
-                            "title": "Verifiche di Costanza",
+                            "title": "Controllo delle apparecchiature radiografiche",
                             "description": "Controlli periodici sulla qualità dei fasci radiogeni e sulla funzionalità dei dispositivi di sicurezza.",
                             "icon": "heroicon-o-device-phone-mobile",
-                            "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'radioprotezione']) }}"
+                            "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'controllo-apparecchiature-radiografiche']) }}"
                         },
                         {
                             "title": "Relazioni Tecniche",
@@ -63,7 +63,7 @@
                 "slug": "service-details-seo",
                 "data": {
                     "view": "pub_theme::components.blocks.content.simple",
-                    "content": "<h2>Cosa prevede il D.Lgs 101/2020 per lo studio</h2>\n<p>Chi utilizza apparecchi radiologici – RX endorali, ortopantomografi (OPT), CBCT, apparecchi radiologici veterinari – rientra nel D.Lgs 101/2020, che recepisce la direttiva 2013/59/Euratom. Sottana Service segue studi dentistici e cliniche veterinarie a Mogliano Veneto, Treviso, Venezia, Padova e in tutto il Veneto.</p>\n<h3>Gli adempimenti principali</h3>\n<ul>\n<li><strong>Esperto di radioprotezione</strong>: sorveglianza fisica con verifiche almeno annuali (art. 130).</li>\n<li><strong>Controlli di qualità</strong> sulle apparecchiature radiologiche: prove di accettazione all'installazione e prove periodiche, di norma annuali dopo le modifiche del D.Lgs 203/2022.</li>\n<li><strong>Formazione</strong> in radioprotezione del personale, da ripetere almeno ogni cinque anni.</li>\n<li><strong>Documentazione</strong>: relazioni tecniche, registri dei controlli e comunicazioni agli enti di vigilanza.</li>\n</ul>\n<h3>Come lavoriamo</h3>\n<ol>\n<li>Sopralluogo nello studio e censimento delle apparecchiature.</li>\n<li>Piano delle verifiche e scadenzario condiviso.</li>\n<li>Verifiche con strumentazione tarata e relazione tecnica.</li>\n<li>Promemoria prima di ogni scadenza, così lo studio non resta mai scoperto.</li>\n</ol>\n<p>Le stesse visite possono comprendere le <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'elettromedicali']) }}\">verifiche elettromedicali</a> degli altri apparecchi e la gestione delle <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'documentazione']) }}\">autorizzazioni sanitarie e documentazione</a>. <a href=\"{{ route('container0.index',['container0'=>'contacts']) }}\">Contattaci</a> per un sopralluogo.</p>"
+                    "content": "<h2>Cosa prevede il D.Lgs 101/2020 per lo studio</h2>\n<p>Chi utilizza apparecchi radiologici – RX endorali, ortopantomografi (OPT), CBCT, apparecchi radiologici veterinari – rientra nel D.Lgs 101/2020, che recepisce la direttiva 2013/59/Euratom. Sottana Service segue studi dentistici e cliniche veterinarie a Mogliano Veneto, Treviso, Venezia, Padova e in tutto il Veneto.</p>\n<h3>Gli adempimenti principali</h3>\n<ul>\n<li><strong>Esperto di radioprotezione</strong>: sorveglianza fisica con verifiche almeno annuali (art. 130).</li>\n<li><strong>Controlli di qualità</strong> sulle apparecchiature radiologiche (vedi <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'controllo-apparecchiature-radiografiche']) }}\">controllo apparecchiature radiografiche</a>): prove di accettazione all'installazione e prove periodiche, di norma annuali dopo le modifiche del D.Lgs 203/2022.</li>\n<li><strong>Formazione</strong> in radioprotezione del personale, da ripetere almeno ogni cinque anni.</li>\n<li><strong>Documentazione</strong>: relazioni tecniche, registri dei controlli e comunicazioni agli enti di vigilanza.</li>\n</ul>\n<h3>Come lavoriamo</h3>\n<ol>\n<li>Sopralluogo nello studio e censimento delle apparecchiature.</li>\n<li>Piano delle verifiche e scadenzario condiviso.</li>\n<li>Verifiche con strumentazione tarata e relazione tecnica.</li>\n<li>Promemoria prima di ogni scadenza, così lo studio non resta mai scoperto.</li>\n</ol>\n<p>Le stesse visite possono comprendere le <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'elettromedicali']) }}\">verifiche elettromedicali</a> degli altri apparecchi e la gestione delle <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'documentazione']) }}\">autorizzazioni sanitarie e documentazione</a>. <a href=\"{{ route('container0.index',['container0'=>'contacts']) }}\">Contattaci</a> per un sopralluogo.</p>"
                 }
             },
             {
@@ -127,5 +127,5 @@
             }
         ]
     },
-    "updated_at": "2026-11-19T00:00:00.000000Z"
+    "updated_at": "2026-12-04T00:00:00.000000Z"
 }

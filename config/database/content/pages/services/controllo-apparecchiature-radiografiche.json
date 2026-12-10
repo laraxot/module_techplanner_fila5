@@ -1,0 +1,132 @@
+{
+    "id": "controllo-apparecchiature-radiografiche",
+    "title": {
+        "it": "Controllo apparecchiature radiografiche in Veneto",
+        "en": "X-ray equipment checks in Veneto"
+    },
+    "slug": "controllo-apparecchiature-radiografiche",
+    "content_blocks": {
+        "it": [
+            {
+                "type": "hero",
+                "slug": "service-hero",
+                "data": {
+                    "view": "pub_theme::components.blocks.hero.internal",
+                    "title": "Controllo apparecchiature radiografiche in Veneto",
+                    "subtitle": "Controlli di qualità e verifiche di radioprotezione su RX endorali, ortopantomografi e CBCT per studi dentistici e veterinari a Treviso, Venezia e Padova.",
+                    "image": "/images/hero-bg-2000.jpg"
+                }
+            },
+            {
+                "type": "content-section",
+                "slug": "service-overview",
+                "data": {
+                    "view": "pub_theme::components.blocks.content.split",
+                    "title": "Apparecchi RX controllati, studio in regola",
+                    "content": "<p class='text-lg leading-relaxed text-gray-700'>Ogni apparecchiatura radiografica dello studio deve essere controllata prima del primo utilizzo e poi a intervalli regolari, come prevede il D.Lgs 101/2020. Sottana Service esegue i controlli direttamente nello studio, con strumentazione tarata, e consegna una relazione con gli esiti e la data del controllo successivo.</p><p class='mt-4 text-gray-600'>Seguiamo studi dentistici, poliambulatori odontoiatrici e cliniche veterinarie nelle province di Treviso, Venezia e Padova e nel resto del Veneto.</p>",
+                    "image": "/themes/Two/images/medical-equipment-control.jpg",
+                    "image_alt": "Tecnico che controlla un'apparecchiatura medica con uno strumento di misura",
+                    "reverse": false
+                }
+            },
+            {
+                "type": "features",
+                "slug": "service-details",
+                "data": {
+                    "view": "pub_theme::components.blocks.services.grid",
+                    "title": "Quali apparecchiature controlliamo",
+                    "subtitle": "Radiologia odontoiatrica e veterinaria",
+                    "services": [
+                        {
+                            "title": "RX endorali",
+                            "description": "Apparecchi per radiografie endorali, a parete o su colonna, con sensore digitale, ai fosfori o a pellicola.",
+                            "icon": "heroicon-o-viewfinder-circle"
+                        },
+                        {
+                            "title": "Ortopantomografi (OPT) e teleradiografi",
+                            "description": "Panoramici e cefalometrici: controllo dei parametri di esposizione e della qualità dell'immagine.",
+                            "icon": "heroicon-o-photo"
+                        },
+                        {
+                            "title": "CBCT e radiologia veterinaria",
+                            "description": "Tomografia volumetrica a fascio conico e apparecchi radiologici per cliniche e ambulatori veterinari.",
+                            "icon": "heroicon-o-cube"
+                        }
+                    ]
+                }
+            },
+            {
+                "type": "content",
+                "slug": "service-details-seo",
+                "data": {
+                    "view": "pub_theme::components.blocks.content.simple",
+                    "content": "<h2>Che cosa prevede la legge per le apparecchiature radiografiche</h2>\n<p>Il D.Lgs 101/2020, che recepisce la direttiva 2013/59/Euratom, chiede a chi usa apparecchi radiologici di tenerli sotto controllo per tutta la loro vita: dalla consegna fino alla dismissione. Il D.Lgs 203/2022 ha poi aggiornato l'Allegato XXVIII, che fissa i criteri dei controlli di qualità sulle attrezzature medico-radiologiche.</p>\n<h3>I tre momenti del controllo</h3>\n<ul>\n<li><strong>Prova di accettazione</strong>: prima del primo utilizzo clinico di un apparecchio nuovo o dopo un intervento importante. Verifica che l'apparecchio funzioni come dichiarato e fissa i valori di riferimento.</li>\n<li><strong>Controlli di qualità periodici</strong>: di norma annuali, salvo una periodicità diversa motivata da norme di buona tecnica. Confrontano i parametri dell'apparecchio con quelli di riferimento.</li>\n<li><strong>Controlli dopo una riparazione o una modifica</strong>: quando si interviene su tubo, generatore o sistema di acquisizione dell'immagine.</li>\n</ul>\n<p>A questi si aggiunge la <strong>sorveglianza fisica</strong> dell'esperto di radioprotezione, con verifiche almeno annuali (art. 130 del D.Lgs 101/2020), che riguarda la protezione dei lavoratori e del pubblico: schermature, zone classificate, segnaletica e norme interne.</p>\n<h3>Che cosa misuriamo</h3>\n<ul>\n<li>Tensione (kV), tempo di esposizione e riproducibilità dell'emissione.</li>\n<li>Dose in ingresso e coerenza con i valori di riferimento dell'apparecchio.</li>\n<li>Dimensione e allineamento del campo, filtrazione del fascio.</li>\n<li>Qualità dell'immagine del sistema digitale o del processo di sviluppo.</li>\n<li>Funzionamento dei dispositivi di sicurezza e della segnalazione di emissione.</li>\n</ul>\n<h3>Come si svolge il controllo nello studio</h3>\n<ol>\n<li>Censimento delle apparecchiature e dei documenti esistenti (prove precedenti, manuali, autorizzazioni).</li>\n<li>Misure con strumentazione tarata, di solito senza fermare lo studio per più di qualche decina di minuti per apparecchio.</li>\n<li>Relazione tecnica con esiti, eventuali azioni correttive e data del controllo successivo.</li>\n<li>Scadenzario condiviso e promemoria prima di ogni scadenza.</li>\n</ol>\n<h3>Dove operiamo</h3>\n<p>Lo studio ha sede a Mogliano Veneto (TV). Eseguiamo il controllo delle apparecchiature radiografiche nelle province di <strong>Treviso</strong>, <strong>Venezia</strong> e <strong>Padova</strong> e, su richiesta, nel resto del <strong>Veneto</strong>.</p>\n<p>Il controllo delle apparecchiature fa parte del servizio di <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'radioprotezione']) }}\">radioprotezione per studi dentistici e veterinari</a>. Nella stessa visita possiamo eseguire le <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'elettromedicali']) }}\">verifiche elettromedicali</a> e aggiornare la <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'documentazione']) }}\">documentazione e le autorizzazioni sanitarie</a>. <a href=\"{{ route('container0.index',['container0'=>'contacts']) }}\">Contattaci</a> per fissare il controllo.</p>"
+                }
+            },
+            {
+                "type": "faq",
+                "slug": "service-faq",
+                "data": {
+                    "view": "pub_theme::components.blocks.faq.accordion",
+                    "title": "Domande frequenti sul controllo delle apparecchiature radiografiche",
+                    "subtitle": "",
+                    "categories": [
+                        {
+                            "name": "Controllo apparecchiature radiografiche",
+                            "questions": [
+                                {
+                                    "question": "Ogni quanto va controllata un'apparecchiatura radiografica dello studio?",
+                                    "answer": "I controlli di qualità sono di norma annuali, salvo una periodicità diversa motivata da norme di buona tecnica. Prima del primo utilizzo serve la prova di accettazione e, dopo una riparazione importante, un nuovo controllo."
+                                },
+                                {
+                                    "question": "Il controllo di qualità e la sorveglianza dell'esperto di radioprotezione sono la stessa cosa?",
+                                    "answer": "No. Il controllo di qualità riguarda l'apparecchio e la qualità dell'esposizione del paziente; la sorveglianza fisica dell'esperto di radioprotezione riguarda la protezione di lavoratori e pubblico. Spesso si eseguono nella stessa visita."
+                                },
+                                {
+                                    "question": "Serve il controllo anche per un solo RX endorale?",
+                                    "answer": "Sì: anche un solo apparecchio RX endorale è un'attrezzatura medico-radiologica soggetta al D.Lgs 101/2020 e va controllata."
+                                },
+                                {
+                                    "question": "Lo studio deve fermarsi durante il controllo?",
+                                    "answer": "Solo per il tempo delle misure sull'apparecchio, di solito qualche decina di minuti per ciascuno. Concordiamo l'orario per non interferire con i pazienti."
+                                },
+                                {
+                                    "question": "Che documento ricevo dopo il controllo?",
+                                    "answer": "Una relazione tecnica con gli esiti delle prove, le eventuali azioni correttive e la data del controllo successivo, da conservare con la documentazione di radioprotezione dello studio."
+                                },
+                                {
+                                    "question": "In quali zone del Veneto operate?",
+                                    "answer": "Nelle province di Treviso, Venezia e Padova e, su richiesta, nel resto del Veneto. Lo studio ha sede a Mogliano Veneto (TV)."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            {
+                "type": "cta",
+                "slug": "contact-cta",
+                "data": {
+                    "view": "pub_theme::components.blocks.cta.simple",
+                    "title": "Devi controllare le apparecchiature RX dello studio?",
+                    "description": "Contattaci per un preventivo o per fissare il prossimo controllo delle tue apparecchiature radiografiche.",
+                    "primary_cta_label": "Richiedi un preventivo",
+                    "primary_cta_url": "{{ route('container0.index',['container0'=>'contacts']) }}"
+                }
+            }
+        ],
+        "en": [
+            {
+                "type": "hero",
+                "slug": "service-hero",
+                "data": {
+                    "view": "pub_theme::components.blocks.hero.internal",
+                    "title": "X-ray equipment checks in Veneto",
+                    "subtitle": "Quality control and radiation protection checks on dental and veterinary X-ray equipment in Treviso, Venice and Padua.",
+                    "image": "/images/hero-bg-2000.jpg"
+                }
+            }
+        ]
+    },
+    "updated_at": "2026-12-04T00:00:00.000000Z"
+}

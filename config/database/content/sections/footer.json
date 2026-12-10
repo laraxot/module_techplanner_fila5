@@ -42,9 +42,22 @@
                     "services": {
                         "title": "Servizi di Consulenza",
                         "items": [
-                            "Autorizzazioni Sanitarie",
-                            "Controllo Apparecchi RX ed Elettromedicali",
-                            "Documenti di Valutazione del Rischio"
+                            {
+                                "label": "Radioprotezione",
+                                "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'radioprotezione']) }}"
+                            },
+                            {
+                                "label": "Controllo apparecchiature radiografiche",
+                                "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'controllo-apparecchiature-radiografiche']) }}"
+                            },
+                            {
+                                "label": "Verifiche elettromedicali",
+                                "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'elettromedicali']) }}"
+                            },
+                            {
+                                "label": "Autorizzazioni sanitarie e documentazione",
+                                "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'documentazione']) }}"
+                            }
                         ]
                     },
                     "contact": {
