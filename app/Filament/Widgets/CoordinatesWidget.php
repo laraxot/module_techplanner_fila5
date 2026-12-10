@@ -14,8 +14,6 @@ use Modules\Xot\Filament\Widgets\XotBaseWidget;
 
 class CoordinatesWidget extends XotBaseWidget
 {
-    /** @var view-string */
-    protected string $view;
 
     public function __construct()
     {
