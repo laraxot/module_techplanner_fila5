@@ -1,3 +1,0 @@
-providers:
-  - Modules\TechPlanner\Providers\TechPlannerServiceProvider
-  - Modules\TechPlanner\Providers\Filament\AdminPanelProvider
