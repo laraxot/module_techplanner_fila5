@@ -26,6 +26,9 @@ eccezioni: `README.md`, `index.md`, `0000-template.md`. Ogni ADR ha le sezioni `
 - [0003](0003-contact-form-archive-then-forward.md) — archivio prima, «inviato» solo se la mail parte; nessun default per casella e retention (accepted).
 - [0004](0004-controls-single-table-parental.md) — `controls` + `control_type`, cadenza automatica di 12 mesi (accepted).
 
+La politica MFA del dominio è condivisa con Xot e si applica qui tramite
+`config/local/techplanner/xra.php`: [Xot ADR 0047](../../../Xot/docs/adr/0047-mfa-mode-per-domain.md).
+
 Elenco con stato e conferma: [index.md](index.md).
 
 ## Harness minimo: ownership, evidenza e recupero (2026-11-27)

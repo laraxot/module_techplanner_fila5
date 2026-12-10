@@ -14,6 +14,7 @@ related:
   - ../../app/Filament/Resources/DeviceResource/RelationManagers/DeviceVerificationsRelationManager.php
   - ../../database/migrations/2026_11_05_220010_create_device_verifications_table.php
   - ../../tests/Feature/DeviceVerificationTest.php
+  - ../../database/migrations/2026_12_10_000001_align_device_verifications_schema.php
 ---
 
 # TechPlanner - verifiche periodiche degli apparecchi
@@ -51,6 +52,11 @@ ha mostrato che `Device` usa proprio la tabella `machines` (`$table = 'machines'
 Device`): la FK era corretta. Il blocco che la «riparava» è stato tolto prima di qualsiasi commit.
 - Appuntamenti e chiamate: `Select` del cliente (ragione sociale, ricerca), nascosto dentro i relation manager del
   cliente; `PhoneCall::client()`; colonne `client.company_name` negli elenchi.
+
+**Riallineamento degli ambienti esistenti.** Un database installato prima della migrazione completa può avere ancora
+`device_verifications.status` senza `next_verification_date`, `result`, `verification_type`, `exposure_parameters` e
+`notes`. La migrazione additiva `2026_12_10_000001_align_device_verifications_schema` aggiunge solo le colonne mancanti,
+con valori nullable, conserva `status` e non altera i dati storici.
 
 ## Rischi e decisioni
 

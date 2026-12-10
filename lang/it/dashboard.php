@@ -30,4 +30,12 @@ return [
             'time' => 'Ora',
         ],
     ],
+    'actions' => [
+        'profile' => [
+            'label' => 'profile',
+        ],
+        'logout' => [
+            'label' => 'logout',
+        ],
+    ],
 ];

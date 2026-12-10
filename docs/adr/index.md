@@ -15,4 +15,6 @@ updated: 2026-11-27
 | [0003-contact-form-archive-then-forward](0003-contact-form-archive-then-forward.md) | accepted | Il form archivia prima e dice «inviato» solo se la mail è partita; nessun default per casella e retention. | Sì: `--group=TP-CONTACT-DELIVER-INV-*`, `TP-CONTACT-SUBMIT-INV-*`, `TP-CONTACT-PURGE-INV-*` |
 | [0004-controls-single-table-parental](0004-controls-single-table-parental.md) | accepted | I controlli periodici sono una tabella sola con figli Parental per tipo (`controls` + `control_type`). | Sì: `ControlTest.php` |
 
+Decisione condivisa applicata al dominio: [Xot 0047 — MFA per dominio](../../../Xot/docs/adr/0047-mfa-mode-per-domain.md). TechPlanner usa `optional`: provider TOTP disponibile, attivazione dal profilo.
+
 Formato e regole: [README](README.md).
