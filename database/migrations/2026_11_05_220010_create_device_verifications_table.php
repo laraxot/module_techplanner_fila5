@@ -33,27 +33,6 @@ return new class() extends XotBaseMigration
                 $table->string('exposure_parameters')->nullable()->change();
             }
 
-            /*
-             * Una tabella creata prima (`device_id`, `verification_date`, `status`) non passa da tableCreate():
-             * senza queste colonne la dashboard va in 500 («Unknown column ... next_verification_date»).
-             * Solo aggiunte, tutte nullable: le righe esistenti non hanno un valore da dare.
-             */
-            if (! $this->hasColumn('next_verification_date')) {
-                $table->date('next_verification_date')->nullable()->index();
-            }
-            if (! $this->hasColumn('result')) {
-                $table->string('result')->nullable()->index();
-            }
-            if (! $this->hasColumn('exposure_parameters')) {
-                $table->string('exposure_parameters')->nullable();
-            }
-            if (! $this->hasColumn('verification_type')) {
-                $table->string('verification_type')->nullable()->index();
-            }
-            if (! $this->hasColumn('notes')) {
-                $table->text('notes')->nullable();
-            }
-
             $this->updateTimestamps(
                 table: $table,
                 hasSoftDeletes: true,

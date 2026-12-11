@@ -2,6 +2,7 @@
 
 declare(strict_types=1);
 
+use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Schema;
 use Modules\TechPlanner\Models\Device;
@@ -17,7 +18,11 @@ uses(TestCase::class);
  * Le colonne mancanti si aggiungono in `tableUpdate()`, sempre nullable e mai togliendo nulla (dati sacri).
  */
 
-const DEVICE_VERIFICATIONS_MIGRATION = '2026_11_05_220010_create_device_verifications_table.php';
+/** Nell'ordine in cui girano: la prima salta la tabella esistente, la seconda aggiunge le colonne. */
+const DEVICE_VERIFICATIONS_MIGRATIONS = [
+    '2026_11_05_220010_create_device_verifications_table.php',
+    '2026_12_10_000001_align_device_verifications_schema.php',
+];
 
 /** Colonne che il modello `DeviceVerification` e il widget danno per scontate. */
 const DEVICE_VERIFICATIONS_EXPECTED_COLUMNS = [
@@ -28,23 +33,29 @@ const DEVICE_VERIFICATIONS_EXPECTED_COLUMNS = [
     'notes',
 ];
 
+function tpRunMigrationFiles(string ...$files): void
+{
+    foreach ($files as $file) {
+        $loaded = require dirname(__DIR__, 2).'/database/migrations/'.$file;
+        if (! is_object($loaded) || ! method_exists($loaded, 'up')) {
+            throw new RuntimeException('Migrazione non valida: '.$file);
+        }
+        $loaded->up();
+    }
+}
+
 function tpRunDeviceVerificationsMigration(): void
 {
-    $loaded = require dirname(__DIR__, 2).'/database/migrations/'.DEVICE_VERIFICATIONS_MIGRATION;
-    if (! is_object($loaded) || ! method_exists($loaded, 'up')) {
-        throw new RuntimeException('Migrazione non valida: '.DEVICE_VERIFICATIONS_MIGRATION);
-    }
-    $loaded->up();
+    tpRunMigrationFiles(...DEVICE_VERIFICATIONS_MIGRATIONS);
 }
 
 beforeEach(function (): void {
     $this->useIsolatedTechPlannerConnection();
 
-    $machines = require dirname(__DIR__, 2).'/database/migrations/2019_12_12_000012_create_machines_table.php';
-    $machines->up();
+    tpRunMigrationFiles('2019_12_12_000012_create_machines_table.php');
 
     $schema = Schema::connection('tech_planner');
-    $schema->create('device_verifications', function ($table): void {
+    $schema->create('device_verifications', function (Blueprint $table): void {
         $table->bigIncrements('id');
         $table->unsignedBigInteger('device_id');
         $table->date('verification_date')->nullable();
