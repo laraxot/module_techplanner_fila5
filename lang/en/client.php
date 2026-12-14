@@ -10,6 +10,12 @@ return [
         'sort' => 30,
     ],
     'actions' => [
+        'toggleBanned' => [
+            'ban' => 'Exclude from list',
+            'unban' => 'Readmit to list',
+            'banned' => ['title' => ':name excluded', 'body' => 'No longer in the list or in "select all". To see it again: "Excluded" filter.'],
+            'unbanned' => ['title' => ':name readmitted', 'body' => 'Back in the client list.'],
+        ],
         'create' => [
             'label' => 'New Client',
         ],
@@ -111,6 +117,18 @@ return [
             'description' => 'fiscal_code',
             'helper_text' => 'fiscal_code',
             'placeholder' => 'fiscal_code',
+        ],
+        'website' => [
+            'label' => 'Website',
+            'description' => 'website',
+            'helper_text' => '',
+            'placeholder' => 'https://',
+        ],
+        'is_banned' => [
+            'label' => 'Excluded',
+            'description' => 'is_banned',
+            'helper_text' => 'Hidden from the client list and from "select all". Use the "Excluded" filter to see it.',
+            'placeholder' => '',
         ],
         'competent_health_unit' => [
             'label' => 'Competent Health Unit',
@@ -300,6 +318,9 @@ return [
         ],
     ],
     'filters' => [
+        'is_banned' => [
+            'label' => 'Excluded',
+        ],
         'has_controls' => ['label' => 'Has recorded controls'],
         'controls_expiring' => ['label' => 'Controls expiring (30 days)'],
         'last_appointment_type' => ['label' => 'Last appointment by type', 'none' => 'No appointment'],

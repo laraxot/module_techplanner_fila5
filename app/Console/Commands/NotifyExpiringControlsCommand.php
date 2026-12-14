@@ -6,7 +6,7 @@ namespace Modules\TechPlanner\Console\Commands;
 
 use Carbon\Carbon;
 use Illuminate\Console\Command;
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Modules\Notify\Notifications\GenericNotification;
 use Modules\TechPlanner\Filament\Resources\ControlResource;
 use Modules\TechPlanner\Models\Control;
@@ -37,7 +37,7 @@ class NotifyExpiringControlsCommand extends Command
         $days = max(1, (int) $this->option('days'));
         $horizon = Carbon::today()->addDays($days);
 
-        /** @var Collection<int, Control> $controls */
+        /** @var EloquentCollection<int, Control> $controls */
         $controls = $controlQuery
             ->with('client:id,company_name,name')
             ->whereNotNull('next_control_date')
@@ -70,7 +70,7 @@ class NotifyExpiringControlsCommand extends Command
 
                 return is_scalar($type) ? (string) $type : '';
             })
-            ->map(static fn (Collection $group): int => $group->count())
+            ->map(static fn (EloquentCollection $group): int => $group->count())
             ->all();
 
         $lines = collect($byType)
@@ -102,7 +102,7 @@ class NotifyExpiringControlsCommand extends Command
         );
 
         $sent = 0;
-        User::role(['admin', 'super-admin'])->chunk(100, function (Collection $users) use ($notification, &$sent): void {
+        User::role(['admin', 'super-admin'])->chunk(100, function (EloquentCollection $users) use ($notification, &$sent): void {
             foreach ($users as $user) {
                 $user->notify($notification);
                 $sent++;

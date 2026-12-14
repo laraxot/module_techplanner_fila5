@@ -12,7 +12,7 @@
                 "slug": "service-hero",
                 "data": {
                     "view": "pub_theme::components.blocks.hero.internal",
-                    "title": "Radioprotezione e Sicurezza Radiologica",
+                    "title": "Radioprotezione per studi dentistici e veterinari",
                     "subtitle": "Esperto di radioprotezione, controlli di qualità e formazione D.Lgs 101/2020 per studi dentistici e veterinari a Treviso, Venezia, Padova e in Veneto.",
                     "image": "/images/hero-bg-2000.jpg"
                 }
@@ -63,7 +63,7 @@
                 "slug": "service-details-seo",
                 "data": {
                     "view": "pub_theme::components.blocks.content.simple",
-                    "content": "<h2>Cosa prevede il D.Lgs 101/2020 per lo studio</h2>\n<p>Chi utilizza apparecchi radiologici – RX endorali, ortopantomografi (OPT), CBCT, apparecchi radiologici veterinari – rientra nel D.Lgs 101/2020, che recepisce la direttiva 2013/59/Euratom. Sottana Service segue studi dentistici e cliniche veterinarie a Mogliano Veneto, Treviso, Venezia, Padova e in tutto il Veneto.</p>\n<h3>Gli adempimenti principali</h3>\n<ul>\n<li><strong>Esperto di radioprotezione</strong>: sorveglianza fisica con verifiche almeno annuali (art. 130).</li>\n<li><strong>Controlli di qualità</strong> sulle apparecchiature radiologiche (vedi <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'controllo-apparecchiature-radiografiche']) }}\">controllo apparecchiature radiografiche</a>): prove di accettazione all'installazione e prove periodiche, di norma annuali dopo le modifiche del D.Lgs 203/2022.</li>\n<li><strong>Formazione</strong> in radioprotezione del personale, da ripetere almeno ogni cinque anni.</li>\n<li><strong>Documentazione</strong>: relazioni tecniche, registri dei controlli e comunicazioni agli enti di vigilanza.</li>\n</ul>\n<h3>Come lavoriamo</h3>\n<ol>\n<li>Sopralluogo nello studio e censimento delle apparecchiature.</li>\n<li>Piano delle verifiche e scadenzario condiviso.</li>\n<li>Verifiche con strumentazione tarata e relazione tecnica.</li>\n<li>Promemoria prima di ogni scadenza, così lo studio non resta mai scoperto.</li>\n</ol>\n<p>Le stesse visite possono comprendere le <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'elettromedicali']) }}\">verifiche elettromedicali</a> degli altri apparecchi e la gestione delle <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'documentazione']) }}\">autorizzazioni sanitarie e documentazione</a>. <a href=\"{{ route('container0.index',['container0'=>'contacts']) }}\">Contattaci</a> per un sopralluogo.</p>"
+                    "content": "<h2>Cosa prevede il D.Lgs 101/2020 per lo studio</h2>\n<p>Chi utilizza apparecchi radiologici – RX endorali, ortopantomografi (OPT), CBCT, apparecchi radiologici veterinari – rientra nel D.Lgs 101/2020, che recepisce la direttiva 2013/59/Euratom. Sottana Service segue studi dentistici e cliniche veterinarie a Mogliano Veneto, Treviso, Venezia, Padova e in tutto il Veneto.</p>\n<h3>Gli adempimenti principali</h3>\n<ul>\n<li><strong>Esperto di radioprotezione</strong>: sorveglianza fisica con verifiche almeno annuali (artt. 130 e 131).</li>\n<li><strong>Controlli di qualità</strong> sulle apparecchiature radiologiche (vedi <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'controllo-apparecchiature-radiografiche']) }}\">controllo apparecchiature radiografiche</a>): prove di accettazione all'installazione e prove periodiche, di norma annuali dopo le modifiche del D.Lgs 203/2022.</li>\n<li><strong>Formazione</strong> in radioprotezione del personale, da ripetere almeno ogni cinque anni.</li>\n<li><strong>Documentazione</strong>: relazioni tecniche, registri dei controlli e comunicazioni agli enti di vigilanza.</li>\n</ul>\n<h3>Come lavoriamo</h3>\n<ol>\n<li>Sopralluogo nello studio e censimento delle apparecchiature.</li>\n<li>Piano delle verifiche e scadenzario condiviso.</li>\n<li>Verifiche con strumentazione tarata e relazione tecnica.</li>\n<li>Promemoria prima di ogni scadenza, così lo studio non resta mai scoperto.</li>\n</ol>\n<p>Le stesse visite possono comprendere le <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'elettromedicali']) }}\">verifiche elettromedicali</a> degli altri apparecchi e la gestione delle <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'documentazione']) }}\">autorizzazioni sanitarie e documentazione</a>. <a href=\"{{ route('container0.index',['container0'=>'contacts']) }}\">Contattaci</a> per un sopralluogo.</p>\n<h3>Approfondimenti</h3>\n<ul>\n<li><a href=\"{{ route('blog.show',['slug'=>'esperto-di-radioprotezione-cosa-fa']) }}\">Esperto di radioprotezione: cosa fa nello studio</a></li>\n<li><a href=\"{{ route('blog.show',['slug'=>'formazione-radioprotezione-odontoiatri']) }}\">Formazione in radioprotezione: chi deve farla e ogni quanto</a></li>\n<li><a href=\"{{ route('blog.show',['slug'=>'camici-piombati-conservazione-controllo']) }}\">Camici piombati: come conservarli e controllarli</a></li>\n</ul>\n<p>Lo studio deve anche essere registrato su STRIMS, il portale ISIN delle sorgenti di radiazioni: vedi <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'strims']) }}\">registrazione STRIMS</a>.</p>\n<p><a href=\"{{ route('blog.show',['slug'=>'dosimetro-personale-studio-dentistico']) }}\">Dosimetro personale</a> · <a href=\"{{ route('blog.show',['slug'=>'radioprotezione-clinica-veterinaria']) }}\">Radioprotezione veterinaria</a></p>\n<p>Tutte le scadenze dello studio in una tabella: <a href=\"{{ route('blog.show',['slug'=>'scadenzario-radioprotezione-studio']) }}\">scadenzario di radioprotezione, RX, elettromedicali e STRIMS</a>.</p>"
                 }
             },
             {
@@ -79,7 +79,7 @@
                             "questions": [
                                 {
                                     "question": "Ogni quanto vanno fatte le verifiche di radioprotezione in uno studio dentistico?",
-                                    "answer": "La sorveglianza fisica dell'esperto di radioprotezione è almeno annuale (art. 130 del D.Lgs 101/2020). I controlli di qualità sulle apparecchiature radiologiche sono di norma annuali, salvo una periodicità diversa motivata da norme di buona tecnica."
+                                    "answer": "La sorveglianza fisica dell'esperto di radioprotezione è almeno annuale (artt. 130 e 131 del D.Lgs 101/2020). I controlli di qualità sulle apparecchiature radiologiche sono di norma annuali, salvo una periodicità diversa motivata da norme di buona tecnica."
                                 },
                                 {
                                     "question": "Serve l'esperto di radioprotezione anche con un solo RX endorale?",
@@ -108,7 +108,7 @@
                 "data": {
                     "view": "pub_theme::components.blocks.cta.simple",
                     "title": "Hai bisogno di una consulenza sulla radioprotezione?",
-                    "description": "Contattaci oggi stesso per un preventivo gratuito o per pianificare il tuo prossimo controllo.",
+                    "description": "Contattaci per un preventivo o per pianificare il tuo prossimo controllo.",
                     "primary_cta_label": "Contattaci Ora",
                     "primary_cta_url": "{{ route('container0.index',['container0'=>'contacts']) }}"
                 }
@@ -127,5 +127,5 @@
             }
         ]
     },
-    "updated_at": "2026-12-04T00:00:00.000000Z"
+    "updated_at": "2026-12-13T00:00:00.000000Z"
 }

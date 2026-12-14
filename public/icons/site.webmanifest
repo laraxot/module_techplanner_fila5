@@ -1,0 +1,17 @@
+{
+  "name": "Sottana Service",
+  "short_name": "Sottana",
+  "description": "Radioprotezione, controlli RX e verifiche elettromedicali per studi dentistici e veterinari in Veneto",
+  "lang": "it",
+  "start_url": "/it",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0f2b46",
+  "theme_color": "#0f2b46",
+  "icons": [
+    { "src": "/assets/techplanner/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/assets/techplanner/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/techplanner/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/assets/techplanner/icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

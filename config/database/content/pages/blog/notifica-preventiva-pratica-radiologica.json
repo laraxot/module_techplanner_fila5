@@ -1,0 +1,87 @@
+{
+    "id": "notifica-preventiva-pratica-radiologica",
+    "title": {
+        "it": "Notifica di pratica radiologica: come fare",
+        "en": "Radiological practice notification: how to"
+    },
+    "slug": "notifica-preventiva-pratica-radiologica",
+    "content_blocks": {
+        "it": [
+            {
+                "type": "hero",
+                "slug": "article-hero",
+                "data": {
+                    "view": "pub_theme::components.blocks.hero.internal",
+                    "title": "Notifica preventiva di pratica radiologica: cos'è, a chi va e entro quando",
+                    "subtitle": "La vecchia «denuncia» dell'apparecchio RX oggi è la notifica di pratica (art. 46 D.Lgs 101/2020): enti, termini, documenti e cessazione.",
+                    "image": "/themes/Two/images/service-odontoiatria.jpg"
+                }
+            },
+            {
+                "type": "content",
+                "slug": "article-body",
+                "data": {
+                    "view": "pub_theme::components.blocks.content.simple",
+                    "content": "<p><em>Di Marco Sottana, Sottana Service · aggiornato il 13 dicembre 2026</em></p>\n<p>Molti la chiamano ancora «denuncia dell'apparecchio radiologico». Dal D.Lgs 101/2020 il nome giusto è <strong>notifica preventiva di pratica</strong> (art. 46): è la comunicazione con cui lo studio dentistico o la clinica veterinaria dice agli enti che sta per iniziare a usare apparecchi a raggi X. Va inviata <strong>prima</strong> di detenere l'apparecchio, non dopo l'installazione.</p>\n<h2>Chi la invia</h2>\n<p>L'<strong>esercente</strong>: l'odontoiatra o il veterinario titolare dello studio, oppure il legale rappresentante se lo studio è una società. Prima ancora serve la nomina dell'<a href=\"{{ route('blog.show',['slug'=>'esperto-di-radioprotezione-cosa-fa']) }}\">esperto di radioprotezione</a>, che firma la notifica per la parte di sua competenza insieme al responsabile dell'impianto radiologico.</p>\n<h2>A chi va inviata</h2>\n<ul>\n<li>all'azienda sanitaria (in Veneto l'ULSS competente);</li>\n<li>all'Ispettorato territoriale del lavoro, se lo studio ha dipendenti;</li>\n<li>al Comando provinciale dei vigili del fuoco;</li>\n<li>all'ARPA (in Veneto l'ARPAV).</li>\n</ul>\n<p>Si invia via <strong>PEC</strong> o raccomandata con ricevuta di ritorno. L'INAIL non è tra i destinatari della notifica di uno studio.</p>\n<h2>Entro quando</h2>\n<ul>\n<li><strong>Studi dentistici</strong> e, in generale, attrezzature medico-radiologiche: almeno <strong>10 giorni</strong> prima di detenere l'apparecchio.</li>\n<li><strong>Cliniche e ambulatori veterinari</strong>: almeno <strong>30 giorni</strong> prima.</li>\n<li><strong>Nuovo apparecchio o apparecchio tolto</strong>: serve una notifica di variazione, con gli stessi anticipi.</li>\n<li><strong>Chiusura</strong> dell'attività radiologica: notifica di cessazione almeno <strong>30 giorni</strong> prima (art. 53), con la destinazione finale degli apparecchi.</li>\n</ul>\n<h2>Cosa contiene</h2>\n<p>I dati dell'esercente, la descrizione della pratica con le ragioni che la giustificano, gli apparecchi (tipo, tensione e corrente massime), i locali e le schermature, la classificazione delle zone e dei lavoratori, i dispositivi di protezione: l'elenco completo è nell'Allegato IX del decreto. A questa si aggiunge la relazione dell'esperto di radioprotezione (art. 109), che vale anche come valutazione del rischio radiazioni del D.Lgs 81/2008.</p>\n<h2>Dopo la notifica: prima di accendere l'apparecchio</h2>\n<ol>\n<li>L'esperto di radioprotezione esamina in anticipo il progetto dell'installazione e rilascia il <strong>benestare</strong>; a installazione fatta esegue la <strong>prima verifica</strong> (art. 130). Senza questi passaggi l'apparecchio non si usa.</li>\n<li>Prova di accettazione e <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'controllo-apparecchiature-radiografiche']) }}\">controlli di qualità</a> dell'apparecchio.</li>\n<li>Registrazione e inventario su <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'strims']) }}\">STRIMS</a>, il portale ISIN degli apparecchi radiologici.</li>\n</ol>\n<h2>I documenti da tenere in studio</h2>\n<ul>\n<li>la notifica inviata, con le ricevute PEC;</li>\n<li>la lettera d'incarico dell'esperto di radioprotezione con l'accettazione;</li>\n<li>il <strong>registro di sorveglianza fisica</strong> (le relazioni dell'esperto);</li>\n<li>il manuale di qualità con prove di accettazione e controlli periodici;</li>\n<li>il registro dei dati di esposizione di ogni esame (tempo di scatto per gli endorali, prodotto dose-area per OPT e CBCT).</li>\n</ul>\n<h2>Come lavoriamo</h2>\n<p>Prepariamo la notifica con i dati dello studio, la firmiamo per la parte dell'esperto di radioprotezione, la inviamo agli enti del Veneto e seguiamo i passaggi successivi fino alla prima verifica. Fa parte del servizio <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'documentazione']) }}\">autorizzazioni sanitarie e documentazione</a>.</p>"
+                }
+            },
+            {
+                "type": "faq",
+                "slug": "article-faq",
+                "data": {
+                    "view": "pub_theme::components.blocks.faq.accordion",
+                    "title": "Domande frequenti sulla notifica di pratica radiologica",
+                    "subtitle": "",
+                    "categories": [
+                        {
+                            "name": "Domande frequenti sulla notifica di pratica radiologica",
+                            "questions": [
+                                {
+                                    "question": "La denuncia dell'apparecchio radiologico esiste ancora?",
+                                    "answer": "Oggi si chiama notifica preventiva di pratica (art. 46 del D.Lgs 101/2020) e si invia prima di detenere l'apparecchio, non dopo."
+                                },
+                                {
+                                    "question": "A chi va inviata la notifica di uno studio dentistico?",
+                                    "answer": "All'azienda sanitaria, all'Ispettorato territoriale del lavoro (se ci sono dipendenti), al Comando provinciale dei vigili del fuoco e all'ARPA, via PEC o raccomandata."
+                                },
+                                {
+                                    "question": "Con quanto anticipo?",
+                                    "answer": "Almeno 10 giorni prima per gli studi dentistici, almeno 30 giorni prima per le strutture veterinarie. La cessazione va notificata almeno 30 giorni prima."
+                                },
+                                {
+                                    "question": "Se cambio l'ortopantomografo devo rifare la notifica?",
+                                    "answer": "Serve una notifica di variazione prima di detenere il nuovo apparecchio, e poi l'aggiornamento dell'inventario su STRIMS."
+                                },
+                                {
+                                    "question": "Posso usare l'apparecchio appena inviata la notifica?",
+                                    "answer": "No: prima servono il benestare dell'esperto di radioprotezione sul progetto, la sua prima verifica dell'installazione e la prova di accettazione dell'apparecchio."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            {
+                "type": "cta",
+                "slug": "contact-cta",
+                "data": {
+                    "view": "pub_theme::components.blocks.cta.simple",
+                    "title": "Devi installare o cambiare un apparecchio RX?",
+                    "description": "Prepariamo la notifica, la inviamo agli enti e ti accompagniamo fino alla prima verifica.",
+                    "primary_cta_label": "Richiedi un preventivo",
+                    "primary_cta_url": "{{ route('container0.index',['container0'=>'contacts']) }}"
+                }
+            },
+            {
+                "type": "share",
+                "slug": "share-links",
+                "data": {
+                    "view": "pub_theme::components.blocks.share.links",
+                    "text": "Notifica preventiva di pratica radiologica: cos'è, a chi va e entro quando"
+                }
+            }
+        ]
+    },
+    "created_at": "2026-12-13T00:00:00.000000Z",
+    "updated_at": "2026-12-13T00:00:00.000000Z"
+}

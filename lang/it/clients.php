@@ -88,6 +88,9 @@ return [
         'last_appointment' => [
             'label' => 'last_appointment',
         ],
+        'is_banned' => [
+            'label' => 'Escluso',
+        ],
     ],
     'actions' => [
         'create' => [
@@ -139,6 +142,9 @@ return [
             'label' => 'forceDelete',
             'icon' => 'forceDelete',
             'tooltip' => '',
+        ],
+        'toggleBanned' => [
+            'label' => 'Escludi / riammetti',
         ],
     ],
 ];

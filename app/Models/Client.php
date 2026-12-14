@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Modules\TechPlanner\Models;
 
 use Illuminate\Database\Eloquent\Builder;
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Database\Eloquent\Relations\HasOne;
 use Illuminate\Database\Eloquent\SoftDeletes;
@@ -27,34 +27,34 @@ use function Safe\preg_replace;
  * Class Client.
  *
  * @property-read Address|null $address
- * @property-read Collection<int, Address> $addresses
+ * @property-read EloquentCollection<int, Address> $addresses
  * @property-read int|null $addresses_count
- * @property-read Collection<int, Appointment> $appointments
+ * @property-read EloquentCollection<int, Appointment> $appointments
  * @property-read int|null $appointments_count
  * @property-read Profile|null $creator
- * @property-read Collection<int, Device> $devices
+ * @property-read EloquentCollection<int, Device> $devices
  * @property-read int|null $devices_count
  * @property-read string $contacts_html
  * @property-read string $full_address
  * @property-read string|null $full_addresses
- * @property-read Collection<int, LegalOffice> $legalOffices
+ * @property-read EloquentCollection<int, LegalOffice> $legalOffices
  * @property-read int|null $legal_offices_count
- * @property-read Collection<int, LegalRepresentative> $legalRepresentatives
+ * @property-read EloquentCollection<int, LegalRepresentative> $legalRepresentatives
  * @property-read int|null $legal_representatives_count
- * @property-read Collection<int, MedicalDirector> $medicalDirectors
+ * @property-read EloquentCollection<int, MedicalDirector> $medicalDirectors
  * @property-read int|null $medical_directors_count
- * @property-read Collection<int, PhoneCall> $phoneCalls
+ * @property-read EloquentCollection<int, PhoneCall> $phoneCalls
  * @property-read int|null $phone_calls_count
  * @property-read Profile|null $updater
  *
- * @method static Builder<static>|Client inCity(string $city)
- * @method static Builder<static>|Client inPostalCode(string $postalCode)
- * @method static Builder<static>|Client inProvince(string $province)
- * @method static Builder<static>|Client inRegion(string $region)
- * @method static Builder<static>|Client newModelQuery()
- * @method static Builder<static>|Client newQuery()
- * @method static Builder<static>|Client query()
- * @method static Builder<static>|Client withDistance(float $latitude, float $longitude)
+ * @method static Builder inCity(string $city)
+ * @method static Builder inPostalCode(string $postalCode)
+ * @method static Builder inProvince(string $province)
+ * @method static Builder inRegion(string $region)
+ * @method static Builder newModelQuery()
+ * @method static Builder newQuery()
+ * @method static Builder query()
+ * @method static Builder withDistance(float $latitude, float $longitude)
  *
  * @property int $id
  * @property string|null $vat_number
@@ -75,12 +75,15 @@ use function Safe\preg_replace;
  * @property string|null $mobile
  * @property string|null $email
  * @property string|null $pec
+ * @property string|null $sdi_code Codice destinatario SDI (fattura elettronica)
+ * @property string|null $website Sito internet dello studio
  * @property string|null $whatsapp
  * @property string|null $city Legacy city field
  * @property string|null $province Legacy province field
  * @property string|null $region Legacy region field
  * @property string|null $cap Legacy CAP field
  * @property bool $business_closed
+ * @property bool $is_banned Escluso: fuori dalla lista di default e da «seleziona tutti»
  * @property string|null $competent_health_unit Az ULSS competente
  * @property string|null $tax_code Codice fiscale
  * @property string|null $company_name Ragione sociale
@@ -93,38 +96,38 @@ use function Safe\preg_replace;
  * @property string|null $deleted_at
  * @property string|null $deleted_by
  *
- * @method static Builder<static>|Client whereActivity($value)
- * @method static Builder<static>|Client whereAddress($value)
- * @method static Builder<static>|Client whereAdministrativeAreaLevel1($value)
- * @method static Builder<static>|Client whereAdministrativeAreaLevel2($value)
- * @method static Builder<static>|Client whereAdministrativeAreaLevel3($value)
- * @method static Builder<static>|Client whereBusinessClosed($value)
- * @method static Builder<static>|Client whereCap($value)
- * @method static Builder<static>|Client whereCity($value)
- * @method static Builder<static>|Client whereCompanyName($value)
- * @method static Builder<static>|Client whereCompanyOffice($value)
- * @method static Builder<static>|Client whereCompetentHealthUnit($value)
- * @method static Builder<static>|Client whereCountry($value)
- * @method static Builder<static>|Client whereCreatedAt($value)
- * @method static Builder<static>|Client whereCreatedBy($value)
- * @method static Builder<static>|Client whereDeletedAt($value)
- * @method static Builder<static>|Client whereDeletedBy($value)
- * @method static Builder<static>|Client whereFiscalCode($value)
- * @method static Builder<static>|Client whereId($value)
- * @method static Builder<static>|Client whereLatitude($value)
- * @method static Builder<static>|Client whereLocality($value)
- * @method static Builder<static>|Client whereLongitude($value)
- * @method static Builder<static>|Client whereName($value)
- * @method static Builder<static>|Client whereNotes($value)
- * @method static Builder<static>|Client wherePostalCode($value)
- * @method static Builder<static>|Client whereProvince($value)
- * @method static Builder<static>|Client whereRegion($value)
- * @method static Builder<static>|Client whereRoute($value)
- * @method static Builder<static>|Client whereStreetNumber($value)
- * @method static Builder<static>|Client whereTaxCode($value)
- * @method static Builder<static>|Client whereUpdatedAt($value)
- * @method static Builder<static>|Client whereUpdatedBy($value)
- * @method static Builder<static>|Client whereVatNumber($value)
+ * @method static Builder whereActivity($value)
+ * @method static Builder whereAddress($value)
+ * @method static Builder whereAdministrativeAreaLevel1($value)
+ * @method static Builder whereAdministrativeAreaLevel2($value)
+ * @method static Builder whereAdministrativeAreaLevel3($value)
+ * @method static Builder whereBusinessClosed($value)
+ * @method static Builder whereCap($value)
+ * @method static Builder whereCity($value)
+ * @method static Builder whereCompanyName($value)
+ * @method static Builder whereCompanyOffice($value)
+ * @method static Builder whereCompetentHealthUnit($value)
+ * @method static Builder whereCountry($value)
+ * @method static Builder whereCreatedAt($value)
+ * @method static Builder whereCreatedBy($value)
+ * @method static Builder whereDeletedAt($value)
+ * @method static Builder whereDeletedBy($value)
+ * @method static Builder whereFiscalCode($value)
+ * @method static Builder whereId($value)
+ * @method static Builder whereLatitude($value)
+ * @method static Builder whereLocality($value)
+ * @method static Builder whereLongitude($value)
+ * @method static Builder whereName($value)
+ * @method static Builder whereNotes($value)
+ * @method static Builder wherePostalCode($value)
+ * @method static Builder whereProvince($value)
+ * @method static Builder whereRegion($value)
+ * @method static Builder whereRoute($value)
+ * @method static Builder whereStreetNumber($value)
+ * @method static Builder whereTaxCode($value)
+ * @method static Builder whereUpdatedAt($value)
+ * @method static Builder whereUpdatedBy($value)
+ * @method static Builder whereVatNumber($value)
  *
  * @mixin \Eloquent
  */
@@ -162,12 +165,15 @@ class Client extends BaseModel
         'fiscal_code',
         // Additional fields from business context
         'business_closed',
+        'is_banned',
         'company_name',
         'competent_health_unit',
         'tax_code',
         'fax',
         'mobile',
         'pec',
+        'sdi_code',
+        'website',
         'whatsapp',
         'assigned_worker_id',
         'notes',
@@ -329,6 +335,7 @@ class Client extends BaseModel
     {
         return [
             'business_closed' => 'boolean',
+            'is_banned' => 'boolean',
             'longitude' => 'float',
             'latitude' => 'float',
         ];

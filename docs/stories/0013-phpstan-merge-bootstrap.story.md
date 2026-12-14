@@ -7,9 +7,9 @@ priority: high
 tags: [phpstan, merge, conflict-resolution, bootstrap, techplanner]
 qmd: "techplanner phpstan merge bootstrap conflict markers Client ClientsTable lang"
 related:
-  - "./phpstan-cleanup-techplanner.story.md"
-  - "./clients-distance-sort.story.md"
-  - "../../../Job/docs/stories/phpstan-merge-bootstrap.story.md"
+  - "./0002-phpstan-cleanup-techplanner.story.md"
+  - "./0007-clients-distance-sort.story.md"
+  - "../../../Job/docs/stories/0013-phpstan-merge-bootstrap.story.md"
 ---
 
 # PHPStan merge bootstrap — TechPlanner

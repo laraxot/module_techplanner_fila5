@@ -9,7 +9,7 @@ related:
   - ../entities/control.md
   - ../entities/client.md
   - ../../../../../docs/research/market-fsm-competitors-research.md
-  - ../../stories/controls-expiry-workflow.story.md
+  - ../../stories/0008-controls-expiry-workflow.story.md
 ---
 
 # Competitor landscape — FSM/CMMS per assistenza tecnica medicale
@@ -40,7 +40,7 @@ Tre segmenti: FSM SMB globali, CMMS biomedicali/healthcare, FSM italiani.
 
 | Gap | Stato |
 |---|---|
-| Alert scadenze controlli (widget + digest admin + scheduler) | Fatto — `controls-expiry-workflow.story.md` |
+| Alert scadenze controlli (widget + digest admin + scheduler) | Fatto — `0008-controls-expiry-workflow.story.md` |
 | Auto-cadenza `next_control_date` (PM engine minimale) | Fatto — `ControlTypeEnum::defaultRecurrenceMonths()` |
 | Filtri scadenza su ControlsTable | Fatto — `schedule_status` filter |
 

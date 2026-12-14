@@ -5,7 +5,7 @@ date: 2026-12-02
 module: TechPlanner
 related:
   - ../../prompts/01.md
-  - ../../../../../Themes/Two/docs/stories/public-pages-500-faq-cookie-profile-register.story.md
+  - ../../../../../Themes/Two/docs/stories/0011-public-pages-500-faq-cookie-profile-register.story.md
   - https://github.com/laraxot/module_techplanner_fila5/milestones
   - https://github.com/laraxot/module_techplanner_fila5/issues/24
 qmd: "bmad story TechPlanner github milestones issues discussions quota doppioni partita IVA codice fiscale 404"

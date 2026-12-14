@@ -4,11 +4,11 @@ declare(strict_types=1);
 
 namespace Modules\TechPlanner\Contracts;
 
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 
 // use Modules\TechPlanner\Models\JobRole;
 
-// * @property Collection|ProductContract[]   $products
+// * @property EloquentCollection|ProductContract[]   $products
 
 /**
  * Modules\TechPlanner\Contracts\PivotContract.

@@ -11,8 +11,8 @@ related:
   - ../wiki/entities/client.md
   - ../wiki/concepts/competitor-landscape.md
   - ../../../../../docs/research/market-fsm-competitors-research.md
-  - unified-controls-parental.story.md
-  - clients-distance-sort.story.md
+  - 0009-unified-controls-parental.story.md
+  - 0007-clients-distance-sort.story.md
 ---
 
 # Controls expiry workflow — alerts, recurrence, filters

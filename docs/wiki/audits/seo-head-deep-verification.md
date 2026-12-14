@@ -14,12 +14,12 @@ discussions:
   - "https://github.com/laraxot/base_techplanner_fila5/discussions/10"
 related:
   - ../index.md
-  - ../../../../../../docs/stories/seo-head-maximum-schema-org-hreflang.story.md
+  - ../../../../../../docs/stories/0011-seo-head-maximum-schema-org-hreflang.story.md
 ---
 
 # Verifica profonda del `<head>` di Two (TechPlanner)
 
-Sessione 97f16a39 (corsia C), 2026-10-30, solo GET su `http://192.168.1.40:8000` (tema Two). Hub pubblico: `docs/stories/seo-head-maximum-schema-org-hreflang.story.md`.
+Sessione 97f16a39 (corsia C), 2026-10-30, solo GET su `http://192.168.1.40:8000` (tema Two). Hub pubblico: `docs/stories/0011-seo-head-maximum-schema-org-hreflang.story.md`.
 Questo audit appartiene al modulo TechPlanner perché descrive il brand, il tenant e il tema pubblico di questo progetto. `bashscripts` deve contenere solo procedure e conoscenza riutilizzabile tra progetti; qui registriamo invece misure, decisioni e debito SEO specifici di TechPlanner.
 Completa `units/theme-two-audit.md` (TWO-006 SEO, TWO-007 asset) e `units/module-seo-audit.md`, scritti prima che il componente `Head` esistesse.
 

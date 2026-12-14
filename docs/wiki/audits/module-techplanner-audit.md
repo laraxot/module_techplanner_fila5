@@ -72,7 +72,7 @@ Dal JSON (`metrics/module-TechPlanner.json`) e dalle mie misure.
 | Docs | 94 `.md`; 67 senza frontmatter; 3 nomi fuori convenzione piu' le due storie `2026-10-06-*`; 58 link rotti su 236 (contati da me su tutta `docs/`) | |
 | Stato git | 10 file modificati e 1 untracked, tutti di un'altra sessione | vedi sotto |
 
-**Modifiche non committate di altre sessioni** (non toccate). Sono la passata "mobile UX" (`docs/stories/mobile-ux-pass.story.md`, untracked) su 7 tabelle/form, piu' `lang/en/device.php` e i due indici docs. Stato attuale: coerente e innocuo.
+**Modifiche non committate di altre sessioni** (non toccate). Sono la passata "mobile UX" (`docs/stories/0007-mobile-ux-pass.story.md`, untracked) su 7 tabelle/form, piu' `lang/en/device.php` e i due indici docs. Stato attuale: coerente e innocuo.
 - Colonne `id`, `created_at`, `updated_at` nascoste di default (`toggleable`), colonne secondarie con `visibleFrom('md')`, `autocomplete(false)` sulle matricole, `duration` come `integer()->minValue(0)`.
 - `DevicesTable.php:22-25` passa dal `client_id` grezzo a `client.company_name`: miglioramento reale. Filament carica la relazione da solo (`vendor/filament/tables/src/Concerns/HasRecords.php:66`), quindi non c'e' N+1.
 - La chiave `techplanner::device.fields.client_id.label` e' stata aggiunta in `it` e `en`, ma **manca in `de`** (verificato): in tedesco compare la chiave grezza.
@@ -182,7 +182,7 @@ Nel modulo non c'e' nessun file `*audit*.md`. Fanno da audit precedenti:
 4. `api-reference.md`: proprieta' `business_name`, `legal_representative_id`, `medical_director_id` e relazioni `BelongsTo`: **falso**, sono `hasMany` e le colonne non esistono; non esistono rotte API (`routes/api.php` vuoto).
 5. `code-quality-improvement-report.md`: "141 senza strict types": **falso** oggi.
 
-**Salute docs.** `README.md` (254 righe, "Ultima modifica 2025-01-23") e `index.md`/`00-index.md` esistono, ma `00-index.md` e' fermo a "13 Dicembre 2025". 67 `.md` su 94 senza frontmatter (la maggior parte sotto `docs/wiki/`, `models/`, `concepts/`). Nomi fuori convenzione: `filosofia_modulo_techplanner.md`, `filament_v4_upgrade_notes.md`, `concepts/PHILOSOPHY.md`, `wiki/**/INDEX.md`, le due storie `2026-10-06-*`. 58 link rotti su 236 (esempi: `README.md` verso `./business-logic.md`, `./api-documentation.md`, `./phpstan-complete-fixes-2025.md`). `docs-archive-2026/` e' vuota. La storia `mobile-ux-pass.story.md` (untracked) e' ben formata.
+**Salute docs.** `README.md` (254 righe, "Ultima modifica 2025-01-23") e `index.md`/`00-index.md` esistono, ma `00-index.md` e' fermo a "13 Dicembre 2025". 67 `.md` su 94 senza frontmatter (la maggior parte sotto `docs/wiki/`, `models/`, `concepts/`). Nomi fuori convenzione: `filosofia_modulo_techplanner.md`, `filament_v4_upgrade_notes.md`, `concepts/PHILOSOPHY.md`, `wiki/**/INDEX.md`, le due storie `2026-10-06-*`. 58 link rotti su 236 (esempi: `README.md` verso `./business-logic.md`, `./api-documentation.md`, `./phpstan-complete-fixes-2025.md`). `docs-archive-2026/` e' vuota. La storia `0003-mobile-ux-pass.story.md` (untracked) e' ben formata.
 
 ## 8. Non verificato / limiti
 

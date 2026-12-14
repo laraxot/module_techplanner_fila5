@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Modules\TechPlanner\Models;
 
 use Illuminate\Database\Eloquent\Builder;
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Illuminate\Notifications\DatabaseNotification;
 use Illuminate\Notifications\DatabaseNotificationCollection;
 use Illuminate\Support\Carbon;
@@ -24,25 +24,25 @@ use Spatie\SchemalessAttributes\SchemalessAttributes;
  * @property SchemalessAttributes $extra
  * @property-read string $avatar
  * @property-read Profile|null $creator
- * @property-read Collection<int, DeviceUser> $deviceUsers
+ * @property-read EloquentCollection<int, DeviceUser> $deviceUsers
  * @property-read int|null $device_users_count
  * @property-read DeviceProfile|null $pivot
- * @property-read Collection<int, Device> $devices
+ * @property-read EloquentCollection<int, Device> $devices
  * @property-read int|null $devices_count
  * @property-read string|null $first_name
  * @property-read string|null $full_name
  * @property-read string|null $last_name
  * @property-read MediaCollection<int, Media> $media
  * @property-read int|null $media_count
- * @property-read Collection<int, DeviceUser> $mobileDeviceUsers
+ * @property-read EloquentCollection<int, DeviceUser> $mobileDeviceUsers
  * @property-read int|null $mobile_device_users_count
- * @property-read Collection<int, Device> $mobileDevices
+ * @property-read EloquentCollection<int, Device> $mobileDevices
  * @property-read int|null $mobile_devices_count
  * @property-read DatabaseNotificationCollection<int, DatabaseNotification> $notifications
  * @property-read int|null $notifications_count
- * @property-read Collection<int, Permission> $permissions
+ * @property-read EloquentCollection<int, Permission> $permissions
  * @property-read int|null $permissions_count
- * @property-read Collection<int, Role> $roles
+ * @property-read EloquentCollection<int, Role> $roles
  * @property-read int|null $roles_count
  * @property-read Profile|null $updater
  * @property-read User|null $user

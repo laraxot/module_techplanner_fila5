@@ -10,7 +10,7 @@ qmd: "techplanner mobile ux clienti appuntamenti dispositivi tabelle card visibl
 related:
   - ../../../UI/docs/bmad/filament-blueprint.md
   - ../../../UI/docs/table-layout-toggle.md
-  - ../../../UI/docs/stories/mobile-ux-pass.story.md
+  - ../../../UI/docs/stories/0007-mobile-ux-pass.story.md
 ---
 
 # TechPlanner, passata UX mobile

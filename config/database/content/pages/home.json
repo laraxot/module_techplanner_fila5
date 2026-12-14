@@ -14,13 +14,30 @@
                 "slug": "hero-section",
                 "data": {
                     "view": "pub_theme::components.blocks.hero.simple",
-                    "title": "Consulenza Sicurezza e Conformità per Studi Professionali",
-                    "subtitle": "Specialisti in radioprotezione, elettromedicali e sicurezza per studi dentistici e cliniche veterinarie. Consulenza per la conformità al D.Lgs 101/2020 e per la tutela di pazienti e operatori.",
+                    "title": "Radioprotezione e verifiche elettromedicali per studi dentistici e veterinari",
+                    "subtitle": "Esperto di radioprotezione, controlli RX e verifiche elettromedicali CEI EN 62353 per studi dentistici e cliniche veterinarie in Veneto.",
                     "primary_cta_label": "Richiedi Consulenza",
                     "primary_cta_url": "{{ route('container0.index',['container0'=>'contacts']) }}",
                     "secondary_cta_label": "Scopri i Servizi",
                     "secondary_cta_url": "{{ route('container0.index',['container0'=>'services']) }}",
                     "image": "/images/hero-bg-2000.jpg"
+                }
+            },
+            {
+                "type": "seasonal",
+                "slug": "seasonal-notice",
+                "data": {
+                    "view": "pub_theme::components.blocks.seasonal.notice",
+                    "title": "Buone feste da Sottana Service!",
+                    "text": "Lo studio è chiuso da giovedì 24 dicembre 2026 a mercoledì 6 gennaio 2027 e riapre giovedì 7 gennaio 2027. Puoi scriverci anche durante le feste: ti rispondiamo dalla riapertura.",
+                    "image": "/themes/Two/images/mail/christmas-2026/elephant-santa.svg",
+                    "image_alt": "L'elefante di Sottana Service con il cappello da Babbo Natale sotto la neve",
+                    "calendar_url": "/themes/Two/images/mail/christmas-2026/chiusura-feste-2026.ics",
+                    "calendar_label": "Aggiungi la chiusura al calendario",
+                    "contact_label": "Scrivici",
+                    "contact_url": "{{ route('container0.index',['container0'=>'contacts']) }}",
+                    "visible_from": "2026-12-01",
+                    "visible_until": "2027-01-06"
                 }
             },
             {
@@ -40,8 +57,8 @@
                             "cta": "Scopri di più"
                         },
                         {
-                            "title": "Controllo apparecchiature radiografiche ed elettromedicali",
-                            "description": "Verifiche periodiche di sicurezza e funzionalità su apparecchiature radiologiche (RX, OPT, CBCT) e dispositivi elettromedicali (IEC 62353).",
+                            "title": "Controllo apparecchiature radiografiche",
+                            "description": "Prove di accettazione e controlli di qualità periodici su RX endorali, ortopantomografi (OPT) e CBCT, con relazione tecnica.",
                             "icon": "heroicon-o-wrench-screwdriver",
                             "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'controllo-apparecchiature-radiografiche']) }}",
                             "cta": "Scopri di più"
@@ -51,6 +68,27 @@
                             "description": "Redazione e aggiornamento di tutti i documenti obbligatori: DVR, relazioni tecniche, nomine degli esperti di radioprotezione e registri di controllo.",
                             "icon": "heroicon-o-clipboard-document",
                             "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'documentazione']) }}",
+                            "cta": "Scopri di più"
+                        },
+                        {
+                            "title": "Radioprotezione",
+                            "description": "Incarico di esperto di radioprotezione secondo il D.Lgs 101/2020: valutazioni, verifiche annuali, norme interne e formazione del personale.",
+                            "icon": "heroicon-o-shield-exclamation",
+                            "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'radioprotezione']) }}",
+                            "cta": "Scopri di più"
+                        },
+                        {
+                            "title": "Verifiche elettromedicali",
+                            "description": "Verifiche di sicurezza elettrica CEI EN 62353 su riuniti, ablatori, monitor e apparecchi radiologici, con verbale per ogni apparecchio.",
+                            "icon": "heroicon-o-bolt",
+                            "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'elettromedicali']) }}",
+                            "cta": "Scopri di più"
+                        },
+                        {
+                            "title": "Registrazione STRIMS",
+                            "description": "Registrazione al portale STRIMS dell'ISIN, inventario degli apparecchi RX e comunicazioni trimestrali e annuali per conto dello studio.",
+                            "icon": "heroicon-o-clipboard-document-check",
+                            "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'strims']) }}",
                             "cta": "Scopri di più"
                         }
                     ]
@@ -177,6 +215,23 @@
                 }
             },
             {
+                "type": "seasonal",
+                "slug": "seasonal-notice",
+                "data": {
+                    "view": "pub_theme::components.blocks.seasonal.notice",
+                    "title": "Happy holidays from Sottana Service!",
+                    "text": "Our office is closed from Thursday 24 December 2026 to Wednesday 6 January 2027 and reopens on Thursday 7 January 2027. You can still write to us: we will reply when we reopen.",
+                    "image": "/themes/Two/images/mail/christmas-2026/elephant-santa.svg",
+                    "image_alt": "The Sottana Service elephant wearing a Santa hat in the snow",
+                    "calendar_url": "/themes/Two/images/mail/christmas-2026/chiusura-feste-2026.ics",
+                    "calendar_label": "Add the closure to your calendar",
+                    "contact_label": "Write to us",
+                    "contact_url": "{{ route('container0.index',['container0'=>'contacts']) }}",
+                    "visible_from": "2026-12-01",
+                    "visible_until": "2027-01-06"
+                }
+            },
+            {
                 "type": "services-grid",
                 "slug": "main-services",
                 "data": {
@@ -235,7 +290,7 @@
         "en": []
     },
     "created_at": "2025-07-08T09:02:57.000000Z",
-    "updated_at": "2026-02-06T18:00:00.000000Z",
+    "updated_at": "2026-12-14T00:00:00.000000Z",
     "created_by": null,
     "updated_by": "01985ae8-8039-71ea-88c7-54ebce6295b0"
 }

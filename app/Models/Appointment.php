@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Modules\TechPlanner\Models;
 
 use Illuminate\Database\Eloquent\Builder;
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Database\Eloquent\SoftDeletes;
@@ -27,7 +27,7 @@ use Modules\TechPlanner\Enums\AppointmentStatusEnum;
  * @property string|null $deleted_at
  * @property string|null $deleted_by
  * @property-read Client $client
- * @property-read Collection<int, Machine> $machines
+ * @property-read EloquentCollection<int, Machine> $machines
  * @property-read int|null $machines_count
  *
  * @method static Builder<static>|Appointment newModelQuery()

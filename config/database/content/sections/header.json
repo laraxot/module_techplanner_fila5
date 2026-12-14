@@ -25,7 +25,7 @@
                         },
                         {
                             "label": "Chi Siamo",
-                            "url": "{{ route('container0.index',['container0'=>'about']) }}",
+                            "url": "{{ route('container0.index',['container0'=>'chi-siamo']) }}",
                             "type": "link"
                         },
                         {
@@ -40,7 +40,7 @@
                         },
                         {
                             "label": "FAQ",
-                            "url": "{{ route('container0.index',['container0'=>'faqs']) }}",
+                            "url": "{{ route('container0.index',['container0'=>'faq']) }}",
                             "type": "link"
                         },
                         {
@@ -71,7 +71,7 @@
                         },
                         {
                             "label": "About Us",
-                            "url": "{{ route('container0.index',['container0'=>'about']) }}",
+                            "url": "{{ route('container0.index',['container0'=>'chi-siamo']) }}",
                             "type": "link"
                         },
                         {
@@ -86,7 +86,7 @@
                         },
                         {
                             "label": "FAQ",
-                            "url": "{{ route('container0.index',['container0'=>'faqs']) }}",
+                            "url": "{{ route('container0.index',['container0'=>'faq']) }}",
                             "type": "link"
                         },
                         {
@@ -117,7 +117,7 @@
                         },
                         {
                             "label": "Über Uns",
-                            "url": "{{ route('container0.index',['container0'=>'about']) }}",
+                            "url": "{{ route('container0.index',['container0'=>'chi-siamo']) }}",
                             "type": "link"
                         },
                         {
@@ -132,7 +132,7 @@
                         },
                         {
                             "label": "FAQ",
-                            "url": "{{ route('container0.index',['container0'=>'faqs']) }}",
+                            "url": "{{ route('container0.index',['container0'=>'faq']) }}",
                             "type": "link"
                         },
                         {

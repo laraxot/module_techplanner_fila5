@@ -1,8 +1,8 @@
 {
     "id": "sicurezza-elettromedicali",
     "title": {
-        "it": "La sicurezza elettrica degli elettromedicali: perché la verifica IEC 62353 è fondamentale",
-        "en": "Electrical safety of electromedical devices: why IEC 62353 is fundamental"
+        "it": "Verifiche elettromedicali: ogni quanto farle",
+        "en": "Electromedical device safety tests: how often"
     },
     "slug": "sicurezza-elettromedicali",
     "content_blocks": {
@@ -12,9 +12,9 @@
                 "slug": "article-hero",
                 "data": {
                     "view": "pub_theme::components.blocks.hero.internal",
-                    "title": "Sicurezza Elettrica IEC 62353",
-                    "subtitle": "Tutto quello che c'è da sapere sulle verifiche periodiche per le apparecchiature elettromedicali.",
-                    "image": "/images/hero-bg-2000.jpg"
+                    "title": "Verifiche elettromedicali nello studio: ogni quanto farle e cosa si controlla",
+                    "subtitle": "Ogni quanto fare le verifiche di sicurezza elettrica CEI EN 62353 negli studi dentistici e veterinari, cosa si misura e quali documenti conservare.",
+                    "image": "/themes/Two/images/medical-equipment-control.jpg"
                 }
             },
             {
@@ -22,7 +22,54 @@
                 "slug": "article-body",
                 "data": {
                     "view": "pub_theme::components.blocks.content.simple",
-                    "content": "<p class='mb-6 font-semibold text-lg'>L'utilizzo di apparecchiature elettromedicali comporta rischi intrinseci che non possono essere trascurati.</p><p class='mb-4'>La norma IEC 62353 definisce i test di sicurezza elettrica da eseguire sulle apparecchiature elettromedicali o sui sistemi elettromedicali dopo riparazioni o durante i test periodici. L'obiettivo è prevenire shock elettrici a pazienti e staff.</p><h2 class='text-2xl font-bold mt-8 mb-4'>Le Correnti di Dispersione</h2><p class='mb-4'>Uno dei controlli più critici riguarda la misurazione delle correnti di dispersione verso il paziente e verso terra. Anche piccoli valori di corrente, impercettibili per una persona sana, possono essere letali per un paziente collegato a più apparecchiature o in condizioni di fragilità.</p><h2 class='text-2xl font-bold mt-8 mb-4'>Misura della Resistenza di Terra</h2><p class='mb-4'>Verificare la continuità del conduttore di protezione è il primo passo per assicurare che, in caso di guasto, la corrente venga scaricata correttamente verso terra senza attraversare il corpo umano.</p>"
+                    "content": "<p><em>Di Marco Sottana, Sottana Service · aggiornato il 12 dicembre 2026</em></p>\n<p>Riuniti, ablatori, micromotori, lampade fotopolimerizzatrici, apparecchi radiologici e, nelle cliniche veterinarie, monitor multiparametrici, elettrobisturi e apparecchi per anestesia: sono tutti <strong>apparecchi elettromedicali</strong>. Toccano il paziente o gli stanno molto vicino, e un guasto all'isolamento può far passare una corrente pericolosa proprio attraverso di lui. Per questo vanno verificati periodicamente, con prove strumentali e non solo a vista.</p>\n<h2>Perché le verifiche sono obbligatorie</h2>\n<p>Per lo studio gli elettromedicali sono anche <strong>attrezzature di lavoro</strong>. Il D.Lgs 81/2008 chiede al datore di lavoro di mantenerle sicure nel tempo, con controlli e manutenzione secondo le istruzioni del fabbricante, e di proteggere lavoratori e pazienti dai rischi elettrici. La norma tecnica che dice <em>come</em> verificarle è la <strong>CEI EN 62353</strong>, che nella classificazione CEI è la <strong>CEI 62-148</strong>: sono la stessa norma con due sigle.</p>\n<h2>Ogni quanto vanno fatte le verifiche elettromedicali</h2>\n<p>La periodicità non è un numero fisso scritto nella legge. Si decide in quest'ordine:</p>\n<ol>\n<li><strong>Le istruzioni del fabbricante.</strong> Se il manuale dell'apparecchio indica intervallo e tipo di prove, valgono quelle.</li>\n<li><strong>La CEI EN 62353.</strong> In mancanza di indicazioni del fabbricante, la norma prevede un intervallo tra <strong>6 e 36 mesi</strong>, scelto in base al rischio dell'apparecchio, a quanto viene usato e a dove si trova.</li>\n<li><strong>La prassi per gli studi.</strong> Lo studio dentistico è di solito un locale medico di gruppo 1: per i suoi apparecchi la guida CEI indica una verifica <strong>almeno ogni due anni</strong>. Per apparecchi usati molto, o in locali di gruppo 2 come le sale chirurgiche, si sceglie un intervallo più breve, spesso annuale.</li>\n</ol>\n<p>Indipendentemente dalla scadenza, la verifica va ripetuta <strong>dopo ogni riparazione</strong> o intervento che possa aver toccato la sicurezza elettrica, e va eseguita una prima volta quando l'apparecchio entra in servizio, per avere i valori di riferimento.</p>\n<h2>Cosa si misura secondo la CEI EN 62353</h2>\n<ul>\n<li><strong>Esame a vista</strong> di involucro, cavo di alimentazione, spina, connettori e parti applicate al paziente.</li>\n<li><strong>Resistenza del conduttore di protezione</strong>, per gli apparecchi di classe I: in caso di guasto la corrente deve scaricarsi a terra e non sulle persone.</li>\n<li><strong>Resistenza di isolamento</strong>, quando il fabbricante e la norma la prevedono.</li>\n<li><strong>Correnti di dispersione</strong> dell'apparecchio e delle parti applicate, misurate con il metodo adatto all'apparecchio (alternativo, diretto o differenziale).</li>\n<li><strong>Prova funzionale</strong>: l'apparecchio deve fare ciò per cui è costruito, compresi i dispositivi di sicurezza.</li>\n</ul>\n<p>Ogni prova si esegue con un analizzatore di sicurezza elettrica tarato e si conclude con un <strong>verbale per ciascun apparecchio</strong>: valori misurati, esito, strumento usato, data della verifica successiva.</p>\n<h2>Non confonderla con la verifica dell'impianto elettrico</h2>\n<p>La verifica degli elettromedicali riguarda gli <em>apparecchi</em>. L'<em>impianto</em> elettrico dello studio ha adempimenti propri: le verifiche dei locali medici secondo la CEI 64-8 (sezione 710) e la verifica periodica dell'impianto di messa a terra prevista dal DPR 462/2001, che per i locali adibiti ad uso medico è biennale. Sono controlli diversi, con documenti diversi: servono tutti e due.</p>\n<h2>Quanto costa una verifica degli elettromedicali</h2>\n<p>Il costo dipende soprattutto dal <strong>numero e dal tipo di apparecchi</strong> (classe di isolamento, parti applicate, apparecchi radiologici) e da quante cose si fanno nello stesso sopralluogo. Unire in una sola visita le verifiche elettriche e il <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'controllo-apparecchiature-radiografiche']) }}\">controllo delle apparecchiature radiografiche</a> riduce i tempi per lo studio e il costo complessivo. Per un preventivo basta l'elenco degli apparecchi con marca e modello.</p>\n<h2>Cosa conservare in studio</h2>\n<ul>\n<li>L'inventario degli elettromedicali, con marca, modello e numero di serie.</li>\n<li>I verbali delle verifiche, apparecchio per apparecchio.</li>\n<li>I manuali d'uso, dove il fabbricante indica la periodicità.</li>\n<li>Uno scadenzario con le date delle prossime verifiche.</li>\n</ul>\n<p>Sono i documenti che chiedono gli organi di vigilanza (in Veneto lo SPISAL dell'ULSS) e, in caso di incidente, l'assicurazione.</p>\n<h2>Come lavoriamo</h2>\n<p>Eseguiamo le <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'elettromedicali']) }}\">verifiche elettromedicali secondo la CEI EN 62353</a> negli studi dentistici e nelle cliniche veterinarie di Treviso, Venezia, Padova e del resto del Veneto. Concordiamo l'orario per non fermare i pazienti, rilasciamo il verbale per ogni apparecchio e teniamo noi lo scadenzario delle verifiche successive.</p>"
+                }
+            },
+            {
+                "type": "faq",
+                "slug": "article-faq",
+                "data": {
+                    "view": "pub_theme::components.blocks.faq.accordion",
+                    "title": "Domande frequenti sulle verifiche elettromedicali",
+                    "subtitle": "",
+                    "categories": [
+                        {
+                            "name": "Domande frequenti sulle verifiche elettromedicali",
+                            "questions": [
+                                {
+                                    "question": "Ogni quanto vanno verificati gli elettromedicali di uno studio dentistico?",
+                                    "answer": "Secondo le istruzioni del fabbricante; in mancanza, la CEI EN 62353 prevede un intervallo tra 6 e 36 mesi e per gli studi dentistici (locali di gruppo 1) la prassi è almeno ogni due anni. Dopo ogni riparazione la verifica va ripetuta."
+                                },
+                                {
+                                    "question": "La verifica degli elettromedicali è obbligatoria?",
+                                    "answer": "Sì: gli elettromedicali sono attrezzature di lavoro e il D.Lgs 81/2008 obbliga il datore di lavoro a mantenerle sicure con controlli periodici. La CEI EN 62353 indica come eseguirli."
+                                },
+                                {
+                                    "question": "Che differenza c'è tra CEI EN 62353 e CEI 62-148?",
+                                    "answer": "Nessuna: CEI 62-148 è la sigla con cui il CEI classifica la norma CEI EN 62353 sulle verifiche periodiche e dopo riparazione degli apparecchi elettromedicali."
+                                },
+                                {
+                                    "question": "La verifica elettrica sostituisce il controllo dell'apparecchio RX?",
+                                    "answer": "No. Sull'apparecchio radiologico servono sia la verifica di sicurezza elettrica sia i controlli di qualità e la sorveglianza di radioprotezione previsti dal D.Lgs 101/2020. Si possono fare nella stessa visita."
+                                },
+                                {
+                                    "question": "Che cosa ricevo dopo la verifica?",
+                                    "answer": "Un verbale per ogni apparecchio con le misure, l'esito e la data della verifica successiva, da conservare con l'inventario degli elettromedicali."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            {
+                "type": "cta",
+                "slug": "contact-cta",
+                "data": {
+                    "view": "pub_theme::components.blocks.cta.simple",
+                    "title": "Devi verificare gli elettromedicali dello studio?",
+                    "description": "Mandaci l'elenco degli apparecchi: ti proponiamo una data e un preventivo per verifiche e verbali.",
+                    "primary_cta_label": "Richiedi un preventivo",
+                    "primary_cta_url": "{{ route('container0.index',['container0'=>'contacts']) }}"
                 }
             },
             {
@@ -30,9 +77,11 @@
                 "slug": "share-links",
                 "data": {
                     "view": "pub_theme::components.blocks.share.links",
-                    "text": "La sicurezza elettrica degli elettromedicali: perché la verifica IEC 62353 è fondamentale"
+                    "text": "Verifiche elettromedicali nello studio: ogni quanto farle e cosa si controlla"
                 }
             }
         ]
-    }
+    },
+    "created_at": "2026-02-07T00:00:00.000000Z",
+    "updated_at": "2026-12-12T00:00:00.000000Z"
 }

@@ -11,6 +11,12 @@ return [
         'sort' => 10,
     ],
     'actions' => [
+        'toggleBanned' => [
+            'ban' => 'Escludi dalla lista',
+            'unban' => 'Riammetti nella lista',
+            'banned' => ['title' => ':name escluso', 'body' => 'Non compare più nella lista né in «seleziona tutti». Per rivederlo: filtro «Escluso».'],
+            'unbanned' => ['title' => ':name riammesso', 'body' => 'Torna nella lista dei clienti.'],
+        ],
         'create' => [
             'label' => 'Nuovo Cliente',
             'tooltip' => '',
@@ -182,6 +188,11 @@ return [
             'failed_title' => 'Geocoding non riuscito',
             'success_title' => 'Coordinate aggiornate dall\'indirizzo',
         ],
+        'createAnother' => [
+            'label' => 'createAnother',
+            'icon' => 'createAnother',
+            'tooltip' => 'createAnother',
+        ],
     ],
     'fields' => [
         'id' => [
@@ -260,6 +271,18 @@ return [
             'label' => 'Codice Fiscale',
             'description' => 'fiscal_code',
             'helper_text' => '',
+            'placeholder' => '',
+        ],
+        'website' => [
+            'label' => 'Sito internet',
+            'description' => 'website',
+            'helper_text' => '',
+            'placeholder' => 'https://',
+        ],
+        'is_banned' => [
+            'label' => 'Escluso',
+            'description' => 'is_banned',
+            'helper_text' => 'Fuori dalla lista dei clienti e da «seleziona tutti». Lo rivedi col filtro «Escluso».',
             'placeholder' => '',
         ],
         'competent_health_unit' => [
@@ -513,6 +536,9 @@ return [
     'label' => 'Cliente',
     'plural_label' => 'Clienti',
     'filters' => [
+        'is_banned' => [
+            'label' => 'Escluso',
+        ],
         'has_controls' => [
             'label' => 'Ha controlli registrati',
         ],

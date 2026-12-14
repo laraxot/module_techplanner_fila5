@@ -1,0 +1,87 @@
+{
+    "id": "esperto-di-radioprotezione-cosa-fa",
+    "title": {
+        "it": "Esperto di radioprotezione: cosa fa",
+        "en": "Radiation protection expert: what they do"
+    },
+    "slug": "esperto-di-radioprotezione-cosa-fa",
+    "content_blocks": {
+        "it": [
+            {
+                "type": "hero",
+                "slug": "article-hero",
+                "data": {
+                    "view": "pub_theme::components.blocks.hero.internal",
+                    "title": "Esperto di radioprotezione: cosa fa nello studio dentistico e veterinario",
+                    "subtitle": "Chi è l'esperto di radioprotezione, quando va nominato e cosa fa ogni anno nello studio dentistico o veterinario secondo il D.Lgs 101/2020.",
+                    "image": "/themes/Two/images/sector-dental.jpg"
+                }
+            },
+            {
+                "type": "content",
+                "slug": "article-body",
+                "data": {
+                    "view": "pub_theme::components.blocks.content.simple",
+                    "content": "<p><em>Di Marco Sottana, Sottana Service · aggiornato il 12 dicembre 2026</em></p>\n<p>Basta un solo apparecchio RX endorale per avere bisogno di un <strong>esperto di radioprotezione</strong>. È la figura che, per conto del titolare dello studio, garantisce la sorveglianza fisica: che le radiazioni restino dove devono stare e che lavoratori, pazienti e pubblico siano protetti. Fino al 2020 si chiamava <em>esperto qualificato</em>; il D.Lgs 101/2020 ne ha cambiato il nome e precisato i compiti.</p>\n<h2>Chi è l'esperto di radioprotezione</h2>\n<p>È un professionista abilitato e iscritto nell'<strong>elenco nominativo degli esperti di radioprotezione</strong> tenuto presso il Ministero del Lavoro. L'abilitazione ha quattro gradi (art. 129): primo, secondo, terzo sanitario e terzo, crescenti per complessità delle sorgenti. Per gli apparecchi radiologici di uno studio dentistico o veterinario, con tensione inferiore a 400 kV, basta il primo grado.</p>\n<h2>Quando va nominato</h2>\n<p>Il titolare che usa apparecchi radiologici (RX endorale, ortopantomografo, CBCT, radiologico veterinario) deve nominare l'esperto di radioprotezione <strong>prima di iniziare l'attività</strong>, con un incarico scritto che l'esperto accetta per iscritto. Lo stesso vale quando cambia l'esperto: il titolare deve assicurare che la sorveglianza continui senza interruzioni e passare al nuovo incaricato misure e documenti.</p>\n<h2>Cosa fa, in concreto</h2>\n<ol>\n<li><strong>Valuta il rischio prima dell'avvio.</strong> Redige la relazione scritta prevista dall'art. 109 del D.Lgs 101/2020, che accompagna la <a href=\"{{ route('blog.show',['slug'=>'notifica-preventiva-pratica-radiologica']) }}\">notifica della pratica radiologica</a> agli enti e va firmata con data certa.</li>\n<li><strong>Verifica le nuove installazioni.</strong> Esamina in anticipo il progetto dell'installazione e rilascia il benestare, poi esegue la prima verifica delle installazioni nuove o modificate (art. 130).</li>\n<li><strong>Esegue la sorveglianza fisica periodica, almeno una volta l'anno</strong> (art. 131, comma 1, lettera c): controlla l'efficacia di schermature, dispositivi e procedure, la classificazione delle zone e la segnaletica.</li>\n<li><strong>Classifica lavoratori e zone</strong> e valuta se servono dosimetri personali o ambientali.</li>\n<li><strong>Scrive le norme interne</strong> di radioprotezione e tiene la documentazione di sorveglianza fisica.</li>\n<li><strong>Forma i lavoratori</strong>, insieme al medico autorizzato quando previsto (art. 111): <a href=\"{{ route('blog.show',['slug'=>'formazione-radioprotezione-odontoiatri']) }}\">come funziona la formazione in radioprotezione</a>.</li>\n</ol>\n<p>Per gli apparecchi endorali fino a 70 kV, a basso rischio, lo studio può affidare all'esperto di radioprotezione già incaricato anche il ruolo dello specialista in fisica medica, dandone comunicazione all'organo di vigilanza. In pratica una sola persona segue sia la protezione dei lavoratori sia i <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'controllo-apparecchiature-radiografiche']) }}\">controlli di qualità degli apparecchi</a>.</p>\n<h2>Cosa resta allo studio</h2>\n<ul>\n<li>La lettera di incarico con l'accettazione dell'esperto.</li>\n<li>La relazione dell'art. 109 e le relazioni delle verifiche periodiche.</li>\n<li>Le norme interne, esposte o consegnate al personale.</li>\n<li>Gli attestati della formazione del personale.</li>\n</ul>\n<p>Anche gli odontoiatri che collaborano con lo studio, compresi i liberi professionisti, devono acquisire la relazione dell'esperto di radioprotezione della struttura e informarlo dell'attività che svolgeranno.</p>\n<h2>Come lavoriamo</h2>\n<p>Assumiamo l'incarico di <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'radioprotezione']) }}\">esperto di radioprotezione per studi dentistici e cliniche veterinarie</a> in Veneto: relazione iniziale, verifiche annuali, controlli di qualità, formazione del personale e documenti pronti per le ispezioni, con un unico scadenzario.</p>"
+                }
+            },
+            {
+                "type": "faq",
+                "slug": "article-faq",
+                "data": {
+                    "view": "pub_theme::components.blocks.faq.accordion",
+                    "title": "Domande frequenti sull'esperto di radioprotezione",
+                    "subtitle": "",
+                    "categories": [
+                        {
+                            "name": "Domande frequenti sull'esperto di radioprotezione",
+                            "questions": [
+                                {
+                                    "question": "Serve l'esperto di radioprotezione anche per un solo RX endorale?",
+                                    "answer": "Sì. Qualunque apparecchio radiologico, anche un solo endorale, rientra nel D.Lgs 101/2020 e richiede la sorveglianza fisica di un esperto di radioprotezione."
+                                },
+                                {
+                                    "question": "Ogni quanto viene l'esperto di radioprotezione?",
+                                    "answer": "La sorveglianza fisica è almeno annuale (art. 131 del D.Lgs 101/2020), oltre alla prima verifica di ogni apparecchio nuovo o modificato."
+                                },
+                                {
+                                    "question": "Esperto qualificato ed esperto di radioprotezione sono la stessa figura?",
+                                    "answer": "Sì: con il D.Lgs 101/2020 l'esperto qualificato ha preso il nome di esperto di radioprotezione."
+                                },
+                                {
+                                    "question": "Come verifico che l'esperto sia abilitato?",
+                                    "answer": "Gli esperti di radioprotezione sono iscritti in un elenco nominativo tenuto presso il Ministero del Lavoro, con l'indicazione del grado di abilitazione."
+                                },
+                                {
+                                    "question": "L'esperto di radioprotezione può fare anche i controlli di qualità?",
+                                    "answer": "Per gli apparecchi endorali fino a 70 kV lo studio può affidargli anche il ruolo dello specialista in fisica medica, previa comunicazione all'organo di vigilanza."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            {
+                "type": "cta",
+                "slug": "contact-cta",
+                "data": {
+                    "view": "pub_theme::components.blocks.cta.simple",
+                    "title": "Cerchi un esperto di radioprotezione in Veneto?",
+                    "description": "Raccontaci quali apparecchi usi: ti spieghiamo cosa serve allo studio e ti mandiamo un preventivo.",
+                    "primary_cta_label": "Richiedi un preventivo",
+                    "primary_cta_url": "{{ route('container0.index',['container0'=>'contacts']) }}"
+                }
+            },
+            {
+                "type": "share",
+                "slug": "share-links",
+                "data": {
+                    "view": "pub_theme::components.blocks.share.links",
+                    "text": "Esperto di radioprotezione: cosa fa nello studio dentistico e veterinario"
+                }
+            }
+        ]
+    },
+    "created_at": "2026-12-12T00:00:00.000000Z",
+    "updated_at": "2026-12-13T00:00:00.000000Z"
+}

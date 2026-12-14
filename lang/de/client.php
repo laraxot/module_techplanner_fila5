@@ -10,6 +10,12 @@ return [
         'sort' => 30,
     ],
     'actions' => [
+        'toggleBanned' => [
+            'ban' => 'Aus der Liste ausschließen',
+            'unban' => 'Wieder aufnehmen',
+            'banned' => ['title' => ':name ausgeschlossen', 'body' => 'Nicht mehr in der Liste oder in „Alle auswählen“. Wieder anzeigen: Filter „Ausgeschlossen“.'],
+            'unbanned' => ['title' => ':name wieder aufgenommen', 'body' => 'Wieder in der Kundenliste.'],
+        ],
         'create' => [
             'label' => 'Neuer Kunde',
         ],
@@ -111,6 +117,18 @@ return [
             'description' => 'fiscal_code',
             'helper_text' => 'fiscal_code',
             'placeholder' => 'fiscal_code',
+        ],
+        'website' => [
+            'label' => 'Webseite',
+            'description' => 'website',
+            'helper_text' => '',
+            'placeholder' => 'https://',
+        ],
+        'is_banned' => [
+            'label' => 'Ausgeschlossen',
+            'description' => 'is_banned',
+            'helper_text' => 'Nicht in der Kundenliste und nicht in „Alle auswählen“. Filter „Ausgeschlossen“ zeigt ihn.',
+            'placeholder' => '',
         ],
         'competent_health_unit' => [
             'label' => 'Zuständige Gesundheitsbehörde',
@@ -300,6 +318,9 @@ return [
         ],
     ],
     'filters' => [
+        'is_banned' => [
+            'label' => 'Ausgeschlossen',
+        ],
         'has_controls' => ['label' => 'Hat erfasste Kontrollen'],
         'controls_expiring' => ['label' => 'Kontrollen laufen ab (30 Tage)'],
         'last_appointment_type' => ['label' => 'Letzter Termin nach Typ', 'none' => 'Kein Termin'],

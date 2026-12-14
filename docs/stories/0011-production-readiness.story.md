@@ -8,7 +8,7 @@ tags: [bmad, story, techplanner, produzione, policy, soft-delete, dashboard, dep
 related:
   - ../../../../../docs/audit/BACKLOG_AND_ROADMAP.md
   - ../../../../../docs/audit/RELEASE.md
-  - ./device-verifications-fix.story.md
+  - ./0006-device-verifications-fix.story.md
   - ../manual/manuale-uso.md
 ---
 

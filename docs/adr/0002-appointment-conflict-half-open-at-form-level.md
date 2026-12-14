@@ -7,7 +7,7 @@ updated: 2026-11-24
 related:
   - ../../app/Actions/CheckAppointmentConflictAction.php
   - ../../app/Filament/Resources/AppointmentResource/Schemas/AppointmentForm.php
-  - ../stories/appointment-conflict-detection.story.md
+  - ../stories/0012-appointment-conflict-detection.story.md
 ---
 
 # ADR: il doppio appuntamento del tecnico si blocca nel form, con intervallo semiaperto

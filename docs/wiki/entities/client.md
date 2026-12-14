@@ -15,8 +15,8 @@ related:
   - ./device.md
   - ./appointment.md
   - ../audits/module-techplanner-audit.md
-  - ../../stories/mobile-ux-pass.story.md
-  - ../../stories/clients-distance-sort.story.md
+  - ../../stories/0003-mobile-ux-pass.story.md
+  - ../../stories/0007-clients-distance-sort.story.md
   - ../../models-and-relationships.md
   - ../concepts/client-coordinate-editing-ux.md
 ---
@@ -130,4 +130,4 @@ eseguito sincronicamente nella richiesta della lista.
   in particolare TPL-017 e TPL-018.
 - Il pass UX mobile documenta esplicitamente che l'ordinamento per distanza è
   preesistente e non è stato chiuso dalla passata mobile:
-  [mobile-ux-pass.story.md](../../stories/mobile-ux-pass.story.md).
+  [0003-mobile-ux-pass.story.md](../../stories/0003-mobile-ux-pass.story.md).

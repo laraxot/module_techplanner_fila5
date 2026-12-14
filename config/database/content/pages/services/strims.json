@@ -1,0 +1,120 @@
+{
+    "id": "strims",
+    "title": {
+        "it": "Registrazione STRIMS per studi dentistici",
+        "en": "STRIMS registration for dental practices"
+    },
+    "slug": "strims",
+    "content_blocks": {
+        "it": [
+            {
+                "type": "hero",
+                "slug": "service-hero",
+                "data": {
+                    "view": "pub_theme::components.blocks.hero.internal",
+                    "title": "Registrazione STRIMS per studi dentistici e veterinari",
+                    "subtitle": "Registrazione al portale STRIMS dell'ISIN, inventario degli apparecchi RX e comunicazioni periodiche per studi dentistici e veterinari in Veneto.",
+                    "image": "/images/hero-bg-2000.jpg"
+                }
+            },
+            {
+                "type": "content-section",
+                "slug": "service-overview",
+                "data": {
+                    "view": "pub_theme::components.blocks.content.split",
+                    "title": "STRIMS in regola, senza pensarci",
+                    "content": "<p class='text-lg leading-relaxed text-gray-700'>Chi detiene un apparecchio radiologico, anche un solo RX endorale, deve essere registrato su STRIMS, il portale dell'ISIN, e tenere aggiornato l'elenco degli apparecchi. Sottana Service lo fa per conto dello studio: registrazione, inventario e comunicazioni a ogni acquisto o dismissione.</p><p class='mt-4 text-gray-600'>Lo studio conferma la delega una volta; al resto pensiamo noi, nello stesso scadenzario dei controlli di radioprotezione.</p>",
+                    "image": "/themes/Two/images/sector-dental.jpg",
+                    "image_alt": "Studio dentistico con riunito e apparecchio radiografico endorale",
+                    "reverse": false
+                }
+            },
+            {
+                "type": "features",
+                "slug": "service-details",
+                "data": {
+                    "view": "pub_theme::components.blocks.services.grid",
+                    "title": "Cosa facciamo su STRIMS",
+                    "subtitle": "Per studi dentistici, poliambulatori e cliniche veterinarie",
+                    "services": [
+                        {
+                            "title": "Registrazione e inventario",
+                            "description": "Pratica di registrazione firmata digitalmente e inventario iniziale con matricola, kV e mA di ogni apparecchio.",
+                            "icon": "heroicon-o-clipboard-document-check"
+                        },
+                        {
+                            "title": "Comunicazioni periodiche",
+                            "description": "Nuovi apparecchi ogni tre mesi, dismissioni ogni anno, variazioni quando cambia la comunicazione di pratica.",
+                            "icon": "heroicon-o-arrow-path"
+                        },
+                        {
+                            "title": "Verifica della posizione",
+                            "description": "Controllo che quanto registrato corrisponda agli apparecchi presenti in studio, prima di un'ispezione.",
+                            "icon": "heroicon-o-magnifying-glass"
+                        }
+                    ]
+                }
+            },
+            {
+                "type": "content",
+                "slug": "service-details-seo",
+                "data": {
+                    "view": "pub_theme::components.blocks.content.simple",
+                    "content": "<h2>Che cos'è STRIMS</h2>\n<p><strong>STRIMS</strong> è il <em>Sistema di Tracciabilità dei Rifiuti, dei Materiali radioattivi e delle Sorgenti di radiazioni ionizzanti</em>: il portale dell'ISIN (Ispettorato nazionale per la sicurezza nucleare e la radioprotezione) con cui lo Stato sa chi detiene sorgenti di radiazioni, dove e con quali caratteristiche. È previsto dall'<strong>art. 48 del D.Lgs 101/2020</strong> e si trova all'indirizzo strims.isinucleare.it.</p>\n<p>Per un apparecchio radiologico «sorgente» significa la macchina radiogena: anche un RX endorale, che non contiene materiale radioattivo, va registrato.</p>\n<h2>Chi deve registrarsi</h2>\n<ul>\n<li><strong>Studi dentistici e odontoiatrici</strong> e strutture sanitarie con apparecchi RX: l'obbligo è in vigore dal <strong>31 marzo 2023</strong>, dopo la proroga concessa al settore sanitario.</li>\n<li><strong>Ambulatori e cliniche veterinarie</strong>: l'uso veterinario non è esentato; per loro gli obblighi valgono dal 20 gennaio 2022.</li>\n</ul>\n<p>Si registra il <strong>titolare dello studio</strong>, cioè chi ha presentato la comunicazione preventiva di pratica, o la società tramite il legale rappresentante. Lo studio iscritto al Registro imprese usa il profilo «impresa»; lo studio professionale non iscritto usa il profilo «altra organizzazione». Chi usa apparecchi di cui non è titolare (per esempio un collaboratore) non si registra.</p>\n<p>Vanno dichiarati <strong>tutti gli apparecchi detenuti</strong>, compresi quelli non più usati ma ancora presenti in studio. Sono esclusi solo gli apparecchi in prova o in comodato per non più di trenta giorni.</p>\n<h2>Cosa va comunicato</h2>\n<ol>\n<li><strong>Pratica di registrazione</strong> dello studio e delle sue sedi, con gli estremi del provvedimento (la comunicazione preventiva di pratica inviata agli enti) e la sua copia in PDF. Va firmata digitalmente.</li>\n<li><strong>Inventario iniziale</strong>: per ogni apparecchio, il numero identificativo (di solito la matricola del tubo radiogeno) e i valori massimi di tensione (kV) e corrente (mA).</li>\n<li><strong>Nuovi apparecchi</strong>: si comunicano in forma cumulativa <strong>ogni tre mesi</strong>, contati dalla data di registrazione. Se l'apparecchio nuovo non era nella comunicazione di pratica registrata, serve anche una pratica di variazione con la nuova comunicazione inviata agli enti.</li>\n<li><strong>Apparecchi dismessi</strong>: le cessazioni si comunicano in forma cumulativa <strong>ogni anno</strong>, prima della data di smaltimento effettivo.</li>\n<li><strong>Cancellazione</strong>, quando lo studio chiude o non detiene più apparecchi.</li>\n</ol>\n<p>Le comunicazioni acquisite da STRIMS <strong>non si possono più modificare né cancellare</strong>: un dato sbagliato resta nel sistema. Conviene controllare matricole, valori e provvedimenti prima di trasmettere.</p>\n<h2>Accesso, firma e delega</h2>\n<p>Si entra con SPID di secondo livello, CIE o CNS. La pratica di registrazione e le variazioni vanno firmate con CNS o firma digitale; le comunicazioni di inventario no. Il titolare può <strong>delegare</strong> un terzo dotato di firma digitale, che compila e firma la pratica per suo conto: la delega va confermata dallo studio (via PEC per gli studi professionali). La registrazione non si può delegare a metà: chi la presenta segue anche l'inventario.</p>\n<h2>Cosa si rischia</h2>\n<p>La mancata registrazione o la mancata comunicazione dei dati è punita con una <strong>sanzione amministrativa da 2.000 a 6.000 euro</strong> (art. 218, comma 2, D.Lgs 101/2020). Gli errori più comuni che troviamo negli studi: apparecchi sostituiti e mai comunicati, vecchi RX ancora in magazzino non dichiarati, comunicazioni trimestrali dimenticate dopo l'acquisto di un nuovo OPT o CBCT.</p>\n<h2>Come lavoriamo</h2>\n<ol>\n<li><strong>Verifica</strong>: controlliamo se lo studio è già registrato e se l'inventario su STRIMS corrisponde agli apparecchi davvero presenti e alla comunicazione di pratica.</li>\n<li><strong>Registrazione e inventario</strong>: con la delega dello studio compiliamo, firmiamo e trasmettiamo pratica e inventario, con matricole e dati letti sugli apparecchi durante il sopralluogo.</li>\n<li><strong>Aggiornamenti</strong>: quando lo studio compra, sostituisce o smaltisce un apparecchio, prepariamo la comunicazione trimestrale o annuale e la variazione, insieme alle comunicazioni agli enti.</li>\n<li><strong>Un solo scadenzario</strong> con le verifiche di <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'radioprotezione']) }}\">radioprotezione</a>, i <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'controllo-apparecchiature-radiografiche']) }}\">controlli delle apparecchiature radiografiche</a> e le <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'documentazione']) }}\">autorizzazioni sanitarie</a>.</li>\n</ol>\n<p>Seguiamo studi dentistici e cliniche veterinarie di Treviso, Venezia, Padova e del resto del Veneto. Per sapere chi segue la parte tecnica nello studio: <a href=\"{{ route('blog.show',['slug'=>'esperto-di-radioprotezione-cosa-fa']) }}\">esperto di radioprotezione, cosa fa</a>. <a href=\"{{ route('container0.index',['container0'=>'contacts']) }}\">Contattaci</a> per una verifica della tua posizione STRIMS.</p>\n<p>Tutte le scadenze dello studio in una tabella: <a href=\"{{ route('blog.show',['slug'=>'scadenzario-radioprotezione-studio']) }}\">scadenzario di radioprotezione, RX, elettromedicali e STRIMS</a>.</p>"
+                }
+            },
+            {
+                "type": "faq",
+                "slug": "service-faq",
+                "data": {
+                    "view": "pub_theme::components.blocks.faq.accordion",
+                    "title": "Domande frequenti su STRIMS",
+                    "subtitle": "",
+                    "categories": [
+                        {
+                            "name": "STRIMS",
+                            "questions": [
+                                {
+                                    "question": "Lo studio dentistico deve registrarsi su STRIMS?",
+                                    "answer": "Sì: dal 31 marzo 2023 gli studi dentistici e odontoiatrici che detengono apparecchi radiologici, anche un solo RX endorale, devono registrarsi su STRIMS e comunicare l'inventario degli apparecchi (art. 48 del D.Lgs 101/2020)."
+                                },
+                                {
+                                    "question": "Anche le cliniche veterinarie?",
+                                    "answer": "Sì. L'uso veterinario non è esentato: ambulatori e cliniche veterinarie con apparecchi RX hanno l'obbligo di registrazione e comunicazione."
+                                },
+                                {
+                                    "question": "Ogni quanto vanno aggiornati i dati su STRIMS?",
+                                    "answer": "I nuovi apparecchi si comunicano in forma cumulativa ogni tre mesi e le dismissioni ogni anno, contando dalla data di registrazione."
+                                },
+                                {
+                                    "question": "Cosa serve per registrarsi?",
+                                    "answer": "SPID, CIE o CNS per entrare e una firma digitale per la pratica di registrazione, più gli estremi della comunicazione preventiva di pratica e matricola, kV e mA massimi di ogni apparecchio."
+                                },
+                                {
+                                    "question": "Posso delegare la registrazione?",
+                                    "answer": "Sì: il titolare può delegare un terzo con firma digitale, che compila e trasmette la pratica per suo conto dopo la conferma della delega."
+                                },
+                                {
+                                    "question": "Cosa si rischia se lo studio non è registrato?",
+                                    "answer": "Una sanzione amministrativa da 2.000 a 6.000 euro (art. 218, comma 2, D.Lgs 101/2020)."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            {
+                "type": "cta",
+                "slug": "contact-cta",
+                "data": {
+                    "view": "pub_theme::components.blocks.cta.simple",
+                    "title": "Il tuo studio è in regola con STRIMS?",
+                    "description": "Ti diciamo in pochi giorni se la registrazione e l'inventario sono corretti e, se serve, li sistemiamo noi.",
+                    "primary_cta_label": "Richiedi una verifica",
+                    "primary_cta_url": "{{ route('container0.index',['container0'=>'contacts']) }}"
+                }
+            }
+        ]
+    },
+    "updated_at": "2026-12-13T00:00:00.000000Z"
+}

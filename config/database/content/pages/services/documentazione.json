@@ -12,7 +12,7 @@
                 "slug": "service-hero",
                 "data": {
                     "view": "pub_theme::components.blocks.hero.internal",
-                    "title": "Documentazione e Conformità",
+                    "title": "Autorizzazioni sanitarie e documentazione per studi dentistici",
                     "subtitle": "Autorizzazioni sanitarie (L.R. 22/2002), relazioni tecniche e scadenzari per studi dentistici e veterinari a Treviso, Venezia, Padova e in Veneto.",
                     "image": "/images/hero-bg-2000.jpg"
                 }
@@ -34,7 +34,7 @@
                 "slug": "service-details-seo",
                 "data": {
                     "view": "pub_theme::components.blocks.content.simple",
-                    "content": "<h2>Autorizzazioni sanitarie e documentazione per studi dentistici e veterinari</h2>\n<p>Aprire, trasferire o modificare uno studio richiede l'autorizzazione all'esercizio prevista dalla normativa regionale: in Veneto la L.R. 16 agosto 2002 n. 22, con la domanda presentata al Comune. Prepariamo la documentazione tecnica e seguiamo la pratica a Mogliano Veneto, Treviso, Venezia, Padova e in tutto il Veneto.</p>\n<h3>Di cosa ci occupiamo</h3>\n<ul>\n<li>Pratiche di autorizzazione all'esercizio e relative variazioni.</li>\n<li>Relazioni tecniche dopo ogni verifica e archivio digitale dei verbali.</li>\n<li>Scadenzario di verifiche, controlli di qualità e formazione.</li>\n<li>Assistenza durante le ispezioni degli organi di vigilanza.</li>\n</ul>\n<p>La documentazione raccoglie i risultati delle <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'elettromedicali']) }}\">verifiche elettromedicali</a> e dei controlli di <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'radioprotezione']) }}\">radioprotezione</a>, così è sempre pronta per un'ispezione. <a href=\"{{ route('container0.index',['container0'=>'contacts']) }}\">Contattaci</a> per una prima consulenza.</p>"
+                    "content": "<h2>Autorizzazioni sanitarie e documentazione per studi dentistici e veterinari</h2>\n<p>Aprire, trasferire o modificare uno studio richiede l'autorizzazione all'esercizio prevista dalla normativa regionale: in Veneto la L.R. 16 agosto 2002 n. 22, con la domanda presentata al Comune. Prepariamo la documentazione tecnica e seguiamo la pratica a Mogliano Veneto, Treviso, Venezia, Padova e in tutto il Veneto.</p>\n<h3>Di cosa ci occupiamo</h3>\n<ul>\n<li>Pratiche di autorizzazione all'esercizio e relative variazioni.</li>\n<li>Relazioni tecniche dopo ogni verifica e archivio digitale dei verbali.</li>\n<li>Scadenzario di verifiche, controlli di qualità e formazione.</li>\n<li>Assistenza durante le ispezioni degli organi di vigilanza.</li>\n</ul>\n<p>La documentazione raccoglie i risultati delle <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'elettromedicali']) }}\">verifiche elettromedicali</a> e dei controlli di <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'radioprotezione']) }}\">radioprotezione</a>, così è sempre pronta per un'ispezione. <a href=\"{{ route('container0.index',['container0'=>'contacts']) }}\">Contattaci</a> per una prima consulenza.</p>\n<p>Tra gli adempimenti dello studio con apparecchi RX c'è anche la <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'strims']) }}\">registrazione STRIMS</a>, con le comunicazioni trimestrali e annuali degli apparecchi. Per l'avvio dell'attività radiologica: <a href=\"{{ route('blog.show',['slug'=>'notifica-preventiva-pratica-radiologica']) }}\">notifica preventiva di pratica, enti e termini</a>.</p>\n<p>Tutte le scadenze dello studio in una tabella: <a href=\"{{ route('blog.show',['slug'=>'scadenzario-radioprotezione-studio']) }}\">scadenzario di radioprotezione, RX, elettromedicali e STRIMS</a>.</p>"
                 }
             },
             {
@@ -78,5 +78,5 @@
             }
         ]
     },
-    "updated_at": "2026-11-19T00:00:00.000000Z"
+    "updated_at": "2026-12-13T00:00:00.000000Z"
 }

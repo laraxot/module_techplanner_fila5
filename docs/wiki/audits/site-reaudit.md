@@ -11,9 +11,9 @@ qmd: "techplanner re-audit sito live tema two sintesi accessibilita responsive m
 related:
   - ./seo-head-deep-verification.md
   - ../index.md
-  - ../../../../../Themes/Two/docs/stories/a11y-color-scheme-and-contrast.story.md
-  - ../../../../../Themes/Two/docs/stories/blocks-json-contract-and-share.story.md
-  - ../../../../../../docs/stories/seo-head-maximum-schema-org-hreflang.story.md
+  - ../../../../../Themes/Two/docs/stories/0012-a11y-color-scheme-and-contrast.story.md
+  - ../../../../../Themes/Two/docs/stories/0013-blocks-json-contract-and-share.story.md
+  - ../../../../../../docs/stories/0011-seo-head-maximum-schema-org-hreflang.story.md
 ---
 
 # Re-audit del sito live (tema Two)

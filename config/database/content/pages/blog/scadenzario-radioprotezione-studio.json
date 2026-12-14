@@ -1,0 +1,83 @@
+{
+    "id": "scadenzario-radioprotezione-studio",
+    "title": {
+        "it": "Scadenzario radioprotezione per lo studio",
+        "en": "Compliance deadlines for dental practices"
+    },
+    "slug": "scadenzario-radioprotezione-studio",
+    "content_blocks": {
+        "it": [
+            {
+                "type": "hero",
+                "slug": "article-hero",
+                "data": {
+                    "view": "pub_theme::components.blocks.hero.internal",
+                    "title": "Scadenzario dello studio: radioprotezione, RX, elettromedicali e STRIMS",
+                    "subtitle": "Tutte le scadenze dello studio dentistico o veterinario con apparecchi RX in una tabella: cosa fare, ogni quanto e secondo quale norma.",
+                    "image": "/themes/Two/images/medical-equipment-control.jpg"
+                }
+            },
+            {
+                "type": "content",
+                "slug": "article-body",
+                "data": {
+                    "view": "pub_theme::components.blocks.content.simple",
+                    "content": "<p><em>Di Marco Sottana, Sottana Service · aggiornato il 13 dicembre 2026</em></p>\n<p>Una pagina sola con tutte le scadenze di un <strong>studio dentistico o veterinario con apparecchi RX</strong>: cosa va fatto, ogni quanto, secondo quale norma. Si può stampare, appendere in segreteria o condividere con i colleghi: ogni voce porta all'approfondimento.</p>\n<h2>La tabella delle scadenze</h2>\n<table>\n<thead><tr><th>Adempimento</th><th>Ogni quanto</th><th>Riferimento</th></tr></thead>\n<tbody>\n<tr><td>Sorveglianza fisica dell'<a href=\"{{ route('blog.show',['slug'=>'esperto-di-radioprotezione-cosa-fa']) }}\">esperto di radioprotezione</a></td><td>Almeno una volta l'anno</td><td>D.Lgs 101/2020, art. 131, c. 1, lett. c)</td></tr>\n<tr><td><a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'controllo-apparecchiature-radiografiche']) }}\">Controlli di qualità</a> degli apparecchi RX (endorale, OPT, CBCT)</td><td>Di norma ogni anno; prova di accettazione prima del primo uso e dopo interventi importanti</td><td>D.Lgs 101/2020, Allegato XXVIII (D.Lgs 203/2022)</td></tr>\n<tr><td><a href=\"{{ route('blog.show',['slug'=>'sicurezza-elettromedicali']) }}\">Verifiche di sicurezza elettrica</a> degli elettromedicali</td><td>Come indica il fabbricante; altrimenti 6–36 mesi, nello studio dentistico almeno ogni 2 anni; sempre dopo una riparazione</td><td>CEI EN 62353 (CEI 62-148), D.Lgs 81/2008</td></tr>\n<tr><td>Verifica dell'impianto di messa a terra dei locali medici</td><td>Ogni 2 anni</td><td>DPR 462/2001</td></tr>\n<tr><td><a href=\"{{ route('blog.show',['slug'=>'camici-piombati-conservazione-controllo']) }}\">Controllo dei camici e collari piombati</a></td><td>Esame a vista frequente, controllo ai raggi X almeno una volta l'anno</td><td>Buona prassi (linee guida e letteratura scientifica)</td></tr>\n<tr><td><a href=\"{{ route('blog.show',['slug'=>'formazione-radioprotezione-odontoiatri']) }}\">Formazione dei lavoratori</a> in radioprotezione</td><td>All'assunzione, al cambio di mansione, con nuove attrezzature e comunque almeno ogni 5 anni</td><td>D.Lgs 101/2020, art. 111 (D.Lgs 203/2022)</td></tr>\n<tr><td>Crediti ECM sulla radioprotezione del paziente</td><td>Almeno il 15% dei crediti del triennio (odontoiatri con attività radiologica)</td><td>D.Lgs 101/2020, art. 162</td></tr>\n<tr><td><a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'strims']) }}\">STRIMS</a>: nuovi apparecchi</td><td>Comunicazione cumulativa ogni 3 mesi</td><td>D.Lgs 101/2020, art. 48</td></tr>\n<tr><td><a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'strims']) }}\">STRIMS</a>: apparecchi dismessi</td><td>Comunicazione cumulativa ogni anno, prima dello smaltimento</td><td>D.Lgs 101/2020, art. 48</td></tr>\n<tr><td><a href=\"{{ route('blog.show',['slug'=>'notifica-preventiva-pratica-radiologica']) }}\">Notifica di variazione</a> (nuovo apparecchio)</td><td>Almeno 10 giorni prima (studi dentistici), 30 giorni (veterinari)</td><td>D.Lgs 101/2020, art. 46</td></tr>\n<tr><td><a href=\"{{ route('blog.show',['slug'=>'notifica-preventiva-pratica-radiologica']) }}\">Notifica di cessazione</a> della pratica</td><td>Almeno 30 giorni prima</td><td>D.Lgs 101/2020, art. 53</td></tr>\n<tr><td>Registro dei dati di esposizione</td><td>A ogni esame (tempo di scatto per gli endorali, prodotto dose-area per OPT e CBCT)</td><td>D.Lgs 101/2020, Allegato XXIX</td></tr>\n</tbody>\n</table>\n<h2>Una volta sola, all'inizio</h2>\n<ul>\n<li>Nomina dell'esperto di radioprotezione, prima di tutto il resto.</li>\n<li><a href=\"{{ route('blog.show',['slug'=>'notifica-preventiva-pratica-radiologica']) }}\">Notifica preventiva di pratica</a> agli enti, poi benestare dell'esperto sul progetto e prima verifica.</li>\n<li>Registrazione e inventario su <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'strims']) }}\">STRIMS</a>.</li>\n<li><a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'documentazione']) }}\">Autorizzazione sanitaria</a> dello studio (in Veneto L.R. 22/2002).</li>\n</ul>\n<h2>Come usare lo scadenzario</h2>\n<ol>\n<li>Segna accanto a ogni riga la data dell'ultima volta e quella della prossima.</li>\n<li>Tieni insieme verbali e relazioni: chi ispeziona chiede prima di tutto i documenti.</li>\n<li>Quando compri, sostituisci o smaltisci un apparecchio, ricontrolla tre righe: notifica di variazione, STRIMS, prova di accettazione.</li>\n</ol>\n<p>Le periodicità sono quelle minime: il fabbricante o l'esperto di radioprotezione possono indicarne di più frequenti, e in quel caso valgono quelle.</p>\n<h2>Come lavoriamo</h2>\n<p>Sottana Service tiene questo scadenzario per gli studi che segue, in Veneto: radioprotezione, controlli RX, verifiche elettromedicali, STRIMS e documenti in un solo calendario, con un promemoria prima di ogni scadenza. <a href=\"{{ route('container0.index',['container0'=>'contacts']) }}\">Chiedi una verifica della tua situazione</a>.</p>\n<p><em>Puoi citare o linkare questa pagina liberamente, indicando la fonte.</em></p>"
+                }
+            },
+            {
+                "type": "faq",
+                "slug": "article-faq",
+                "data": {
+                    "view": "pub_theme::components.blocks.faq.accordion",
+                    "title": "Domande frequenti sulle scadenze dello studio",
+                    "subtitle": "",
+                    "categories": [
+                        {
+                            "name": "Domande frequenti sulle scadenze dello studio",
+                            "questions": [
+                                {
+                                    "question": "Ogni quanto viene l'esperto di radioprotezione?",
+                                    "answer": "Almeno una volta l'anno per la sorveglianza fisica (art. 131 del D.Lgs 101/2020), oltre alla prima verifica di ogni apparecchio nuovo."
+                                },
+                                {
+                                    "question": "Ogni quanto vanno verificati gli elettromedicali dello studio dentistico?",
+                                    "answer": "Come indica il fabbricante; in mancanza, la CEI EN 62353 prevede 6–36 mesi e per lo studio dentistico la prassi è almeno ogni due anni."
+                                },
+                                {
+                                    "question": "Ogni quanto si rinnova la formazione in radioprotezione?",
+                                    "answer": "Almeno ogni cinque anni per i lavoratori (art. 111); per gli odontoiatri, inoltre, almeno il 15% dei crediti ECM del triennio sulla radioprotezione del paziente."
+                                },
+                                {
+                                    "question": "Cosa devo fare quando cambio un apparecchio RX?",
+                                    "answer": "Notifica di variazione prima di detenerlo, benestare e prima verifica dell'esperto, prova di accettazione, comunicazione trimestrale su STRIMS."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            {
+                "type": "cta",
+                "slug": "contact-cta",
+                "data": {
+                    "view": "pub_theme::components.blocks.cta.simple",
+                    "title": "Vuoi che teniamo noi lo scadenzario?",
+                    "description": "Ti mandiamo un promemoria prima di ogni scadenza e facciamo verifiche e documenti nella stessa visita.",
+                    "primary_cta_label": "Contattaci",
+                    "primary_cta_url": "{{ route('container0.index',['container0'=>'contacts']) }}"
+                }
+            },
+            {
+                "type": "share",
+                "slug": "share-links",
+                "data": {
+                    "view": "pub_theme::components.blocks.share.links",
+                    "text": "Scadenzario dello studio: radioprotezione, RX, elettromedicali e STRIMS"
+                }
+            }
+        ]
+    },
+    "created_at": "2026-12-13T00:00:00.000000Z",
+    "updated_at": "2026-12-13T00:00:00.000000Z"
+}

@@ -17,7 +17,7 @@ use Modules\TechPlanner\Tests\TestCase;
 uses(TestCase::class);
 
 /*
- * Verifiche periodiche degli apparecchi (story: Modules/TechPlanner/docs/stories/device-verifications-fix.story.md).
+ * Verifiche periodiche degli apparecchi (story: Modules/TechPlanner/docs/stories/0006-device-verifications-fix.story.md).
  * Database `tech_planner` su SQLite in memoria, schema creato dalle migrazioni vere del modulo:
  * si prova la migrazione, non una sua copia.
  */

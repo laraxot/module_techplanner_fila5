@@ -21,6 +21,7 @@ class ClientInfolist extends XotBaseResourceInfolist
                 TextEntry::make('company_name'),
                 TextEntry::make('activity'),
                 TextEntry::make('business_closed'),
+                TextEntry::make('is_banned'),
                 TextEntry::make('tax_code'),
                 TextEntry::make('vat_number'),
                 TextEntry::make('fiscal_code'),
@@ -40,6 +41,7 @@ class ClientInfolist extends XotBaseResourceInfolist
                 TextEntry::make('pec'),
                 TextEntry::make('whatsapp'),
                 TextEntry::make('email'),
+                TextEntry::make('website')->url(fn (?string $state): ?string => $state, shouldOpenInNewTab: true),
             ]),
             'additional_info' => Section::make(trans('techplanner::client.sections.additional_info.label'))->schema([
                 TextEntry::make('competent_health_unit'),

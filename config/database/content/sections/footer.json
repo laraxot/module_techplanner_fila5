@@ -18,12 +18,11 @@
                         "description": "Specialisti in radioprotezione e sicurezza per studi dentistici e cliniche veterinarie. Partner di fiducia per la conformità normativa."
                     },
                     "social": {
-                        "linkedin": "https://linkedin.com/in/marcosottana",
-                        "facebook": "https://facebook.com/marcosottana",
-                        "instagram": "https://instagram.com/marcosottana"
+                        "linkedin": "https://www.linkedin.com/company/143362999/",
+                        "instagram": "https://www.instagram.com/sottanaservice/"
                     },
                     "normative": {
-                        "title": "Normative & Certificazioni",
+                        "title": "Normative di riferimento",
                         "items": [
                             {
                                 "label": "D.Lgs 101/2020",
@@ -57,6 +56,10 @@
                             {
                                 "label": "Autorizzazioni sanitarie e documentazione",
                                 "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'documentazione']) }}"
+                            },
+                            {
+                                "label": "Registrazione STRIMS",
+                                "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'strims']) }}"
                             }
                         ]
                     },
@@ -91,18 +94,7 @@
                     },
                     "certifications": {
                         "title": "Certificazioni",
-                        "items": [
-                            {
-                                "name": "Esperto di Radioprotezione",
-                                "issuer": "Ministero della Salute",
-                                "validity": "2026-12-31"
-                            },
-                            {
-                                "name": "Esperto in Radioprotezione",
-                                "issuer": "Ministero della Salute",
-                                "validity": "2026-12-31"
-                            }
-                        ]
+                        "items": []
                     },
                     "map": {
                         "address": "Via Augusto Vanzo 86 A, 31021 Mogliano Veneto (TV)",
@@ -127,6 +119,18 @@
                         ]
                     }
                 }
+            },
+            {
+                "type": "seasonal",
+                "slug": "seasonal-snow",
+                "data": {
+                    "view": "pub_theme::components.blocks.seasonal.snow",
+                    "visible_from": "2026-12-01",
+                    "visible_until": "2027-01-06",
+                    "flakes": 24,
+                    "stop_label": "Ferma la neve",
+                    "start_label": "Fai nevicare"
+                }
             }
         ],
         "en": [
@@ -141,12 +145,11 @@
                         "description": "Specialists in radiation protection and safety for dental practices and veterinary clinics. Trusted partner for regulatory compliance."
                     },
                     "social": {
-                        "linkedin": "https://linkedin.com/in/marcosottana",
-                        "facebook": "https://facebook.com/marcosottana",
-                        "instagram": "https://instagram.com/marcosottana"
+                        "linkedin": "https://www.linkedin.com/company/143362999/",
+                        "instagram": "https://www.instagram.com/sottanaservice/"
                     },
                     "normative": {
-                        "title": "Regulations & Certifications",
+                        "title": "Reference regulations",
                         "items": [
                             {
                                 "label": "D.Lgs 101/2020",
@@ -201,18 +204,7 @@
                     },
                     "certifications": {
                         "title": "Certifications",
-                        "items": [
-                            {
-                                "name": "Radiation Protection Expert",
-                                "issuer": "Ministry of Health",
-                                "validity": "2026-12-31"
-                            },
-                            {
-                                "name": "Radiation Protection Expert",
-                                "issuer": "Ministry of Health",
-                                "validity": "2026-12-31"
-                            }
-                        ]
+                        "items": []
                     },
                     "legal": {
                         "copyright": "© 2026 Sottana Service - Safety and Radiation Protection Consulting. All rights reserved.",
@@ -231,6 +223,18 @@
                             }
                         ]
                     }
+                }
+            },
+            {
+                "type": "seasonal",
+                "slug": "seasonal-snow",
+                "data": {
+                    "view": "pub_theme::components.blocks.seasonal.snow",
+                    "visible_from": "2026-12-01",
+                    "visible_until": "2027-01-06",
+                    "flakes": 24,
+                    "stop_label": "Stop the snow",
+                    "start_label": "Let it snow"
                 }
             }
         ]

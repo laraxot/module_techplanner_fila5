@@ -6,7 +6,7 @@ namespace Modules\TechPlanner\Console\Commands;
 
 use Carbon\Carbon;
 use Illuminate\Console\Command;
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Illuminate\Support\Facades\Notification;
 use Modules\Notify\Notifications\GenericNotification;
 use Modules\TechPlanner\Filament\Resources\AppointmentResource;
@@ -41,7 +41,7 @@ class SendAppointmentRemindersCommand extends Command
         $days = max(0, (int) $this->option('days'));
         $target = Carbon::today()->addDays($days);
 
-        /** @var Collection<int, Appointment> $appointments */
+        /** @var EloquentCollection<int, Appointment> $appointments */
         $appointments = $appointmentQuery
             ->with(['client:id,company_name,name,email', 'worker:id,first_name,last_name'])
             ->whereDate('date', $target->toDateString())
@@ -124,9 +124,9 @@ class SendAppointmentRemindersCommand extends Command
     }
 
     /**
-     * @param  Collection<int, Appointment>  $appointments
+     * @param  EloquentCollection<int, Appointment>  $appointments
      */
-    private function sendAdminDigest(Collection $appointments, Carbon $target, string $url): void
+    private function sendAdminDigest(EloquentCollection $appointments, Carbon $target, string $url): void
     {
         if ($this->option('dry-run')) {
             $this->line('DRY-RUN digest admin: '.$appointments->count().' appuntamenti il '.$target->format('d/m/Y'));
@@ -154,7 +154,7 @@ class SendAppointmentRemindersCommand extends Command
             ],
         );
 
-        User::role(['admin', 'super-admin'])->chunk(100, function (Collection $users) use ($notification): void {
+        User::role(['admin', 'super-admin'])->chunk(100, function (EloquentCollection $users) use ($notification): void {
             foreach ($users as $user) {
                 $user->notify($notification);
             }

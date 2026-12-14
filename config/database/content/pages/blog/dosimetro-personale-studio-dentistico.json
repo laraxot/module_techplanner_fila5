@@ -1,0 +1,83 @@
+{
+    "id": "dosimetro-personale-studio-dentistico",
+    "title": {
+        "it": "Dosimetro personale: serve nello studio?",
+        "en": "Personal dosimeter: does the practice need it?"
+    },
+    "slug": "dosimetro-personale-studio-dentistico",
+    "content_blocks": {
+        "it": [
+            {
+                "type": "hero",
+                "slug": "article-hero",
+                "data": {
+                    "view": "pub_theme::components.blocks.hero.internal",
+                    "title": "Dosimetro personale nello studio dentistico: chi deve portarlo",
+                    "subtitle": "Chi deve portare il dosimetro nello studio dentistico o veterinario: lavoratori esposti e non esposti, categorie A e B secondo il D.Lgs 101/2020.",
+                    "image": "/themes/Two/images/medical-equipment.jpg"
+                }
+            },
+            {
+                "type": "content",
+                "slug": "article-body",
+                "data": {
+                    "view": "pub_theme::components.blocks.content.simple",
+                    "content": "<p><em>Di Marco Sottana, Sottana Service · aggiornato il 13 dicembre 2026</em></p>\n<p>«Dobbiamo mettere il dosimetro a tutti?» La risposta dipende da come l'esperto di radioprotezione <strong>classifica</strong> chi lavora nello studio. Negli studi dentistici, con gli apparecchi e le procedure di oggi, il personale è quasi sempre classificato <strong>non esposto</strong>: in quel caso il dosimetro personale non è un obbligo.</p>\n<h2>Come si classificano i lavoratori</h2>\n<p>La classificazione è dell'art. 133 del D.Lgs 101/2020 e la fa l'esperto di radioprotezione, sulla base delle misure e del modo in cui lo studio lavora:</p>\n<ul>\n<li><strong>Non esposti</strong>: chi non può superare in un anno <strong>1 mSv</strong> di dose efficace, cioè il limite per la popolazione.</li>\n<li><strong>Esposti di categoria B</strong>: chi può superare i valori dei non esposti (1 mSv di dose efficace, 15 mSv al cristallino, 50 mSv alla pelle o alle estremità) ma non quelli della categoria A.</li>\n<li><strong>Esposti di categoria A</strong>: chi può superare <strong>6 mSv</strong> di dose efficace in un anno, o 15 mSv al cristallino, o 150 mSv alla pelle e alle estremità.</li>\n</ul>\n<p>Per confronto, il limite per un lavoratore esposto è di 20 mSv l'anno.</p>\n<h2>Chi deve portare il dosimetro</h2>\n<ul>\n<li><strong>Categoria A</strong>: dosimetro personale obbligatorio, letto periodicamente da un servizio di dosimetria, e sorveglianza sanitaria del medico autorizzato.</li>\n<li><strong>Categoria B</strong>: la dose può essere valutata con dosimetri personali o anche solo con la sorveglianza ambientale, secondo quanto decide l'esperto.</li>\n<li><strong>Non esposti</strong>: nessun dosimetro personale obbligatorio. L'esperto può comunque usare dosimetri ambientali per confermare che le dosi restano basse.</li>\n</ul>\n<h2>Perché nello studio dentistico si è quasi sempre non esposti</h2>\n<p>L'operatore scatta da dietro una barriera o a distanza dal tubo, con tempi di esposizione molto brevi; gli apparecchi moderni (sensori digitali, collimazione rettangolare, OPT e CBCT in locale dedicato) riducono la radiazione diffusa. La condizione è che le <strong>norme interne</strong> siano rispettate: nessuno tiene il sensore in bocca al paziente, nessuno resta accanto al tubo durante lo scatto.</p>\n<h2>Quando la classificazione va rivista</h2>\n<ul>\n<li>arriva un nuovo apparecchio, per esempio una CBCT, o cambia il locale;</li>\n<li>cambiano le procedure o il numero di esami;</li>\n<li>una lavoratrice comunica di essere in gravidanza: va detto subito al titolare, e l'esperto valuta il posto di lavoro.</li>\n</ul>\n<p>Nella clinica veterinaria il discorso cambia spesso: chi tiene fermo l'animale durante lo scatto può ricevere dosi più alte, e lì la classificazione e i dosimetri vanno valutati con più attenzione. Ne parliamo in <a href=\"{{ route('blog.show',['slug'=>'radioprotezione-clinica-veterinaria']) }}\">radioprotezione nella clinica veterinaria</a>.</p>\n<h2>Come lavoriamo</h2>\n<p>Nella <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'radioprotezione']) }}\">sorveglianza di radioprotezione</a> misuriamo la radiazione nei posti di lavoro, classifichiamo zone e lavoratori, scriviamo le norme interne e, se servono, attiviamo e leggiamo i dosimetri. Anche i <a href=\"{{ route('blog.show',['slug'=>'camici-piombati-conservazione-controllo']) }}\">camici piombati</a> fanno parte del controllo.</p>"
+                }
+            },
+            {
+                "type": "faq",
+                "slug": "article-faq",
+                "data": {
+                    "view": "pub_theme::components.blocks.faq.accordion",
+                    "title": "Domande frequenti sul dosimetro personale",
+                    "subtitle": "",
+                    "categories": [
+                        {
+                            "name": "Domande frequenti sul dosimetro personale",
+                            "questions": [
+                                {
+                                    "question": "L'assistente di studio deve portare il dosimetro?",
+                                    "answer": "Solo se l'esperto di radioprotezione la classifica come lavoratrice esposta. Negli studi dentistici il personale è quasi sempre non esposto e il dosimetro personale non è obbligatorio."
+                                },
+                                {
+                                    "question": "Chi decide se un lavoratore è esposto?",
+                                    "answer": "L'esperto di radioprotezione, secondo i valori dell'art. 133 del D.Lgs 101/2020 e le misure fatte nello studio."
+                                },
+                                {
+                                    "question": "Qual è il limite di dose per chi non è esposto?",
+                                    "answer": "1 mSv di dose efficace in un anno, lo stesso limite della popolazione."
+                                },
+                                {
+                                    "question": "Per la categoria B serve il dosimetro?",
+                                    "answer": "La dose può essere valutata con dosimetri personali oppure con la sola sorveglianza ambientale, secondo la scelta dell'esperto."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            {
+                "type": "cta",
+                "slug": "contact-cta",
+                "data": {
+                    "view": "pub_theme::components.blocks.cta.simple",
+                    "title": "Vuoi sapere come è classificato il tuo personale?",
+                    "description": "Misuriamo, classifichiamo e ti diciamo se servono dosimetri, con le norme interne pronte da esporre.",
+                    "primary_cta_label": "Contattaci",
+                    "primary_cta_url": "{{ route('container0.index',['container0'=>'contacts']) }}"
+                }
+            },
+            {
+                "type": "share",
+                "slug": "share-links",
+                "data": {
+                    "view": "pub_theme::components.blocks.share.links",
+                    "text": "Dosimetro personale nello studio dentistico: chi deve portarlo"
+                }
+            }
+        ]
+    },
+    "created_at": "2026-12-13T00:00:00.000000Z",
+    "updated_at": "2026-12-13T00:00:00.000000Z"
+}

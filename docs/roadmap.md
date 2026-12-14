@@ -72,9 +72,9 @@ generici non hanno gli oggetti di conformità.
 
 ## Riferimenti
 
-- Story: `stories/controls-expiry-workflow.story.md`,
-  `stories/unified-controls-parental.story.md`,
-  `stories/clients-distance-sort.story.md`
+- Story: `stories/0008-controls-expiry-workflow.story.md`,
+  `stories/0009-unified-controls-parental.story.md`,
+  `stories/0007-clients-distance-sort.story.md`
 - Wiki: `wiki/entities/control.md`, `wiki/entities/client.md`,
   `wiki/concepts/competitor-landscape.md`
 

@@ -14,7 +14,7 @@
                 "slug": "services-hero",
                 "data": {
                     "view": "pub_theme::components.blocks.hero.internal",
-                    "title": "Autorizzazioni Sanitarie, Controllo Apparecchi RX ed Elettromedicali, Documenti di Valutazione del Rischio",
+                    "title": "Servizi di radioprotezione e verifiche elettromedicali",
                     "subtitle": "Soluzioni per la sicurezza, l'igiene e la conformità normativa nel tuo studio dentistico o clinica veterinaria",
                     "breadcrumb_label": "Servizi"
                 }
@@ -32,8 +32,8 @@
                             "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'documentazione']) }}"
                         },
                         {
-                            "title": "Controllo apparecchiature radiografiche ed elettromedicali",
-                            "description": "Verifiche periodiche di sicurezza su apparecchiature radiologiche (RX endorale, OPT, CBCT) e dispositivi elettromedicali secondo IEC 62353.",
+                            "title": "Controllo apparecchiature radiografiche",
+                            "description": "Prove di accettazione e controlli di qualità periodici su RX endorale, OPT e CBCT, con relazione tecnica e scadenzario.",
                             "image": "/images/stock/unsplash-1576091160550-2173dba999ef-600x400.jpg",
                             "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'controllo-apparecchiature-radiografiche']) }}"
                         },
@@ -42,6 +42,24 @@
                             "description": "Redazione di DVR, relazioni tecniche, nomine degli esperti di radioprotezione e tutta la documentazione obbligatoria per la conformità normativa.",
                             "image": "/images/stock/unsplash-1584515933487-779824d29309-600x400.jpg",
                             "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'documentazione']) }}"
+                        },
+                        {
+                            "title": "Radioprotezione",
+                            "description": "Esperto di radioprotezione per lo studio: relazione iniziale, sorveglianza fisica almeno annuale, norme interne e formazione.",
+                            "image": "/images/stock/unsplash-1629909615957-be38d48fbbe6-600.jpg",
+                            "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'radioprotezione']) }}"
+                        },
+                        {
+                            "title": "Verifiche elettromedicali",
+                            "description": "Verifiche di sicurezza elettrica CEI EN 62353 degli elettromedicali, con verbale di prova per ogni apparecchio.",
+                            "image": "/images/stock/unsplash-1576091160550-2173dba999ef-600x400.jpg",
+                            "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'elettromedicali']) }}"
+                        },
+                        {
+                            "title": "Registrazione STRIMS",
+                            "description": "Registrazione al portale STRIMS dell'ISIN, inventario degli apparecchi RX e comunicazioni periodiche per conto dello studio.",
+                            "image": "/images/stock/unsplash-1450101499163-c8848c66ca85-600x400.jpg",
+                            "url": "{{ route('container0.view',['container0'=>'services','slug0'=>'strims']) }}"
                         }
                     ]
                 }
@@ -104,7 +122,7 @@
                     "title": "Inizia Oggi il Tuo Percorso verso la Conformità",
                     "description": "Contattaci per una consulenza personalizzata e scopri come possiamo aiutare il tuo studio",
                     "cta_primary": {
-                        "label": "Richiedi Consulenza Gratuita",
+                        "label": "Richiedi una consulenza",
                         "url": "{{ route('container0.index',['container0'=>'contacts']) }}"
                     }
                 }
@@ -206,7 +224,7 @@
                     "title": "Start Your Journey to Compliance Today",
                     "description": "Contact us for a personalized consultation and discover how we can help your practice",
                     "cta_primary": {
-                        "label": "Request Free Consultation",
+                        "label": "Request a consultation",
                         "url": "{{ route('container0.index',['container0'=>'contacts']) }}"
                     }
                 }
@@ -222,7 +240,7 @@
         "en": []
     },
     "created_at": "2025-07-08T09:02:57.000000Z",
-    "updated_at": "2026-02-06T20:20:00.000000Z",
+    "updated_at": "2026-12-12T00:00:00.000000Z",
     "created_by": null,
     "updated_by": "01985ae8-8039-71ea-88c7-54ebce6295b0"
 }

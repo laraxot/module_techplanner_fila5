@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Modules\TechPlanner\Actions;
 
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Modules\Geo\Actions\GetCoordinatesAction;
 use Modules\TechPlanner\Models\Client;
 use Spatie\QueueableAction\QueueableAction;
@@ -24,7 +24,7 @@ class UpdateAllClientCoordinatesAction
 
     public function execute(): bool
     {
-        /** @var Collection<int, Client> $clients */
+        /** @var EloquentCollection<int, Client> $clients */
         $clients = Client::whereNull('latitude')->orWhereNull('longitude')->get();
 
         foreach ($clients as $client) {

@@ -9,7 +9,7 @@ related:
   - ./client.md
   - ./device.md
   - ./appointment.md
-  - ../../stories/unified-controls-parental.story.md
+  - ../../stories/0009-unified-controls-parental.story.md
 ---
 
 # Control
@@ -22,7 +22,7 @@ verifiche RX, intraorali, autorizzazioni sanitarie e i futuri tipi di
 controllo, mantenendo ricercabili storico, scadenze e documenti.
 
 La story BMAD di riferimento è
-[`unified-controls-parental.story.md`](../../stories/unified-controls-parental.story.md).
+[`0009-unified-controls-parental.story.md`](../../stories/0009-unified-controls-parental.story.md).
 Questa pagina documenta l'implementazione corrente.
 
 ## Modello e STI

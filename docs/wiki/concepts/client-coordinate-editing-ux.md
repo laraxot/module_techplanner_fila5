@@ -10,7 +10,7 @@ discussions:
   - "https://github.com/laraxot/base_techplanner_fila5/discussions/8"
 related:
   - ../entities/client.md
-  - ../../stories/clients-distance-sort.story.md
+  - ../../stories/0007-clients-distance-sort.story.md
   - ../../using-geo-components.md
 ---
 

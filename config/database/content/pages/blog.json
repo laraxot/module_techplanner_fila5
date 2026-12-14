@@ -16,36 +16,7 @@
                     "view": "pub_theme::components.blocks.hero.blog",
                     "title": "Blog e Risorse",
                     "subtitle": "Guide pratiche, aggiornamenti normativi e consigli per mantenere il tuo studio sempre conforme e sicuro",
-                    "search_placeholder": "Cerca articoli..."
-                }
-            },
-            {
-                "type": "featured-articles",
-                "slug": "blog-featured",
-                "data": {
-                    "view": "pub_theme::components.blocks.blog.grid",
-                    "title": "Articoli in Evidenza",
-                    "subtitle": "Gli articoli più recenti",
-                    "articles": [
-                        {
-                            "title": "La sicurezza elettrica degli elettromedicali",
-                            "excerpt": "Perché la verifica IEC 62353 è fondamentale per il tuo studio.",
-                            "date": "1 Febbraio 2026",
-                            "category": "Elettromedicali",
-                            "image": "/themes/Two/images/service-patient-safety.jpg",
-                            "reading_time": "5 min lettura",
-                            "url": "{{ route('blog.show',['slug'=>'sicurezza-elettromedicali']) }}"
-                        },
-                        {
-                            "title": "Le novità del D.Lgs 101/2020",
-                            "excerpt": "Guida pratica ai cambiamenti normativi per la radioprotezione.",
-                            "date": "20 Gennaio 2026",
-                            "category": "Normative",
-                            "image": "/images/stock/unsplash-1576091160550-2173dba999ef-800.jpg",
-                            "reading_time": "8 min lettura",
-                            "url": "{{ route('blog.show',['slug'=>'novita-dlgs-101-2020']) }}"
-                        }
-                    ]
+                    "search_placeholder": ""
                 }
             },
             {
@@ -57,21 +28,84 @@
                     "subtitle": "Esplora la nostra raccolta di guide, aggiornamenti e approfondimenti",
                     "articles": [
                         {
-                            "title": "Manutenzione Elettromedicali",
-                            "excerpt": "Comprendi la normativa IEC 62353 per la sicurezza elettrica dei dispositivi medici.",
-                            "date": "1 Febbraio 2026",
+                            "title": "Scadenzario radioprotezione per lo studio",
+                            "excerpt": "Tutte le scadenze in una tabella: RX, elettromedicali, formazione, STRIMS.",
+                            "date": "13 dicembre 2026",
+                            "category": "Guide Pratiche",
+                            "image": "/themes/Two/images/medical-equipment-control.jpg",
+                            "reading_time": "3 min di lettura",
+                            "url": "{{ route('blog.show',['slug'=>'scadenzario-radioprotezione-studio']) }}"
+                        },
+                        {
+                            "title": "Radioprotezione nella clinica veterinaria",
+                            "excerpt": "Notifica, STRIMS, portatili e come tenere fermo l'animale in sicurezza.",
+                            "date": "13 dicembre 2026",
+                            "category": "Veterinaria",
+                            "image": "/themes/Two/images/radiologia-veterinaria.jpg",
+                            "reading_time": "3 min di lettura",
+                            "url": "{{ route('blog.show',['slug'=>'radioprotezione-clinica-veterinaria']) }}"
+                        },
+                        {
+                            "title": "Notifica di pratica radiologica: come fare",
+                            "excerpt": "La vecchia «denuncia» dell'apparecchio RX: enti, termini e documenti.",
+                            "date": "13 dicembre 2026",
+                            "category": "Normativa",
+                            "image": "/themes/Two/images/service-odontoiatria.jpg",
+                            "reading_time": "3 min di lettura",
+                            "url": "{{ route('blog.show',['slug'=>'notifica-preventiva-pratica-radiologica']) }}"
+                        },
+                        {
+                            "title": "Dosimetro personale: serve nello studio?",
+                            "excerpt": "Esposti e non esposti, categorie A e B: cosa serve davvero nello studio.",
+                            "date": "13 dicembre 2026",
+                            "category": "Radioprotezione",
+                            "image": "/themes/Two/images/medical-equipment.jpg",
+                            "reading_time": "3 min di lettura",
+                            "url": "{{ route('blog.show',['slug'=>'dosimetro-personale-studio-dentistico']) }}"
+                        },
+                        {
+                            "title": "Corso di radioprotezione: chi e ogni quanto",
+                            "excerpt": "I due obblighi per odontoiatri e personale e le scadenze dopo il D.Lgs 203/2022.",
+                            "date": "12 dicembre 2026",
+                            "category": "Radioprotezione",
+                            "image": "/themes/Two/images/service-formazione-igiene.jpg",
+                            "reading_time": "4 min di lettura",
+                            "url": "{{ route('blog.show',['slug'=>'formazione-radioprotezione-odontoiatri']) }}"
+                        },
+                        {
+                            "title": "Esperto di radioprotezione: cosa fa",
+                            "excerpt": "Quando va nominato e cosa fa ogni anno nello studio dentistico o veterinario.",
+                            "date": "12 dicembre 2026",
+                            "category": "Radioprotezione",
+                            "image": "/themes/Two/images/sector-dental.jpg",
+                            "reading_time": "4 min di lettura",
+                            "url": "{{ route('blog.show',['slug'=>'esperto-di-radioprotezione-cosa-fa']) }}"
+                        },
+                        {
+                            "title": "Camici piombati: conservazione e controlli",
+                            "excerpt": "Come appenderli, pulirli e farli controllare ogni anno ai raggi X.",
+                            "date": "12 dicembre 2026",
+                            "category": "Radioprotezione",
+                            "image": "/themes/Two/images/radiologia-veterinaria.jpg",
+                            "reading_time": "3 min di lettura",
+                            "url": "{{ route('blog.show',['slug'=>'camici-piombati-conservazione-controllo']) }}"
+                        },
+                        {
+                            "title": "Verifiche elettromedicali: ogni quanto farle",
+                            "excerpt": "Periodicità CEI EN 62353, cosa si misura e quali verbali conservare nello studio.",
+                            "date": "7 febbraio 2026",
                             "category": "Elettromedicali",
-                            "image": "/themes/Two/images/service-patient-safety.jpg",
-                            "reading_time": "6 min lettura",
+                            "image": "/themes/Two/images/medical-equipment-control.jpg",
+                            "reading_time": "5 min di lettura",
                             "url": "{{ route('blog.show',['slug'=>'sicurezza-elettromedicali']) }}"
                         },
                         {
-                            "title": "Le novità del D.Lgs 101/2020",
-                            "excerpt": "Guida pratica ai cambiamenti normativi per la radioprotezione.",
-                            "date": "20 Gennaio 2026",
-                            "category": "Normative",
-                            "image": "/images/stock/unsplash-1576091160550-2173dba999ef-800.jpg",
-                            "reading_time": "8 min lettura",
+                            "title": "D.Lgs 101/2020: cosa cambia per lo studio",
+                            "excerpt": "Nuove figure, notifica, STRIMS, controlli e formazione: cosa cambia per lo studio.",
+                            "date": "20 gennaio 2026",
+                            "category": "Normativa",
+                            "image": "/themes/Two/images/sector-dental.jpg",
+                            "reading_time": "3 min di lettura",
                             "url": "{{ route('blog.show',['slug'=>'novita-dlgs-101-2020']) }}"
                         }
                     ]
@@ -86,7 +120,7 @@
                     "view": "pub_theme::components.blocks.hero.blog",
                     "title": "Blog and Resources",
                     "subtitle": "Practical guides, regulatory updates and tips to keep your clinic always compliant and safe",
-                    "search_placeholder": "Search articles..."
+                    "search_placeholder": ""
                 }
             },
             {
@@ -94,17 +128,89 @@
                 "slug": "blog-featured",
                 "data": {
                     "view": "pub_theme::components.blocks.blog.grid",
-                    "title": "Featured Articles",
-                    "subtitle": "The latest articles",
+                    "title": "All Articles",
+                    "subtitle": "Guides on radiation protection and medical device safety, written in Italian",
                     "articles": [
                         {
-                            "title": "Safety in Dental Practices: Complete Guide 2026",
-                            "excerpt": "Everything you need to know to ensure maximum safety in your dental practice according to the latest regulations.",
-                            "date": "February 1, 2026",
-                            "category": "Dentistry",
-                            "image": "/images/stock/unsplash-1629909615957-be38d48fbbe6-800.jpg",
-                            "reading_time": "8 min read",
-                            "url": "{{ route('blog.show',['slug'=>'safety-dental-practices']) }}"
+                            "title": "Compliance deadlines for the practice",
+                            "excerpt": "Every radiation protection and device deadline in one table. (article in Italian)",
+                            "date": "13 December 2026",
+                            "category": "Practical Guides",
+                            "image": "/themes/Two/images/medical-equipment-control.jpg",
+                            "reading_time": "3 min read",
+                            "url": "{{ route('blog.show',['slug'=>'scadenzario-radioprotezione-studio']) }}"
+                        },
+                        {
+                            "title": "Radiation protection in veterinary clinics",
+                            "excerpt": "Notification, STRIMS, portable units and animal restraint. (article in Italian)",
+                            "date": "13 December 2026",
+                            "category": "Veterinary",
+                            "image": "/themes/Two/images/radiologia-veterinaria.jpg",
+                            "reading_time": "3 min read",
+                            "url": "{{ route('blog.show',['slug'=>'radioprotezione-clinica-veterinaria']) }}"
+                        },
+                        {
+                            "title": "Radiological practice notification",
+                            "excerpt": "Which authorities, deadlines and documents for an X-ray unit. (article in Italian)",
+                            "date": "13 December 2026",
+                            "category": "Regulations",
+                            "image": "/themes/Two/images/service-odontoiatria.jpg",
+                            "reading_time": "3 min read",
+                            "url": "{{ route('blog.show',['slug'=>'notifica-preventiva-pratica-radiologica']) }}"
+                        },
+                        {
+                            "title": "Personal dosimeter: who needs it",
+                            "excerpt": "Exposed and non-exposed workers under Italian law. (article in Italian)",
+                            "date": "13 December 2026",
+                            "category": "Radiation Protection",
+                            "image": "/themes/Two/images/medical-equipment.jpg",
+                            "reading_time": "3 min read",
+                            "url": "{{ route('blog.show',['slug'=>'dosimetro-personale-studio-dentistico']) }}"
+                        },
+                        {
+                            "title": "Radiation protection training: who and how often",
+                            "excerpt": "Worker training every five years and CME credits for dentists. (article in Italian)",
+                            "date": "12 December 2026",
+                            "category": "Radiation Protection",
+                            "image": "/themes/Two/images/service-formazione-igiene.jpg",
+                            "reading_time": "4 min read",
+                            "url": "{{ route('blog.show',['slug'=>'formazione-radioprotezione-odontoiatri']) }}"
+                        },
+                        {
+                            "title": "Radiation protection expert: what they do",
+                            "excerpt": "When to appoint one and the yearly work in dental and veterinary practices. (article in Italian)",
+                            "date": "12 December 2026",
+                            "category": "Radiation Protection",
+                            "image": "/themes/Two/images/sector-dental.jpg",
+                            "reading_time": "4 min read",
+                            "url": "{{ route('blog.show',['slug'=>'esperto-di-radioprotezione-cosa-fa']) }}"
+                        },
+                        {
+                            "title": "Lead aprons: storage and checks",
+                            "excerpt": "How to hang, clean and X-ray check lead aprons every year. (article in Italian)",
+                            "date": "12 December 2026",
+                            "category": "Radiation Protection",
+                            "image": "/themes/Two/images/radiologia-veterinaria.jpg",
+                            "reading_time": "3 min read",
+                            "url": "{{ route('blog.show',['slug'=>'camici-piombati-conservazione-controllo']) }}"
+                        },
+                        {
+                            "title": "Electromedical safety tests: how often",
+                            "excerpt": "CEI EN 62353 intervals, measurements and records for the practice. (article in Italian)",
+                            "date": "7 February 2026",
+                            "category": "Electromedical",
+                            "image": "/themes/Two/images/medical-equipment-control.jpg",
+                            "reading_time": "5 min read",
+                            "url": "{{ route('blog.show',['slug'=>'sicurezza-elettromedicali']) }}"
+                        },
+                        {
+                            "title": "Legislative Decree 101/2020: what changes",
+                            "excerpt": "What the Italian radiation protection law means for the practice. (article in Italian)",
+                            "date": "20 January 2026",
+                            "category": "Regulations",
+                            "image": "/themes/Two/images/sector-dental.jpg",
+                            "reading_time": "3 min read",
+                            "url": "{{ route('blog.show',['slug'=>'novita-dlgs-101-2020']) }}"
                         }
                     ]
                 }
@@ -138,7 +244,7 @@
         }
     },
     "created_at": "2026-02-06T10:00:00.000000Z",
-    "updated_at": "2026-02-07T10:00:00.000000Z",
+    "updated_at": "2026-12-13T00:00:00.000000Z",
     "created_by": null,
     "updated_by": null
 }

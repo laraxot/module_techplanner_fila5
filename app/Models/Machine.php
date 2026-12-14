@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Modules\TechPlanner\Models;
 
 use Illuminate\Database\Eloquent\Builder;
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Support\Carbon;
 
@@ -16,7 +16,7 @@ use Illuminate\Support\Carbon;
  * @property-read DeviceVerification|null $latest_verification
  * @property-read bool $needs_verification
  * @property-read Profile|null $updater
- * @property-read Collection<int, DeviceVerification> $verifications
+ * @property-read EloquentCollection<int, DeviceVerification> $verifications
  * @property-read int|null $verifications_count
  *
  * @method static Builder<static>|Machine newModelQuery()

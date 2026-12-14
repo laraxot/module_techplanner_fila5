@@ -15,6 +15,7 @@ updated: 2026-12-10
 | [0003-contact-form-archive-then-forward](0003-contact-form-archive-then-forward.md) | accepted | Il form archivia prima e dice «inviato» solo se la mail è partita; nessun default per casella e retention. | Sì: `--group=TP-CONTACT-DELIVER-INV-*`, `TP-CONTACT-SUBMIT-INV-*`, `TP-CONTACT-PURGE-INV-*` |
 | [0004-controls-single-table-parental](0004-controls-single-table-parental.md) | accepted | I controlli periodici sono una tabella sola con figli Parental per tipo (`controls` + `control_type`). | Sì: `ControlTest.php` |
 | [0005-device-verifications-schema-compatibility](0005-device-verifications-schema-compatibility.md) | accepted | Gli ambienti legacy vengono riallineati in modo additivo: le colonne mancanti sono nullable, `status` e i record storici restano intatti. | Sì: `DeviceVerificationsLegacyTableTest.php` (4 invarianti) |
+| [0006-client-module-owns-site-identity](0006-client-module-owns-site-identity.md) | accepted | TechPlanner è il modulo cliente di sottana.com: personalizzazioni qui o nel tenant, mai nei moduli condivisi. | Sì: `SiteIdentityStaysInClientModuleTest.php`, `SiteIconsContractTest.php` |
 
 Decisione dettagliata: [0005-device-verifications-schema-compatibility](0005-device-verifications-schema-compatibility.md).
 

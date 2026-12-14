@@ -28,4 +28,4 @@ Cause radice:
 
 Verifica: `phpstan analyse Modules/Notify Modules/TechPlanner --memory-limit=-1 --error-format=raw` = 0.
 
-Related: [phpstan-cleanup-techplanner.story.md](../../stories/phpstan-cleanup-techplanner.story.md)
+Related: [0002-phpstan-cleanup-techplanner.story.md](../../stories/0002-phpstan-cleanup-techplanner.story.md)

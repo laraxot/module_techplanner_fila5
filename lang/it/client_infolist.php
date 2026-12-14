@@ -111,5 +111,11 @@ return [
         'whatsapp' => [
             'label' => 'WhatsApp',
         ],
+        'is_banned' => [
+            'label' => 'is_banned',
+        ],
+        'website' => [
+            'label' => 'website',
+        ],
     ],
 ];

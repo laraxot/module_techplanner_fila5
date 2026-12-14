@@ -1,8 +1,8 @@
 {
     "id": "novita-dlgs-101-2020",
     "title": {
-        "it": "Le novità del D.Lgs 101/2020 per gli studi odontoiatrici",
-        "en": "New standard D.Lgs 101/2020 for dental clinics"
+        "it": "D.Lgs 101/2020: cosa cambia per lo studio",
+        "en": "Legislative Decree 101/2020: what changes"
     },
     "slug": "novita-dlgs-101-2020",
     "content_blocks": {
@@ -12,9 +12,9 @@
                 "slug": "article-hero",
                 "data": {
                     "view": "pub_theme::components.blocks.hero.internal",
-                    "title": "Le novità del D.Lgs 101/2020",
-                    "subtitle": "Guida pratica ai cambiamenti normativi per la radioprotezione in ambito odontoiatrico.",
-                    "image": "/themes/Two/images/radiologia-veterinaria.jpg"
+                    "title": "D.Lgs 101/2020: cosa cambia per lo studio dentistico e veterinario",
+                    "subtitle": "Cosa cambia con il D.Lgs 101/2020 per lo studio dentistico o veterinario: nuove figure, notifica, STRIMS, controlli, formazione ed ECM.",
+                    "image": "/themes/Two/images/sector-dental.jpg"
                 }
             },
             {
@@ -22,7 +22,50 @@
                 "slug": "article-body",
                 "data": {
                     "view": "pub_theme::components.blocks.content.simple",
-                    "content": "<p class='mb-6 font-semibold text-lg'>Il Decreto Legislativo 101/2020 rappresenta una svolta significativa nella gestione della sicurezza radiologica in Italia.</p><p class='mb-4'>Per gli studi odontoiatrici, l'adeguamento non è solo formale ma sostanziale. Una delle novità principali riguarda la figura dell'Esperto di Radioprotezione (ex esperto di radioprotezione), i cui compiti sono stati ulteriormente definiti e ampliati.</p><h2 class='text-2xl font-bold mt-8 mb-4'>Cosa cambia per il titolare dello studio?</h2><p class='mb-4'>Il titolare ha ora l'obbligo di garantire che le verifiche di costanza siano eseguite con cadenze precise e che i risultati siano registrati in un apposito registro digitale o cartaceo, sempre disponibile per gli organi di vigilanza.</p><blockquote class='border-l-4 border-brand-orange pl-4 italic my-6 text-gray-700'>'La sicurezza dei pazienti e degli operatori passa attraverso una manutenzione rigorosa e controlli costanti.'</blockquote><h2 class='text-2xl font-bold mt-8 mb-4'>Verifiche di Qualità</h2><p class='mb-4'>Le apparecchiature come l'ortopantomografo e la CBCT richiedono protocolli di controllo più stringenti. È fondamentale che il software di acquisizione sia correttamente tarato per minimizzare la dose al paziente mantenendo un'alta qualità diagnostica.</p>"
+                    "content": "<p><em>Di Marco Sottana, Sottana Service · aggiornato il 13 dicembre 2026</em></p>\n<p>Il D.Lgs 101/2020 ha sostituito il D.Lgs 230/1995 e il D.Lgs 187/2000: oggi è la legge di riferimento sulla protezione dalle radiazioni ionizzanti, per i lavoratori e per i pazienti. Il D.Lgs 203/2022, in vigore dal 18 gennaio 2023, ne ha corretto alcune parti. Ecco cosa cambia, in concreto, per uno studio dentistico o veterinario con apparecchi RX.</p>\n<h2>Nuovi nomi, stesse figure</h2>\n<ul>\n<li>L'esperto qualificato oggi si chiama <a href=\"{{ route('blog.show',['slug'=>'esperto-di-radioprotezione-cosa-fa']) }}\">esperto di radioprotezione</a>. L'abilitazione ha quattro gradi (art. 129); per gli apparecchi di uno studio basta il primo.</li>\n<li>L'esperto in fisica medica oggi si chiama <strong>specialista in fisica medica</strong>.</li>\n<li>Per gli <strong>endorali fino a 70 kV</strong> lo studio può affidare all'esperto di radioprotezione già incaricato anche i compiti dello specialista in fisica medica, comunicandolo all'organo di vigilanza (art. 163, comma 11).</li>\n</ul>\n<h2>Prima di usare un apparecchio</h2>\n<ul>\n<li>Si invia la <a href=\"{{ route('blog.show',['slug'=>'notifica-preventiva-pratica-radiologica']) }}\">notifica preventiva di pratica</a> (art. 46) ad azienda sanitaria, Ispettorato del lavoro, vigili del fuoco e ARPA.</li>\n<li>L'esperto rilascia il benestare sul progetto ed esegue la prima verifica dell'installazione (art. 130); si fa la prova di accettazione dell'apparecchio (art. 163).</li>\n<li>Gli apparecchi vanno registrati su <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'strims']) }}\">STRIMS</a>, il portale dell'ISIN (art. 48): un obbligo che prima non c'era.</li>\n</ul>\n<h2>Durante l'attività</h2>\n<ul>\n<li><strong>Sorveglianza dell'esperto</strong> almeno una volta l'anno (art. 131).</li>\n<li><a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'controllo-apparecchiature-radiografiche']) }}\">Controlli di qualità</a> degli apparecchi a intervalli regolari, di norma annuali, registrati nel manuale di qualità (Allegato XXVIII).</li>\n<li><strong>Registro dei dati di esposizione</strong> per ogni esame: tempo di scatto per gli endorali, prodotto dose-area per OPT e CBCT (Allegato XXIX).</li>\n<li>La relazione dell'esperto vale anche come valutazione del rischio radiazioni prevista dal D.Lgs 81/2008 (art. 109).</li>\n</ul>\n<h2>Lavoratori e formazione</h2>\n<ul>\n<li>È lavoratore esposto chi può superare in un anno 1 mSv di dose efficace, 15 mSv al cristallino o 50 mSv alla pelle o alle estremità (art. 133). Negli studi dentistici il personale è quasi sempre non esposto: <a href=\"{{ route('blog.show',['slug'=>'dosimetro-personale-studio-dentistico']) }}\">quando serve il dosimetro</a>.</li>\n<li>La <a href=\"{{ route('blog.show',['slug'=>'formazione-radioprotezione-odontoiatri']) }}\">formazione dei lavoratori</a> va ripetuta almeno ogni cinque anni (art. 111, dopo il D.Lgs 203/2022).</li>\n<li>La radioprotezione del paziente non è più un corso quinquennale ma una quota dei crediti ECM del triennio: almeno il 15% per gli odontoiatri che usano gli apparecchi (art. 162).</li>\n</ul>\n<p>Tutte le scadenze in una pagina: <a href=\"{{ route('blog.show',['slug'=>'scadenzario-radioprotezione-studio']) }}\">scadenzario dello studio</a>.</p>\n<h2>Come lavoriamo</h2>\n<p>Seguiamo gli studi del Veneto come <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'radioprotezione']) }}\">esperti di radioprotezione</a>: notifica, prima verifica, sorveglianza annuale, controlli di qualità, STRIMS e formazione, con i documenti in ordine per i controlli.</p>"
+                }
+            },
+            {
+                "type": "faq",
+                "slug": "article-faq",
+                "data": {
+                    "view": "pub_theme::components.blocks.faq.accordion",
+                    "title": "Domande frequenti sul D.Lgs 101/2020",
+                    "subtitle": "",
+                    "categories": [
+                        {
+                            "name": "Domande frequenti sul D.Lgs 101/2020",
+                            "questions": [
+                                {
+                                    "question": "Il D.Lgs 230/95 vale ancora?",
+                                    "answer": "No: il D.Lgs 101/2020 ha sostituito sia il D.Lgs 230/1995 sia il D.Lgs 187/2000."
+                                },
+                                {
+                                    "question": "Esperto qualificato ed esperto di radioprotezione sono la stessa figura?",
+                                    "answer": "Sì: con il D.Lgs 101/2020 l'esperto qualificato ha preso il nome di esperto di radioprotezione."
+                                },
+                                {
+                                    "question": "Cosa ha cambiato il D.Lgs 203/2022?",
+                                    "answer": "È il decreto correttivo, in vigore dal 18 gennaio 2023: tra l'altro ha portato la formazione dei lavoratori da triennale a quinquennale."
+                                },
+                                {
+                                    "question": "Lo studio dentistico deve registrarsi su STRIMS?",
+                                    "answer": "Sì: chi detiene apparecchi RX deve registrarli sul portale STRIMS dell'ISIN (art. 48)."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            {
+                "type": "cta",
+                "slug": "contact-cta",
+                "data": {
+                    "view": "pub_theme::components.blocks.cta.simple",
+                    "title": "Vuoi sapere cosa manca al tuo studio?",
+                    "description": "Raccontaci quali apparecchi usi: ti diciamo cosa serve e ti mandiamo un preventivo.",
+                    "primary_cta_label": "Richiedi un preventivo",
+                    "primary_cta_url": "{{ route('container0.index',['container0'=>'contacts']) }}"
                 }
             },
             {
@@ -30,20 +73,11 @@
                 "slug": "share-links",
                 "data": {
                     "view": "pub_theme::components.blocks.share.links",
-                    "text": "Le novità del D.Lgs 101/2020 per gli studi odontoiatrici"
-                }
-            },
-            {
-                "type": "cta",
-                "slug": "article-cta",
-                "data": {
-                    "view": "pub_theme::components.blocks.cta.simple",
-                    "title": "Il tuo studio è in regola?",
-                    "description": "Richiedi un audit gratuito sulla conformità al D.Lgs 101/2020.",
-                    "primary_cta_label": "Contattaci ora",
-                    "primary_cta_url": "{{ route('container0.index',['container0'=>'contacts']) }}"
+                    "text": "D.Lgs 101/2020: cosa cambia per lo studio dentistico e veterinario"
                 }
             }
         ]
-    }
+    },
+    "created_at": "2026-01-20T00:00:00.000000Z",
+    "updated_at": "2026-12-13T00:00:00.000000Z"
 }

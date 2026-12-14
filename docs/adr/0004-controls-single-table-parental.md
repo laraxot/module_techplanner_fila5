@@ -7,8 +7,8 @@ updated: 2026-11-24
 related:
   - ../../app/Models/Control.php
   - ../../app/Enums/ControlTypeEnum.php
-  - ../stories/unified-controls-parental.story.md
-  - ../stories/controls-expiry-workflow.story.md
+  - ../stories/0009-unified-controls-parental.story.md
+  - ../stories/0008-controls-expiry-workflow.story.md
 ---
 
 # ADR: i controlli periodici sono una tabella sola con figli Parental per tipo

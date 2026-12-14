@@ -30,7 +30,7 @@ related:
   overlap half-open, esclude stati terminali), regola di validazione Filament
   su worker_id/date/duration_minutes, colonna+infolist, i18n it/en/de.
 - Test: `CheckAppointmentConflictActionTest` 6/6; suite Unit TechPlanner 47/47.
-- Story: `docs/stories/appointment-conflict-detection.story.md`.
+- Story: `docs/stories/0012-appointment-conflict-detection.story.md`.
 - `Modules/INDEX.md`: tutti i link PHILOSOPHY.md rotti corretti verso il doc
   filosofia reale di ogni modulo (verificato 0 link rotti).
 - Rimossa directory stray `Modules/Techplanner/` (un file audit spostato in
@@ -162,7 +162,7 @@ related:
   CMMS Medical, ecc.): report `docs/research/market-fsm-competitors-research.md`
 - Nuova pagina concept: [competitor-landscape.md](./concepts/competitor-landscape.md)
 - Expiry workflow controlli: widget, reminder giornaliero, auto-cadenza
-  `next_control_date`, filtri — story `controls-expiry-workflow.story.md`
+  `next_control_date`, filtri — story `0008-controls-expiry-workflow.story.md`
 - Fix: `control.php` lang (placeholder `control.navigation`) + icona svg
 - Fix infra: cache `_components.json` comandi stantia
 

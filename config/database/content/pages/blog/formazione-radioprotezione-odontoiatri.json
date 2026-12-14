@@ -1,0 +1,83 @@
+{
+    "id": "formazione-radioprotezione-odontoiatri",
+    "title": {
+        "it": "Corso di radioprotezione: chi e ogni quanto",
+        "en": "Radiation protection training: who and how often"
+    },
+    "slug": "formazione-radioprotezione-odontoiatri",
+    "content_blocks": {
+        "it": [
+            {
+                "type": "hero",
+                "slug": "article-hero",
+                "data": {
+                    "view": "pub_theme::components.blocks.hero.internal",
+                    "title": "Formazione in radioprotezione nello studio: chi deve farla e ogni quanto",
+                    "subtitle": "Corso di radioprotezione per odontoiatri e personale dello studio: i due obblighi, ogni quanto rinnovarli e cosa ha cambiato il D.Lgs 203/2022.",
+                    "image": "/themes/Two/images/service-formazione-igiene.jpg"
+                }
+            },
+            {
+                "type": "content",
+                "slug": "article-body",
+                "data": {
+                    "view": "pub_theme::components.blocks.content.simple",
+                    "content": "<p><em>Di Marco Sottana, Sottana Service · aggiornato il 12 dicembre 2026</em></p>\n<p>«Ogni quanto va fatto il corso di radioprotezione?» è una delle domande che ci fanno più spesso. La risposta corta: dipende da <strong>quale</strong> corso. Il D.Lgs 101/2020 prevede due obblighi diversi, con regole e scadenze diverse, e molti siti riportano ancora le scadenze precedenti alle modifiche del D.Lgs 203/2022.</p>\n<h2>1. La radioprotezione dei lavoratori (art. 111): almeno ogni cinque anni</h2>\n<p>Riguarda chi lavora nello studio con le radiazioni ionizzanti: l'odontoiatra titolare, gli odontoiatri collaboratori che usano gli apparecchi e il personale che la valutazione dell'esperto di radioprotezione individua come interessato.</p>\n<ul>\n<li><strong>Quando:</strong> all'assunzione (o all'inizio dell'impiego, per chi è in somministrazione), al cambio di mansione e quando arrivano apparecchi o tecnologie che modificano il rischio, e comunque con periodicità <strong>almeno quinquennale</strong>. Il testo originale del 2020 diceva triennale: il D.Lgs 203/2022 l'ha portata a cinque anni.</li>\n<li><strong>Chi la tiene:</strong> l'esperto di radioprotezione e, per la sua parte, il medico autorizzato.</li>\n<li><strong>Contenuti:</strong> rischi delle radiazioni, norme interne dello studio, uso corretto di apparecchi e dispositivi di protezione, comportamento in caso di anomalie.</li>\n</ul>\n<p>Si aggiunge alla formazione generale sulla sicurezza prevista dal D.Lgs 81/2008, non la sostituisce.</p>\n<h2>2. La radioprotezione del paziente (art. 162): crediti ECM a ogni triennio</h2>\n<p>Riguarda i professionisti che prescrivono o eseguono esami radiologici. Non è un corso a scadenza fissa ma una <strong>quota dei crediti ECM</strong> del triennio:</p>\n<ul>\n<li><strong>almeno il 15%</strong> per gli odontoiatri che svolgono attività radiologica complementare (come chi usa RX endorale, OPT o CBCT in studio) e per gli specialisti in fisica medica;</li>\n<li><strong>almeno il 10%</strong> per medici specialisti, medici di medicina generale, pediatri di libera scelta, tecnici sanitari di radiologia medica e infermieri.</li>\n</ul>\n<p>La percentuale si calcola sul proprio obbligo individuale: con 150 crediti nel triennio, un odontoiatra ne deve dedicare almeno 22,5 alla radioprotezione del paziente. I crediti si registrano sul portale Co.Ge.A.P.S. indicando che riguardano la radioprotezione del paziente ai sensi dell'art. 162.</p>\n<h2>E l'assistente di studio odontoiatrico?</h2>\n<p>L'esposizione radiologica la esegue l'odontoiatra, non l'ASO. Ma se l'assistente lavora nello studio in cui si fanno radiografie, il titolare deve informarla sui rischi e sulle norme interne, e formarla secondo quanto stabilisce la valutazione dell'esperto di radioprotezione.</p>\n<h2>In sintesi</h2>\n<ul>\n<li><strong>Radioprotezione dei lavoratori:</strong> all'assunzione, al cambio di mansione, con nuove attrezzature e almeno ogni 5 anni, tenuta dall'esperto di radioprotezione e, per la sua parte, dal medico autorizzato.</li>\n<li><strong>Radioprotezione del paziente:</strong> almeno il 15% dei crediti ECM del triennio per l'odontoiatra che usa gli apparecchi.</li>\n<li><strong>Attestati:</strong> si conservano in studio con la documentazione di radioprotezione.</li>\n</ul>\n<h2>Come lavoriamo</h2>\n<p>Nell'ambito dell'incarico di <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'radioprotezione']) }}\">esperto di radioprotezione</a> curiamo la formazione dei lavoratori direttamente in studio, sulle apparecchiature e sulle norme interne che il personale usa ogni giorno, e teniamo traccia delle scadenze. Per sapere cosa fa l'esperto nel resto dell'anno: <a href=\"{{ route('blog.show',['slug'=>'esperto-di-radioprotezione-cosa-fa']) }}\">esperto di radioprotezione, cosa fa</a>.</p>"
+                }
+            },
+            {
+                "type": "faq",
+                "slug": "article-faq",
+                "data": {
+                    "view": "pub_theme::components.blocks.faq.accordion",
+                    "title": "Domande frequenti sulla formazione in radioprotezione",
+                    "subtitle": "",
+                    "categories": [
+                        {
+                            "name": "Domande frequenti sulla formazione in radioprotezione",
+                            "questions": [
+                                {
+                                    "question": "Ogni quanto va rifatto il corso di radioprotezione per i lavoratori?",
+                                    "answer": "Almeno ogni cinque anni, e comunque all'assunzione, al cambio di mansione e con nuove attrezzature che modificano il rischio (art. 111 del D.Lgs 101/2020, come modificato dal D.Lgs 203/2022)."
+                                },
+                                {
+                                    "question": "Quanti crediti ECM di radioprotezione deve avere un odontoiatra?",
+                                    "answer": "Almeno il 15% dei crediti del triennio, se svolge attività radiologica complementare: con 150 crediti, almeno 22,5."
+                                },
+                                {
+                                    "question": "Il corso ECM sulla radioprotezione del paziente vale anche come formazione dei lavoratori?",
+                                    "answer": "No: sono due obblighi diversi. Quello sul paziente si assolve con crediti ECM, quello sui lavoratori con la formazione tenuta dall'esperto di radioprotezione."
+                                },
+                                {
+                                    "question": "L'ASO deve fare il corso di radioprotezione?",
+                                    "answer": "L'ASO non esegue le radiografie, ma va informata sui rischi e sulle norme interne e formata secondo la valutazione dell'esperto di radioprotezione dello studio."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            {
+                "type": "cta",
+                "slug": "contact-cta",
+                "data": {
+                    "view": "pub_theme::components.blocks.cta.simple",
+                    "title": "Il tuo personale è in regola con la formazione?",
+                    "description": "Organizziamo la formazione in radioprotezione direttamente nel tuo studio e ti ricordiamo noi le scadenze.",
+                    "primary_cta_label": "Contattaci",
+                    "primary_cta_url": "{{ route('container0.index',['container0'=>'contacts']) }}"
+                }
+            },
+            {
+                "type": "share",
+                "slug": "share-links",
+                "data": {
+                    "view": "pub_theme::components.blocks.share.links",
+                    "text": "Formazione in radioprotezione nello studio: chi deve farla e ogni quanto"
+                }
+            }
+        ]
+    },
+    "created_at": "2026-12-12T00:00:00.000000Z",
+    "updated_at": "2026-12-13T00:00:00.000000Z"
+}

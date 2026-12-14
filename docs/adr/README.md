@@ -25,6 +25,7 @@ eccezioni: `README.md`, `index.md`, `0000-template.md`. Ogni ADR ha le sezioni `
 - [0002](0002-appointment-conflict-half-open-at-form-level.md) — `[inizio, fine)`, stati terminali esclusi, filtro in PHP (accepted).
 - [0003](0003-contact-form-archive-then-forward.md) — archivio prima, «inviato» solo se la mail parte; nessun default per casella e retention (accepted).
 - [0004](0004-controls-single-table-parental.md) — `controls` + `control_type`, cadenza automatica di 12 mesi (accepted).
+- [0006](0006-client-module-owns-site-identity.md) — TechPlanner è il modulo cliente: logo, icone e personalizzazioni di sottana.com qui, mai nei moduli condivisi (accepted).
 
 La politica MFA del dominio è condivisa con Xot e si applica qui tramite
 `config/local/techplanner/xra.php`: [Xot ADR 0047](../../../Xot/docs/adr/0047-mfa-mode-per-domain.md).

@@ -20,6 +20,23 @@
                 }
             },
             {
+                "type": "seasonal",
+                "slug": "seasonal-notice",
+                "data": {
+                    "view": "pub_theme::components.blocks.seasonal.notice",
+                    "title": "Buone feste da Sottana Service!",
+                    "text": "Lo studio è chiuso da giovedì 24 dicembre 2026 a mercoledì 6 gennaio 2027 e riapre giovedì 7 gennaio 2027. Puoi scriverci anche durante le feste: ti rispondiamo dalla riapertura.",
+                    "image": "/themes/Two/images/mail/christmas-2026/elephant-santa.svg",
+                    "image_alt": "L'elefante di Sottana Service con il cappello da Babbo Natale sotto la neve",
+                    "calendar_url": "/themes/Two/images/mail/christmas-2026/chiusura-feste-2026.ics",
+                    "calendar_label": "Aggiungi la chiusura al calendario",
+                    "contact_label": "Scrivici",
+                    "contact_url": "mailto:studio@sottana.com",
+                    "visible_from": "2026-12-01",
+                    "visible_until": "2027-01-06"
+                }
+            },
+            {
                 "type": "contact-info",
                 "slug": "contact-details",
                 "data": {
@@ -34,13 +51,13 @@
                     "info": {
                         "phone": "+39 041 455552",
                         "phone_mobile": "+39 347 58 96 127",
-                        "email": "studio@sottana.net",
+                        "email": "studio@sottana.com",
                         "address": "Via Augusto Vanzo 86 A, 31021 Mogliano Veneto (TV)",
                         "hours": "Lun-Ven: 09:00-18:00"
                     },
                     "social": {
-                        "linkedin": "https://linkedin.com/in/marcosottana",
-                        "facebook": "https://facebook.com/marcosottana.consulenza"
+                        "linkedin": "https://www.linkedin.com/company/143362999/",
+                        "instagram": "https://www.instagram.com/sottanaservice/"
                     }
                 }
             },
@@ -107,9 +124,26 @@
                     "title": "Contact Us",
                     "subtitle": "We are at your disposal for any information on radiation protection for your clinic"
                 }
+            },
+            {
+                "type": "seasonal",
+                "slug": "seasonal-notice",
+                "data": {
+                    "view": "pub_theme::components.blocks.seasonal.notice",
+                    "title": "Happy holidays from Sottana Service!",
+                    "text": "Our office is closed from Thursday 24 December 2026 to Wednesday 6 January 2027 and reopens on Thursday 7 January 2027. You can still write to us: we will reply when we reopen.",
+                    "image": "/themes/Two/images/mail/christmas-2026/elephant-santa.svg",
+                    "image_alt": "The Sottana Service elephant wearing a Santa hat in the snow",
+                    "calendar_url": "/themes/Two/images/mail/christmas-2026/chiusura-feste-2026.ics",
+                    "calendar_label": "Add the closure to your calendar",
+                    "contact_label": "Write to us",
+                    "contact_url": "mailto:studio@sottana.com",
+                    "visible_from": "2026-12-01",
+                    "visible_until": "2027-01-06"
+                }
             }
         ]
     },
     "created_at": "2025-07-08T09:02:57.000000Z",
-    "updated_at": "2026-02-06T18:00:00.000000Z"
+    "updated_at": "2026-12-14T00:00:00.000000Z"
 }

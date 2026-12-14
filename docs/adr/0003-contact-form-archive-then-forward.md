@@ -8,7 +8,7 @@ related:
   - ../../app/Actions/Contact/DeliverContactMessageAction.php
   - ../../app/Actions/Contact/SubmitContactFormAction.php
   - ../../config/contact.php
-  - ../stories/privacy-gdpr-remediation.story.md
+  - ../stories/0005-privacy-gdpr-remediation.story.md
 ---
 
 # ADR: il form di contatto archivia prima e dice «inviato» solo se la mail è partita

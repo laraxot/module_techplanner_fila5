@@ -1,0 +1,87 @@
+{
+    "id": "radioprotezione-clinica-veterinaria",
+    "title": {
+        "it": "Radioprotezione nella clinica veterinaria",
+        "en": "Radiation protection in veterinary practices"
+    },
+    "slug": "radioprotezione-clinica-veterinaria",
+    "content_blocks": {
+        "it": [
+            {
+                "type": "hero",
+                "slug": "article-hero",
+                "data": {
+                    "view": "pub_theme::components.blocks.hero.internal",
+                    "title": "Radioprotezione nella clinica veterinaria: obblighi e buone pratiche",
+                    "subtitle": "Obblighi di radioprotezione per cliniche e ambulatori veterinari: notifica, esperto, STRIMS, apparecchi portatili, contenimento dell'animale.",
+                    "image": "/themes/Two/images/radiologia-veterinaria.jpg"
+                }
+            },
+            {
+                "type": "content",
+                "slug": "article-body",
+                "data": {
+                    "view": "pub_theme::components.blocks.content.simple",
+                    "content": "<p><em>Di Marco Sottana, Sottana Service · aggiornato il 13 dicembre 2026</em></p>\n<p>Le regole del D.Lgs 101/2020 valgono anche per chi fa radiografie agli animali. Con una differenza importante rispetto allo studio dentistico: in veterinaria qualcuno deve spesso <strong>tenere fermo il paziente</strong>, ed è lì che si concentra il rischio per il personale.</p>\n<h2>Gli obblighi della struttura</h2>\n<ol>\n<li><strong>Nomina dell'<a href=\"{{ route('blog.show',['slug'=>'esperto-di-radioprotezione-cosa-fa']) }}\">esperto di radioprotezione</a></strong>, prima di tutto il resto. L'esercente è il veterinario titolare o il legale rappresentante della società.</li>\n<li><strong><a href=\"{{ route('blog.show',['slug'=>'notifica-preventiva-pratica-radiologica']) }}\">Notifica preventiva di pratica</a></strong> agli enti, almeno <strong>30 giorni</strong> prima di detenere l'apparecchio (per le attrezzature medico-radiologiche dei dentisti bastano 10, per i veterinari no).</li>\n<li><strong>Benestare sul progetto e prima verifica</strong> dell'esperto prima del primo uso (art. 130), poi <strong>sorveglianza almeno annuale</strong> con valutazione delle dosi.</li>\n<li><strong>Registrazione su <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'strims']) }}\">STRIMS</a></strong>: per le strutture veterinarie l'obbligo vale dal 20 gennaio 2022, l'uso veterinario non è esentato.</li>\n<li><strong>Formazione</strong> del personale sui rischi e sulle norme interne: <a href=\"{{ route('blog.show',['slug'=>'formazione-radioprotezione-odontoiatri']) }}\">chi deve farla e ogni quanto</a>.</li>\n</ol>\n<h2>Apparecchi portatili e radiografie a domicilio</h2>\n<p>Un apparecchio usato <strong>solo all'interno</strong> della struttura richiede la notifica. Se invece si fanno radiografie <strong>fuori sede</strong>, in luoghi non determinabili a priori (per esempio a domicilio del cliente o in scuderia con un portatile), l'apparecchio è una sorgente mobile e serve un <strong>nulla osta preventivo di categoria B</strong>, da chiedere prima di iniziare.</p>\n<h2>Tenere fermo l'animale: il punto critico</h2>\n<ul>\n<li><strong>Prima scelta: non tenerlo a mano.</strong> Sedazione quando indicata, posizionatori, sacchetti di sabbia, cinghie e supporti radiotrasparenti.</li>\n<li><strong>Se serve una persona</strong>, è un operatore formato, mai sempre lo stesso, con camice e collare piombati e, quando le mani sono vicine al fascio, guanti protettivi. Le mani non entrano nel fascio primario.</li>\n<li><strong>Il proprietario</strong>: chi può restare in sala e con quali protezioni lo stabiliscono le norme interne scritte dall'esperto; non deve essere una soluzione abituale.</li>\n<li><strong>Collimazione stretta</strong> sulla parte da esaminare e distanza dal tubo per tutti gli altri.</li>\n</ul>\n<p>Per chi tiene gli animali, l'esperto valuta con attenzione la classificazione e l'uso dei <a href=\"{{ route('blog.show',['slug'=>'dosimetro-personale-studio-dentistico']) }}\">dosimetri personali</a>; i dispositivi di protezione vanno <a href=\"{{ route('blog.show',['slug'=>'camici-piombati-conservazione-controllo']) }}\">conservati e controllati</a> ogni anno.</p>\n<h2>I documenti</h2>\n<ul>\n<li>incarico dell'esperto di radioprotezione con accettazione;</li>\n<li>notifica di pratica (e nulla osta, per i portatili usati fuori sede);</li>\n<li>relazione dell'esperto, che vale anche come valutazione del rischio radiazioni del D.Lgs 81/2008, con data certa;</li>\n<li>registro di sorveglianza fisica e, se ci sono lavoratori esposti, i dati dosimetrici.</li>\n</ul>\n<h2>Come lavoriamo</h2>\n<p>Seguiamo cliniche e ambulatori veterinari di Treviso, Venezia e Padova: <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'radioprotezione']) }}\">incarico di esperto di radioprotezione</a>, <a href=\"{{ route('container0.view',['container0'=>'services','slug0'=>'controllo-apparecchiature-radiografiche']) }}\">controlli degli apparecchi RX</a>, anche portatili, e norme interne scritte per il modo in cui lavorate davvero.</p>"
+                }
+            },
+            {
+                "type": "faq",
+                "slug": "article-faq",
+                "data": {
+                    "view": "pub_theme::components.blocks.faq.accordion",
+                    "title": "Domande frequenti sulla radioprotezione veterinaria",
+                    "subtitle": "",
+                    "categories": [
+                        {
+                            "name": "Domande frequenti sulla radioprotezione veterinaria",
+                            "questions": [
+                                {
+                                    "question": "La clinica veterinaria deve nominare l'esperto di radioprotezione?",
+                                    "answer": "Sì, prima di iniziare a usare apparecchi RX, come qualunque struttura che detiene apparecchi radiologici."
+                                },
+                                {
+                                    "question": "Con quanto anticipo va inviata la notifica di pratica?",
+                                    "answer": "Almeno 30 giorni prima di detenere l'apparecchio."
+                                },
+                                {
+                                    "question": "Serve un'autorizzazione per le radiografie a domicilio?",
+                                    "answer": "Sì: un apparecchio usato in luoghi non determinabili a priori è una sorgente mobile e richiede un nulla osta preventivo di categoria B."
+                                },
+                                {
+                                    "question": "La clinica veterinaria deve registrarsi su STRIMS?",
+                                    "answer": "Sì: l'uso veterinario non è esentato e per le strutture veterinarie l'obbligo vale dal 20 gennaio 2022."
+                                },
+                                {
+                                    "question": "Il proprietario può tenere fermo l'animale?",
+                                    "answer": "Lo stabiliscono le norme interne dell'esperto di radioprotezione; la prima scelta sono sedazione e posizionatori, non le mani."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            {
+                "type": "cta",
+                "slug": "contact-cta",
+                "data": {
+                    "view": "pub_theme::components.blocks.cta.simple",
+                    "title": "Gestisci una clinica veterinaria in Veneto?",
+                    "description": "Ti seguiamo su radioprotezione, controlli degli apparecchi RX e STRIMS, anche per i portatili.",
+                    "primary_cta_label": "Richiedi un preventivo",
+                    "primary_cta_url": "{{ route('container0.index',['container0'=>'contacts']) }}"
+                }
+            },
+            {
+                "type": "share",
+                "slug": "share-links",
+                "data": {
+                    "view": "pub_theme::components.blocks.share.links",
+                    "text": "Radioprotezione nella clinica veterinaria: obblighi e buone pratiche"
+                }
+            }
+        ]
+    },
+    "created_at": "2026-12-13T00:00:00.000000Z",
+    "updated_at": "2026-12-13T00:00:00.000000Z"
+}

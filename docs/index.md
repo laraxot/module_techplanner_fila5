@@ -16,7 +16,7 @@ Per la conoscenza "second brain" orientata AI (frontmatter, tag, qmd) vedi [wiki
 - [manual/manuale-uso.md](manual/manuale-uso.md) - manuale d'uso con screenshot, per ruolo (anche in [PDF](manual/manuale-uso.pdf))
 - [../../../../docs/audit/RELEASE.md](../../../../docs/audit/RELEASE.md) - rilascio in produzione: checklist, procedura, ritorno indietro
 - [../../../../docs/handoff/riepilogo-sessione.md](../../../../docs/handoff/riepilogo-sessione.md) - riepilogo per riprendere il lavoro
-- [stories/production-readiness.story.md](stories/production-readiness.story.md) - ruoli, cestino, scadenze, qualità dati
+- [stories/0011-production-readiness.story.md](stories/0011-production-readiness.story.md) - ruoli, cestino, scadenze, qualità dati
 - [../../../Themes/Two/docs/seo/posizionamento-google.md](../../../Themes/Two/docs/seo/posizionamento-google.md) - SEO del sito sottana.com
 
 ## Filosofia e principi
@@ -137,9 +137,9 @@ Per la conoscenza "second brain" orientata AI (frontmatter, tag, qmd) vedi [wiki
 
 ## BMAD
 
-- [stories/docs-index-audit.story.md](stories/docs-index-audit.story.md) - story dell'audit che ha prodotto questo indice
-- [stories/mobile-ux-pass.story.md](stories/mobile-ux-pass.story.md) - UX da telefono: tabelle a card corte, durata chiamata numerica, cliente per nome nei dispositivi
-- [stories/blade-i18n-no-hardcoded-text.story.md](stories/blade-i18n-no-hardcoded-text.story.md) - niente testi fissi nelle Blade: chiavi `techplanner::` in it, en, de, es, numeri e residui
+- [stories/0001-docs-index-audit.story.md](stories/0001-docs-index-audit.story.md) - story dell'audit che ha prodotto questo indice
+- [stories/0003-mobile-ux-pass.story.md](stories/0003-mobile-ux-pass.story.md) - UX da telefono: tabelle a card corte, durata chiamata numerica, cliente per nome nei dispositivi
+- [stories/0004-blade-i18n-no-hardcoded-text.story.md](stories/0004-blade-i18n-no-hardcoded-text.story.md) - niente testi fissi nelle Blade: chiavi `techplanner::` in it, en, de, es, numeri e residui
 
 ## Storico / da consolidare
 

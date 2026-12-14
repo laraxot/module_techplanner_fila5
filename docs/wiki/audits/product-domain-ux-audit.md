@@ -11,7 +11,7 @@ related:
   - ../entities/appointment.md
   - ../entities/control.md
   - ./module-techplanner-audit.md
-  - ../../stories/unified-controls-parental.story.md
+  - ../../stories/0009-unified-controls-parental.story.md
 ---
 
 # Audit prodotto e UX — dominio TechPlanner
@@ -156,5 +156,5 @@ controllo mai eseguito.
 
 Le raccomandazioni devono essere trasformate in storie BMAD separate e
 sequenziate, mantenendo questa pagina come baseline di prodotto. La story
-[`unified-controls-parental.story.md`](../../stories/unified-controls-parental.story.md)
+[`0009-unified-controls-parental.story.md`](../../stories/0009-unified-controls-parental.story.md)
 copre la base STI, non chiude da sola le tre lacune sopra elencate.

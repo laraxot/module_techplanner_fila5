@@ -84,8 +84,6 @@ function techplannerBlockContractKnownDebt(): array
     return [
         // Da rinominare nel JSON in `description` / `backgroundColor`: il file e' in lavorazione in un'altra sessione.
         'pages/chi-siamo.json|pub_theme::components.blocks.features.grid|subtitle',
-        'pages/chi-siamo.json|pub_theme::components.blocks.stats.overview|background_color',
-        'pages/chi-siamo.json|pub_theme::components.blocks.stats.overview|subtitle',
         // Ancore `id` che la vista non emette e a cui nulla punta; `intro` coincide con il testo predefinito.
         'pages/faqs.json|pub_theme::components.blocks.hero.faq|id',
         'pages/home.json|pub_theme::components.blocks.what-we-do.checklist|intro',

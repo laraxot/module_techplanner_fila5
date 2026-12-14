@@ -22,8 +22,10 @@ use Illuminate\Support\Facades\Session;
 use Modules\Geo\Actions\UpdateCoordinatesFromAddressAction;
 use Modules\Geo\Filament\Actions\UpdateCoordinatesBulkAction;
 use Modules\Geo\Filament\Tables\Columns\AddressColumn;
+use Modules\Notify\Enums\ChannelEnum;
 use Modules\Notify\Filament\Actions\SendRecordsNotificationBulkAction;
 use Modules\Notify\Filament\Tables\Columns\ContactColumn;
+use Modules\Notify\Filament\Tables\Filters\ChannelRecipientFilter;
 use Modules\TechPlanner\Enums\ControlTypeEnum;
 use Modules\TechPlanner\Filament\Resources\ClientResource\Pages\ListClients;
 use Modules\TechPlanner\Filament\Resources\Tables\TechPlannerBaseTable;
@@ -43,6 +45,7 @@ class ClientsTable extends TechPlannerBaseTable
             'distance' => TextColumn::make('distance')
                 ->width('5rem')
                 ->extraAttributes(['class' => 'whitespace-nowrap'])
+                ->sortable()
                 ->formatStateUsing(static function (string|int|float|null $state): string {
                     return is_numeric($state) ? number_format((float) $state, 2, ',', '.').' km' : '—';
                 }),
@@ -145,6 +148,14 @@ class ClientsTable extends TechPlannerBaseTable
         /** @var array<string, string> $activities */
         return [
             'business_closed' => TernaryFilter::make('business_closed')->default(false),
+            // Escluso con un clic dalla riga: spento di default, quindi «seleziona tutti» non lo prende.
+            'is_banned' => TernaryFilter::make('is_banned')
+                ->label(__('techplanner::client.filters.is_banned.label'))
+                ->default(false),
+            // Chi riceve davvero la notifica, per canale: stessa regola dell'invio (Notify ChannelEnum).
+            'has_email' => ChannelRecipientFilter::forChannel('has_email', ChannelEnum::Mail),
+            'has_sms' => ChannelRecipientFilter::forChannel('has_sms', ChannelEnum::Sms),
+            'has_whatsapp' => ChannelRecipientFilter::forChannel('has_whatsapp', ChannelEnum::WhatsApp),
             'activity' => SelectFilter::make('activity')->multiple()->preload()->options($activities),
             'has_controls' => TernaryFilter::make('has_controls')
                 ->label(__('techplanner::client.filters.has_controls.label'))
@@ -227,6 +238,23 @@ class ClientsTable extends TechPlannerBaseTable
     {
         return [
             ...parent::getTableActions(),
+            'toggleBanned' => Action::make('toggleBanned')
+                ->iconButton()
+                ->icon(static fn (Client $record): string => $record->is_banned ? 'heroicon-o-arrow-uturn-left' : 'heroicon-o-no-symbol')
+                ->color(static fn (Client $record): string => $record->is_banned ? 'success' : 'gray')
+                ->label(static fn (Client $record): string => __('techplanner::client.actions.toggleBanned.'.($record->is_banned ? 'unban' : 'ban')))
+                ->tooltip(static fn (Client $record): string => __('techplanner::client.actions.toggleBanned.'.($record->is_banned ? 'unban' : 'ban')))
+                ->hidden(static fn (Client $record): bool => $record->trashed())
+                ->action(static function (Client $record): void {
+                    $record->update(['is_banned' => ! $record->is_banned]);
+                    $state = $record->is_banned ? 'banned' : 'unbanned';
+
+                    Notification::make()
+                        ->success()
+                        ->title(__('techplanner::client.actions.toggleBanned.'.$state.'.title', ['name' => $record->company_name ?: $record->name]))
+                        ->body(__('techplanner::client.actions.toggleBanned.'.$state.'.body'))
+                        ->send();
+                }),
             'sortByDistance' => Action::make('sortByDistance')
                 ->icon('heroicon-o-map')
                 ->hidden(static fn (Client $record): bool => $record->trashed())
@@ -255,7 +283,9 @@ class ClientsTable extends TechPlannerBaseTable
                     Cookie::queue('user_longitude', (string) $longitude, 60 * 24 * 30);
 
                     // Le sessioni sono aggiornate: la tabella deve riqueryare
-                    // con withDistance() e il CoordinatesWidget rileggere i campini.
+                    // con withDistance() e ordinare per distanza.
+                    $livewire->tableSortColumn = 'distance';
+                    $livewire->tableSortDirection = 'asc';
                     $livewire->dispatch('coordinates-updated');
                     $livewire->resetTable();
 

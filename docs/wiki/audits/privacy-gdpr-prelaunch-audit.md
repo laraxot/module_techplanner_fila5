@@ -13,7 +13,7 @@ issues:
 discussions:
   - "https://github.com/laraxot/base_techplanner_fila5/discussions/10"
 related:
-  - "../../stories/privacy-gdpr-remediation.story.md"
+  - "../../stories/0005-privacy-gdpr-remediation.story.md"
   - "../../../../../../bashscripts/docs/prompts/63-gdpr.md"
   - "../../../../../../bashscripts/docs/audit/live-site-reaudit/security-runtime.md"
 ---
