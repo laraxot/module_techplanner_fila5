@@ -75,66 +75,6 @@ use Override;
  * @property-read int|null $devices_count
  * @property-read Profile|null $updater
  *
-<<<<<<< .merge_file_dx3Fgo
- * @method static Builder newModelQuery()
- * @method static Builder newQuery()
- * @method static Builder ofInPolygon(string $polygon_field, float $lat, float $lng)
- * @method static Builder ofJobRoleId(int $id)
- * @method static Builder query()
- * @method static Builder whereAddress($value)
- * @method static Builder whereAdministrativeAreaLevel1($value)
- * @method static Builder whereAdministrativeAreaLevel1Short($value)
- * @method static Builder whereAdministrativeAreaLevel2($value)
- * @method static Builder whereAdministrativeAreaLevel2Short($value)
- * @method static Builder whereAdministrativeAreaLevel3($value)
- * @method static Builder whereAdministrativeAreaLevel3Short($value)
- * @method static Builder whereBirthDay($value)
- * @method static Builder whereBirthPlace($value)
- * @method static Builder whereClientId($value)
- * @method static Builder whereCodFisc($value)
- * @method static Builder whereCountry($value)
- * @method static Builder whereCountryShort($value)
- * @method static Builder whereCreatedAt($value)
- * @method static Builder whereCreatedBy($value)
- * @method static Builder whereDateEnd($value)
- * @method static Builder whereDateStart($value)
- * @method static Builder whereDeletedAt($value)
- * @method static Builder whereDeletedBy($value)
- * @method static Builder whereEmail($value)
- * @method static Builder whereFirstName($value)
- * @method static Builder whereFormattedAddress($value)
- * @method static Builder whereFullAddress($value)
- * @method static Builder whereFullName($value)
- * @method static Builder whereId($value)
- * @method static Builder whereLastName($value)
- * @method static Builder whereLatitude($value)
- * @method static Builder whereLocality($value)
- * @method static Builder whereLocalityShort($value)
- * @method static Builder whereLongitude($value)
- * @method static Builder whereNote($value)
- * @method static Builder wherePIva($value)
- * @method static Builder wherePhone($value)
- * @method static Builder wherePointOfInterest($value)
- * @method static Builder wherePointOfInterestShort($value)
- * @method static Builder wherePolitical($value)
- * @method static Builder wherePoliticalShort($value)
- * @method static Builder wherePostalCode($value)
- * @method static Builder wherePostalCodeShort($value)
- * @method static Builder wherePostalTown($value)
- * @method static Builder wherePostalTownShort($value)
- * @method static Builder wherePremise($value)
- * @method static Builder wherePremiseShort($value)
- * @method static Builder whereRoute($value)
- * @method static Builder whereRouteShort($value)
- * @method static Builder whereStreetNumber($value)
- * @method static Builder whereStreetNumberShort($value)
- * @method static Builder whereType($value)
- * @method static Builder whereUpdatedAt($value)
- * @method static Builder whereUpdatedBy($value)
- * @method static Builder whereWebsite($value)
- * @method static Builder withDistance(float $lat, float $lng)
- * @method static Builder withDistanceCustomField(string $lat_field, string $lng_field, float $lat, float $lng)
-=======
  * @method static Builder<static>|Worker newModelQuery()
  * @method static Builder<static>|Worker newQuery()
  * @method static Builder<static>|Worker ofInPolygon(string $polygon_field, float $lat, float $lng)
@@ -192,7 +132,6 @@ use Override;
  * @method static Builder<static>|Worker whereWebsite($value)
  * @method static Builder<static>|Worker withDistance(float $lat, float $lng)
  * @method static Builder<static>|Worker withDistanceCustomField(string $lat_field, string $lng_field, float $lat, float $lng)
->>>>>>> .merge_file_MmkCPh
  *
  * @property string|null $googleplace_url
  * @property string|null $googleplace_url_short
@@ -200,10 +139,10 @@ use Override;
  * @property string|null $campground_short
  * @property-read Profile|null $deleter
  *
- * @method static Builder whereCampground($value)
- * @method static Builder whereCampgroundShort($value)
- * @method static Builder whereGoogleplaceUrl($value)
- * @method static Builder whereGoogleplaceUrlShort($value)
+ * @method static Builder<static>|Worker whereCampground($value)
+ * @method static Builder<static>|Worker whereCampgroundShort($value)
+ * @method static Builder<static>|Worker whereGoogleplaceUrl($value)
+ * @method static Builder<static>|Worker whereGoogleplaceUrlShort($value)
  *
  * @mixin \Eloquent
  */

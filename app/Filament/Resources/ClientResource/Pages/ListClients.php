@@ -77,9 +77,7 @@ class ListClients extends XotBaseListRecords
         Session::put('user_longitude', (float) $longitude);
         Cookie::queue('user_latitude', (string) $latitude, 60 * 24 * 30);
         Cookie::queue('user_longitude', (string) $longitude, 60 * 24 * 30);
-        $this->tableSortColumn = 'distance';
-        $this->tableSortDirection = 'asc';
-        $this->resetTable();
+        $this->applyDistanceSort();
 
         Notification::make()
             ->success()
@@ -228,8 +226,15 @@ class ListClients extends XotBaseListRecords
     #[On('sort-by-distance')]
     public function handleSortByDistance(): void
     {
-        $this->tableSortColumn = 'distance';
-        $this->tableSortDirection = 'asc';
+        $this->applyDistanceSort();
+    }
+
+    /**
+     * Ordina la tabella per distanza crescente e ricarica i record.
+     */
+    public function applyDistanceSort(): void
+    {
+        $this->tableSort = 'distance:asc';
         $this->resetTable();
     }
 }

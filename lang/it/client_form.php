@@ -46,8 +46,5 @@ return [
             'label' => 'Escluso',
             'helper_text' => 'Fuori dalla lista dei clienti e da «seleziona tutti». Lo rivedi col filtro «Escluso».',
         ],
-        'is_banned' => [
-            'label' => 'is_banned',
-        ],
     ],
 ];

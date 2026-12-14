@@ -173,11 +173,6 @@ return [
             'icon' => 'resetColumnManager',
             'label' => 'resetColumnManager',
         ],
-        'createAnother' => [
-            'label' => 'createAnother',
-            'icon' => 'createAnother',
-            'tooltip' => '',
-        ],
         'submit' => [
             'label' => 'submit',
             'icon' => 'submit',
@@ -589,4 +584,3 @@ return [
         'missing' => 'Coordinate non disponibili. Completa l’indirizzo e usa “Aggiorna da indirizzo” nella sezione Coordinate.',
     ],
 ];
-

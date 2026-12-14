@@ -284,10 +284,8 @@ class ClientsTable extends TechPlannerBaseTable
 
                     // Le sessioni sono aggiornate: la tabella deve riqueryare
                     // con withDistance() e ordinare per distanza.
-                    $livewire->tableSortColumn = 'distance';
-                    $livewire->tableSortDirection = 'asc';
                     $livewire->dispatch('coordinates-updated');
-                    $livewire->resetTable();
+                    $livewire->applyDistanceSort();
 
                     Notification::make()
                         ->success()
