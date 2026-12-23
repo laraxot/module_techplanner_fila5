@@ -1,42 +1,37 @@
 # TechPlanner — pianificazione tecnica
 
-Modulo di dominio per aziende di servizi tecnici: pianificazione e gestione di verifiche e controlli su dispositivi (anche elettromedicali e radiologici), clienti, appuntamenti e lavoratori.
+**Il mattoncino Laraxot per chi fa verifiche e controlli tecnici periodici: clienti, dispositivi, scadenze, appuntamenti e lavoratori in un unico ciclo.**
 
 ## Perché esiste
 
-Chi fa verifiche periodiche su dispositivi deve tenere insieme clienti, scadenze, controlli e referenti: TechPlanner è il mattoncino Laraxot che modella questo dominio una volta sola, riusabile nelle basi di settore.
+Aziende di servizi tecnici (verifiche elettromedicali, controlli radiologici/intraorali, autorizzazioni sanitarie) vivono di scadenze: ogni dispositivo va controllato entro una data, da un lavoratore, presso un cliente con referente legale e direttore sanitario. TechPlanner modella questo dominio una volta sola, riusabile nelle basi di settore, invece di rifarlo in ogni gestionale.
 
-## Cosa fa
+## Cosa fa (verificato nel codice)
 
-- Modelli verificati in `app/Models`: `Client`, `Device`, `Machine`, `Appointment`, `DeviceVerification`, `ElectromedicalControl`, `RxControl`, `HealthAuthorizationControl`, `IntraoralControl`, `Worker`, `LegalOffice`, `LegalRepresentative`, `MedicalDirector`, `Location`, `PhoneCall`, `ContactMessage`.
-- Risorse Filament e pannello amministrativo (provider in `module.json`).
-- Struttura modulo completa: `config/`, `database/`, `lang/`, `resources/`, `routes/`, `tests/`, `docs/`.
+- **Clienti e referenti**: `Client`, `LegalRepresentative`, `LegalOffice`, `MedicalDirector`, `Location`, con coordinate e mappa (widget cliente, azione aggiornamento coordinate).
+- **Dispositivi e verifiche**: `Device`, `Machine`, `DeviceVerification` e controlli tipizzati (`ElectromedicalControl`, `RxControl`, `IntraoralControl`, `HealthAuthorizationControl`, `OtherControl`, base `Control`).
+- **Pianificazione**: `Appointment` con controllo conflitti (`CheckAppointmentConflictAction`), durata e workflow; `Worker`, `Participant`, `Event`.
+- **Contatti**: `PhoneCall`, `ContactMessage`, template mail (Resource Filament dedicata).
+- **Pannello Filament**: Resource per appuntamenti, clienti, controlli, dispositivi, sedi legali, referenti, direttori sanitari, telefonate, messaggi e template; Dashboard, widget appuntamenti del giorno, controlli in scadenza, dispositivi dovuti (etichette `lang/it`).
+- **Policy** per modello in `app/Models/Policies/` (base `TechPlannerBasePolicy`).
 
-## Confini — cosa non fa
+## Confini
 
-- Non è la base TechPlanner (`base_techplanner_fila5`): questo è il modulo di dominio che la base monta.
-- Non gestisce utenti/ruoli (User), notifiche (Notify) né documenti/firma (Media): li usa dall’app ospite secondo i confini Laraxot.
-- Preventivi e fatturazione, se serviranno, vivono in Billing (confine Marco 23/12/2026), non qui.
-
-## Stack e requisiti
-
-- Laravel con Filament 5, moduli nwidart.
-- `tightenco/parental ^1.6` dichiarato in `composer.json` (`laraxot/module_techplanner_fila5`, MIT).
+- Notifiche e messaggi al cliente: **Notify** (WhatsApp/Email sono canali Notify).
+- Documenti, allegati e firma: **Media**.
+- Clienti come anagrafica commerciale generica: **Customer**; qui il cliente è il soggetto tecnico delle verifiche.
+- Preventivi, fatture e SDI: **Billing**. Personale contrattuale: **Employee** (`Worker` è il tecnico pianificato).
+- Mappe/geocoding: **Geo** (dipendenza dichiarata in `module.json` con Xot, UI, User, Notify, Media, Lang).
 
 ## Installazione e uso
 
-Si installa come modulo nwidart dentro una base Laraxot (tipicamente `base_techplanner_fila5`) e si usa dal pannello Filament dell’app ospite. Dettagli in `docs/`.
+Modulo nwidart montato come submodule nella base ospite (tipicamente `base_techplanner_fila5`), percorso `laravel/Modules/TechPlanner`, branch `dev`. Si usa dal pannello Filament dell'app ospite. Dipendenza Composer dichiarata: `tightenco/parental`.
 
 ## Documentazione
 
-Documentazione in `docs/`; changelog in `CHANGELOG.md`.
+- [docs/](docs/) — indice, ADR, API reference e audit del modulo.
+- [docs/manuals/](docs/manuals/) — manuali utente, admin e superadmin.
 
-## Sviluppo
+## Stack e licenza
 
-- Branch di lavoro: `dev`.
-- Prima di modificare: leggere `docs/` se presente e rispettare le convenzioni Laraxot (moduli grandi e chiari, niente duplicati di dominio).
-- Contributi via issue e pull request su GitHub, con descrizione del cambiamento e verifica effettuata.
-
-## Licenza
-
-MIT (dichiarata in `composer.json` e `LICENSE`).
+PHP ^8.3, Laravel, Filament 5, modulo nwidart/laravel-modules. Licenza MIT (`composer.json` e `LICENSE`).
