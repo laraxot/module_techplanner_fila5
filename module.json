@@ -1,8 +1,19 @@
 {
     "name": "TechPlanner",
     "alias": "techplanner",
-    "description": "Modulo per la gestione e pianificazione tecnica: clienti, appuntamenti, dispositivi, verifiche e controlli, referenti legali e direttori sanitari",
-    "keywords": [],
+    "description": "Modulo TechPlanner per Laraxot: pianificazione tecnica di verifiche e controlli su dispositivi, clienti, appuntamenti e lavoratori. Filament 5.",
+    "keywords": [
+        "technical-planning",
+        "inspections",
+        "medical-devices",
+        "scheduling",
+        "appointments",
+        "laravel",
+        "laravel-module",
+        "filament",
+        "laraxot",
+        "php"
+    ],
     "priority": 0,
     "active": 1,
     "order": 50,
@@ -12,6 +23,14 @@
     ],
     "aliases": {},
     "files": [],
-    "requires": ["Xot", "UI", "User", "Geo", "Notify", "Media", "Lang"],
+    "requires": [
+        "Xot",
+        "UI",
+        "User",
+        "Geo",
+        "Notify",
+        "Media",
+        "Lang"
+    ],
     "phpVersion": "^8.3"
 }
