@@ -35,3 +35,27 @@ it('keeps module config to domain files only, no base config copies', function (
     // solo techplanner.contact.* (+ techplanner.name da config.php).
     expect($files)->toBe(['config.php', 'contact.php']);
 });
+
+it('does not grow duplicate create_profiles migrations beyond the ratchet', function (): void {
+    // Census riverificato 2026-12-28 su base fresco: 10 in Blog(2)+TechPlanner(2)+User(6),
+    // proprietario User. Ratchet: mai una nuova finche Marco non approva il piano dati (ramo C).
+    // In clone modulo standalone il conteggio e 0; in base conta tutti i moduli fratelli.
+    $count = 0;
+    foreach (glob(dirname(tpP0ModulePath()).'/*/database/migrations/*create_profiles_table.php') ?: [] as $f) {
+        $count++;
+    }
+    expect($count)->toBeLessThanOrEqual(10);
+});
+
+it('freezes Client billing fields until Billing/Customer are mounted', function (): void {
+    // Congelati esistenti (Billing/Customer assenti, dati da non distruggere):
+    // sdi_code, vat_number, fiscal_code, tax_code, pec, website.
+    // is_banned = escluso operativo TechPlanner, non ban account.
+    // Vietati NUOVI campi fatturazione/preventivi su Client.
+    $client = (string) file_get_contents(tpP0ModulePath('app/Models/Client.php'));
+    foreach (['invoice_', 'quotation', 'preventivo'] as $forbidden) {
+        expect(str_contains($client, $forbidden))->toBeFalse($forbidden);
+    }
+    expect(is_dir(dirname(tpP0ModulePath()).'/Billing'))->toBeFalse()
+        ->and(is_dir(dirname(tpP0ModulePath()).'/Customer'))->toBeFalse();
+});
