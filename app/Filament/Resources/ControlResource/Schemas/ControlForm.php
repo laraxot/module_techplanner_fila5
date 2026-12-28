@@ -18,6 +18,12 @@ use Modules\TechPlanner\Models\Worker;
 use Modules\Xot\Actions\Cast\SafeStringCastAction;
 use Modules\Xot\Filament\Resources\Schemas\XotBaseResourceForm;
 
+/**
+ * Form controllo tecnico (device / tipo / checklist).
+ *
+ * @see docs/ui-ux-audit.md Sezioni form, sezioni riusabili, policy etichette
+ * @see lang/it/control_form.php Chiavi etichette (no stringhe hardcoded nel form)
+ */
 class ControlForm extends XotBaseResourceForm
 {
     /**
@@ -68,21 +74,22 @@ class ControlForm extends XotBaseResourceForm
             'checklist' => Repeater::make('checklist')
                 ->statePath('metadata.checklist')
                 ->schema([
-                    TextInput::make('item')->label('Voce checklist')->required()->columnSpan(2),
+                    TextInput::make('item')
+                        ->required()
+                        ->columnSpan(2),
                     Select::make('result')
                         ->options([
-                            'ok' => 'OK',
-                            'ko' => 'KO',
-                            'na' => 'N/A',
-                        ])
-                        ->label('Esito'),
-                    TextInput::make('note')->label('Nota')->maxLength(255),
+                            'ok' => __('techplanner::control_form.checklist.result_ok'),
+                            'ko' => __('techplanner::control_form.checklist.result_ko'),
+                            'na' => __('techplanner::control_form.checklist.result_na'),
+                        ]),
+                    TextInput::make('note')->maxLength(255),
                 ])
                 ->columns(4)
                 ->defaultItems(0)
-                ->addActionLabel('Aggiungi voce checklist')
+                ->addActionLabel(__('techplanner::control_form.checklist.add_action'))
                 ->columnSpanFull()
-                ->helperText('Checklist del controllo (es. controlli VSE/IEC 60601, qualità radiologica, requisiti autorizzazione sanitaria).'),
+                ->helperText(__('techplanner::control_form.checklist.helper')),
         ];
     }
 }
