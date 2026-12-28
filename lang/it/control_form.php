@@ -65,13 +65,13 @@ return [
             'description' => '',
         ],
         'checklist' => [
-            'label' => 'checklist',
+            'label' => 'Checklist',
             'placeholder' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'item' => [
-            'label' => 'Voce',
+            'label' => 'Voce checklist',
             'placeholder' => '',
             'helper_text' => '',
             'description' => '',
@@ -82,5 +82,12 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
+    ],
+    'checklist' => [
+        'result_ok' => 'OK',
+        'result_ko' => 'KO',
+        'result_na' => 'N/A',
+        'add_action' => 'Aggiungi voce checklist',
+        'helper' => 'Checklist del controllo (es. VSE/IEC 60601, qualità radiologica, autorizzazione sanitaria).',
     ],
 ];
