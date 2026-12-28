@@ -1,6 +1,6 @@
 # TechPlanner Module Documentation
 
-Panoramica di business del modulo. Indice di navigazione: [index.md](index.md); manuale d'uso: [manual/manuale-uso.md](manual/manuale-uso.md).
+Panoramica di business del modulo. Indice di navigazione: [index.md](index.md); manuale d'uso: [manuals/manuale-uso.md](manuals/manuale-uso.md).
 ## 🎯 Business Overview
 The TechPlanner module is a comprehensive business management system designed for technical service companies, particularly those dealing with device inspection, maintenance, and compliance in regulated environments such as healthcare. It provides a complete solution for:
 - **Client Management**: Complete client lifecycle from registration to ongoing service
@@ -190,14 +190,14 @@ All Filament resources follow the XotBaseResource pattern:
 - **API Endpoints**: External integration points
 ## 📖 Additional Documentation
 ### Technical Documentation
-- [Model Relationships](./models-and-relationships.md) - Detailed model structure
-- [Filament Resources](./filament-resources.md) - UI component documentation
-- [Business Logic](./business-logic.md) - Core business processes
-- [API Documentation](./api-documentation.md) - Integration endpoints
-- [Config Icon Key Analysis](./filament/config-icon-key-analysis.md) - Configurazione chiave `icon` nel config.php
+- [Model Relationships](models-and-relationships.md) - Detailed model structure
+- [Filament Resources](filament-resources.md) - UI component documentation
+- [Business Logic](business-logic.md) - Core business processes
+- [API Documentation](api-documentation.md) - Integration endpoints
+- [Config Icon Key Analysis](wiki/config-icon-key-analysis.md) - Configurazione chiave `icon` nel config.php
 ### Quality Assurance
-- [PHPStan Complete Fixes 2025](./phpstan/phpstan-complete-fixes.md) - ✅ **COMPLETE SUCCESS**: All PHPStan errors resolved (0 errors)
-- [Testing Documentation](./testing/) - Test coverage and strategies
+- [PHPStan Complete Fixes 2025](testing/phpstan-complete-fixes.md) - ✅ **COMPLETE SUCCESS**: All PHPStan errors resolved (0 errors)
+- [Testing Documentation](testing/) - Test coverage and strategies
 - [Type Safety Guidelines](../Xot/docs/filament-component-type-safety.md) - Filament v4 compliance
 ## 🚀 Quick Start Guide
 ### Prerequisites

@@ -26,11 +26,12 @@ eccezioni: `README.md`, `index.md`, `0000-template.md`. Ogni ADR ha le sezioni `
 - [0003](0003-contact-form-archive-then-forward.md) — archivio prima, «inviato» solo se la mail parte; nessun default per casella e retention (accepted).
 - [0004](0004-controls-single-table-parental.md) — `controls` + `control_type`, cadenza automatica di 12 mesi (accepted).
 - [0006](0006-client-module-owns-site-identity.md) — TechPlanner è il modulo cliente: logo, icone e personalizzazioni di sottana.com qui, mai nei moduli condivisi (accepted).
+- [0007](0007-client-profiles-boundary.md) — confine Client e profiles duplicate: freeze Billing/Customer, ratchet profiles, piano dati a Marco (accepted).
 
 La politica MFA del dominio è condivisa con Xot e si applica qui tramite
 `config/local/techplanner/xra.php`: [Xot ADR 0047](../../../Xot/docs/adr/0047-mfa-mode-per-domain.md).
 
-Elenco con stato e conferma: [index.md](index.md).
+Elenco con stato e conferma: [index.md](README.md#consolidato-da-docsadrindexmd).
 
 ## Harness minimo: ownership, evidenza e recupero (2026-11-27)
 
@@ -40,3 +41,33 @@ Questo indice appartiene a **module_techplanner_fila5**: ogni decisione su codic
 - **BMAD**: la story owner-local conserva `scope`, `must_not_change`, `evidence`, `approval_required` nei cambi rischiosi.
 - **ECC**: nessun marker di merge; distinguere la prova eseguita dal semplice riferimento a un test; se la conferma non è disponibile segnare `non eseguita`.
 - **Second Brain**: QMD/Graphify e `.harness/memory/{facts,lessons}.md` sono puntatori a evidenza datata, non copie degli ADR. [Runbook](https://github.com/laraxot/base_ptvx_fila5/blob/dev/docs/harness/README.md) · [Rollout #15](https://github.com/laraxot/base_ptvx_fila5/issues/15).
+
+
+---
+
+## Consolidato da `docs/adr/index.md`
+
+---
+title: "Indice degli ADR — TechPlanner"
+type: index
+module: TechPlanner
+status: active
+updated: 2026-12-10
+---
+
+# Indice degli ADR — TechPlanner
+
+| ADR | Stato | Perché | Conferma |
+|---|---|---|---|
+| [0001-techplanner-owns-planning-domain](0001-techplanner-owns-planning-domain.md) | accepted | TechPlanner è l'owner di clienti, controlli e appuntamenti; i moduli condivisi forniscono solo contratti e integrazioni. | `phpstan analyse Modules/TechPlanner` e i test Pest del modulo |
+| [0002-appointment-conflict-half-open-at-form-level](0002-appointment-conflict-half-open-at-form-level.md) | accepted | Il doppio appuntamento del tecnico si blocca nel form, con intervallo semiaperto `[inizio, fine)`. | Sì: `CheckAppointmentConflictActionTest.php`, 6 casi |
+| [0003-contact-form-archive-then-forward](0003-contact-form-archive-then-forward.md) | accepted | Il form archivia prima e dice «inviato» solo se la mail è partita; nessun default per casella e retention. | Sì: `--group=TP-CONTACT-DELIVER-INV-*`, `TP-CONTACT-SUBMIT-INV-*`, `TP-CONTACT-PURGE-INV-*` |
+| [0004-controls-single-table-parental](0004-controls-single-table-parental.md) | accepted | I controlli periodici sono una tabella sola con figli Parental per tipo (`controls` + `control_type`). | Sì: `ControlTest.php` |
+| [0005-device-verifications-schema-compatibility](0005-device-verifications-schema-compatibility.md) | accepted | Gli ambienti legacy vengono riallineati in modo additivo: le colonne mancanti sono nullable, `status` e i record storici restano intatti. | Sì: `DeviceVerificationsLegacyTableTest.php` (4 invarianti) |
+| [0006-client-module-owns-site-identity](0006-client-module-owns-site-identity.md) | accepted | TechPlanner è il modulo cliente di sottana.com: personalizzazioni qui o nel tenant, mai nei moduli condivisi. | Sì: `SiteIdentityStaysInClientModuleTest.php`, `SiteIconsContractTest.php` |
+
+Decisione dettagliata: [0005-device-verifications-schema-compatibility](0005-device-verifications-schema-compatibility.md).
+
+Decisione condivisa applicata al dominio: [Xot 0047 — MFA per dominio](../../../Xot/docs/adr/0047-mfa-mode-per-domain.md). TechPlanner usa `optional`: provider TOTP disponibile, attivazione dal profilo.
+
+Formato e regole: [README](README.md).

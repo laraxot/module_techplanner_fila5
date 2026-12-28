@@ -7,8 +7,8 @@ module: TechPlanner
 tags: [bmad, geo, clients, distance, filament]
 qmd: "techplanner clients distance sorting coordinates withDistance GeoTrait ListClients"
 related:
-  - ../wiki/entities/client.md
-  - ../wiki/audits/module-techplanner-audit.md
+  - ../wiki/client.md
+  - ../audits/module-techplanner-audit.md
 ---
 
 # Clients distance sorting restored on ListClients

@@ -3,7 +3,7 @@
 **Module**: TechPlanner
 **Status**: Active Development
 **Last Updated**: 2026-11-06
-**Fonte strategica**: [analisi competitor FSM/CMMS](../../../../docs/research/market-fsm-competitors-research.md) e [concept competitor-landscape](./wiki/concepts/competitor-landscape.md)
+**Fonte strategica**: [analisi competitor FSM/CMMS](../../../../docs/research/market-fsm-competitors-research.md) e [concept competitor-landscape](wiki/competitor-landscape.md)
 
 ## Contest
 
@@ -75,8 +75,8 @@ generici non hanno gli oggetti di conformità.
 - Story: `stories/0008-controls-expiry-workflow.story.md`,
   `stories/0009-unified-controls-parental.story.md`,
   `stories/0007-clients-distance-sort.story.md`
-- Wiki: `wiki/entities/control.md`, `wiki/entities/client.md`,
-  `wiki/concepts/competitor-landscape.md`
+- Wiki: `wiki/control.md`, `wiki/client.md`,
+  `wiki/competitor-landscape.md`
 
 ## Governance milestone su GitHub (2026-11-28)
 
@@ -89,4 +89,17 @@ Il backlog di prodotto viene distribuito in sei milestone di **rilascio/capabili
 - **M2.2 — Checklist controlli versionate**: [#12](https://github.com/laraxot/module_techplanner_fila5/issues/12).
 - **M3 — KPI e reporting audit-ready**: [#7](https://github.com/laraxot/module_techplanner_fila5/issues/7).
 
-Stato effettivo e procedure: [GitHub Operations index](github-ops/00-index.md), epic [#2](https://github.com/laraxot/module_techplanner_fila5/issues/2). Le milestone oggi esistenti sono soltanto `PHPStan level 10 zero errori` e `Harness docs standardization`.
+Stato effettivo e procedure: [GitHub Operations index](wiki/github-operations.md#consolidato-da-docsgithub-ops00-indexmd), epic [#2](https://github.com/laraxot/module_techplanner_fila5/issues/2). Le milestone oggi esistenti sono soltanto `PHPStan level 10 zero errori` e `Harness docs standardization`.
+
+
+---
+
+## Consolidato da `docs/changelog.md`
+
+# Changelog
+
+All notable changes to `:package_name` will be documented in this file.
+
+## 1.0.0 - 202X-XX-XX
+
+- initial release

@@ -59,3 +59,26 @@ it('freezes Client billing fields until Billing/Customer are mounted', function 
     expect(is_dir(dirname(tpP0ModulePath()).'/Billing'))->toBeFalse()
         ->and(is_dir(dirname(tpP0ModulePath()).'/Customer'))->toBeFalse();
 });
+
+it('keeps docs under the 100 markdown / 10 subfolder cap', function (): void {
+    // Consolidamento lossless 2026-12-28: 116 .md/25 sottocartelle -> 93/8,
+    // manifest heading in docs/wiki/docs-consolidation-manifest.md.
+    // Cap Marco: ogni docs/ modulo/tema <=100 .md e <=10 sottocartelle ricorsive.
+    $md = 0;
+    $dirs = [];
+    $it = new RecursiveIteratorIterator(
+        new RecursiveDirectoryIterator(tpP0ModulePath('docs'), FilesystemIterator::SKIP_DOTS),
+        RecursiveIteratorIterator::SELF_FIRST
+    );
+    foreach ($it as $file) {
+        if ($file->isDir()) {
+            $dirs[] = $file->getPathname();
+        } elseif (str_ends_with($file->getFilename(), '.md')) {
+            $md++;
+        }
+    }
+    expect($md)->toBeLessThanOrEqual(100)
+        ->and(count($dirs))->toBeLessThanOrEqual(10)
+        ->and(is_file(tpP0ModulePath('docs/wiki/docs-consolidation-manifest.md')))->toBeTrue()
+        ->and(is_file(tpP0ModulePath('docs/adr/0007-client-profiles-boundary.md')))->toBeTrue();
+});

@@ -9,7 +9,7 @@ related:
   - ../../../../../docs/audit/BACKLOG_AND_ROADMAP.md
   - ../../../../../docs/audit/RELEASE.md
   - ./0006-device-verifications-fix.story.md
-  - ../manual/manuale-uso.md
+  - ../manuals/manuale-uso.md
 ---
 
 # Story: TechPlanner pronto al rilascio

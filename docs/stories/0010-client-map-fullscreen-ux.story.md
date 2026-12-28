@@ -7,7 +7,7 @@ created: 2026-11-09
 updated: 2026-11-09
 tags: [techplanner, geo, map, leaflet, fullscreen, ui-ux, filament]
 related:
-  - ../wiki/concepts/client-map.md
+  - ../wiki/client-map.md
   - ../../../../Geo/resources/views/filament/widgets/base-map.blade.php
 ---
 

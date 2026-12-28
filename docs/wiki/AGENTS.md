@@ -146,6 +146,76 @@ Related:
 
 ## Related Documentation
 
-- [Project Wiki Integration](../../docs/wiki/README.md)
-- [Project Wiki Agent Instructions](../../docs/wiki/AGENTS.md)
+- [Project Wiki Integration](index.md)
+- [Project Wiki Agent Instructions](AGENTS.md)
 - [Module Documentation](../README.md)
+
+
+---
+
+## Consolidato da `docs/no-ai-tool-scaffold-dirs.md`
+
+---
+title: No AI/tool scaffold directories in module tree
+---
+
+# Perché queste cartelle non devono esistere qui
+
+Regola canonica: [module-theme-root-cleanup.md — Rule 5](../../../../../docs/wiki/rules/module-theme-root-cleanup.md).
+
+Rimosse in questo modulo: `_docs/`, `scripts/`, `bashscripts/`, `docs/archive|archived|legacy|workbench/`, `.circleci/`, `.claude-audit/`, `tests/.claude-audit/`, `_bmad-output/`, `test-results/`, `.devcontainer/`, `.kilocode/`, `.kiro/`, `.ralph/` (dove presenti) e aggiunte al `.gitignore` di questo modulo.
+
+**Perché**: questo modulo vive anche come repo Git indipendente (multi-repo); ogni agente/tool AI o pipeline CI che gira in quella root scrive lì la propria cache/scaffold locale (skill `.kiro/`, output `_bmad-output/`, stato `.ralph/`, audit `.claude-audit/`, log `test-results/`), ignorando che quella root è in realtà un sotto-albero del monorepo con le proprie convenzioni: `docs/` unica per la conoscenza riusabile, `bashscripts/` unica alla root del monorepo, `build/` unico per gli artefatti generati. Un secondo posto per la stessa categoria di contenuto è entropia, non struttura — se il tool lo rigenera, il `.gitignore` aggiornato lo tiene fuori dal tracking invece di doverlo ripulire ogni sessione.
+
+
+---
+
+## Consolidato da `docs/prompts/01.md`
+
+ sbagliato !
+ 'address' => AddressSection::make('address')
+                ->extraComponents([
+                    ClientCoordinatesSection::make()
+                        ->heading(__('techplanner::client.sections.coordinates.label'))
+                        ->description(__('techplanner::client.sections.coordinates.description')),
+                    View::make('techplanner::filament.forms.client-location-map')
+                        ->viewData(static fn (?Model $record): array => [
+                            'client' => $record,
+                            'asset_base' => asset('assets/geo/assets'),
+                        ])
+                        ->columnSpanFull(),
+                ]),
+ogni indirizzo ha latitudine e longitudine e la mappa percio' dovevi migliorare AddressSection , e  ricorda che il modulo geo non dipende dal modulo techplanner e ci sono altri progetti che hanno il modulo geo  ma non il modulo techplannet, cerca di raggiungere la autocoscienza, di capire il perche' di capire il senso aumenta il tuo livello di padronanza , aumenta il tuo livello di confidenza, fa tutto con bmad + ecc + second brain + filament blueprint
+
+
+--------------------
+sbagliato !
+
+  protected function setUp(): void
+    {
+        parent::setUp();
+        // Passiamo una Closure a schema() per rispettare la firma di Filament\Schemas
+        // Ogni indirizzo ha coordinate e mappa: la sezione le include di default.
+        $this->schema(fn (): array => array_merge(
+            $this->getFormSchema(),
+            [
+                CoordinatesSection::make(),
+                View::make('geo::filament.forms.components.location-map')
+                    ->viewData(static fn (?Model $record): array => [
+                        'record' => $record,
+                        'asset_base' => asset('assets/geo/assets'),
+                    ])
+                    ->columnSpanFull(),
+            ],
+            $this->extraComponents,
+        ));
+        $this->columns(3);
+    }
+
+per aggiungere le coordinate e la mappa dovevi intervenire in AddressItemEnum ! e  ricorda che il modulo geo non dipende dal modulo techplanner e ci sono altri progetti che hanno il modulo geo  ma non il modulo techplannet, cerca di raggiungere la autocoscienza, di capire il perche' di capire il senso aumenta il tuo livello di padronanza , aumenta il tuo livello di confidenza, fa tutto con bmad + ecc + second brain + filament blueprint
+
+
+
+https://github.com/laraxot/module_techplanner_fila5/milestones ci devono essere minimo 10 milestone, e ogni milestone deve avere minimo 10 issues e 10 discussions
+
+https://github.com/laraxot/base_techplanner_fila5/milestones ci devono essere minimo 10 milestone, e ogni milestone deve avere minimo 10 issues e 10 discussions

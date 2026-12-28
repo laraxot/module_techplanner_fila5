@@ -45,11 +45,11 @@ Esistono gia' `app/Filament/Imports/ClientImporter.php` e `DeviceImporter.php` (
 - Issue: TODO (gh non installato su questa macchina)
 - Discussion: TODO
 
-Dev story: [phpstan-cleanup-techplanner.dev.md](./phpstan-cleanup-techplanner.dev.md)
+Dev story: [phpstan-cleanup-techplanner.dev.md](phpstan-cleanup-techplanner.dev.md)
 
 
 ## Wave 2026-11-17
 
 Inventory `/tmp/phpstan-wave/TechPlanner.tsv`: **76 → 0**.
 
-Dettaglio: [phpstan-generics-cleanup.md](../wiki/concepts/phpstan-generics-cleanup.md).
+Dettaglio: [phpstan-generics-cleanup.md](../wiki/phpstan-generics-cleanup.md).

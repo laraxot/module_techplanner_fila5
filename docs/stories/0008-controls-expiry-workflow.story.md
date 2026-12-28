@@ -7,9 +7,9 @@ module: TechPlanner
 tags: [bmad, ecc, controls, preventive-maintenance, notifications, competitor-analysis]
 qmd: "techplanner controls expiry next_control_date recurrence alerts competitor fsm"
 related:
-  - ../wiki/entities/control.md
-  - ../wiki/entities/client.md
-  - ../wiki/concepts/competitor-landscape.md
+  - ../wiki/control.md
+  - ../wiki/client.md
+  - ../wiki/competitor-landscape.md
   - ../../../../../docs/research/market-fsm-competitors-research.md
   - 0009-unified-controls-parental.story.md
   - 0007-clients-distance-sort.story.md

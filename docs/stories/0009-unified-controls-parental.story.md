@@ -38,7 +38,7 @@ Existing `DeviceVerification` remains legacy until a data migration is verified.
 - `Modules/TechPlanner/database/migrations/*controls*`
 - `Modules/TechPlanner/app/Filament/Resources/ControlResource/**`
 - `Modules/TechPlanner/tests/Unit/Models/Control*`
-- `Modules/TechPlanner/docs/wiki/entities/control.md`
+- `Modules/TechPlanner/docs/wiki/control.md`
 
 ## Out of scope
 

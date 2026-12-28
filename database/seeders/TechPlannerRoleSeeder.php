@@ -13,7 +13,7 @@ use Modules\User\Models\Role;
  *
  * Senza questi ruoli la default-deny di TechPlannerBasePolicy lascia passare
  * solo super-admin: census 2026-12-27, nessun seeder di produzione li creava
- * (solo docs/manual/seed-demo.php). Prototipo: Modules\User RoleSeeder
+ * (solo docs/manuals/seed-demo.php). Prototipo: Modules\User RoleSeeder
  * (Role::firstOrCreate, guard web). Non assegna ruoli a nessun utente:
  * l'assegnazione resta una decisione del titolare.
  */

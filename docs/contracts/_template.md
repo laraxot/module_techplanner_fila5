@@ -37,4 +37,3 @@ Gli ID sono stabili: un test Pest li usa come `group` (`--group=<MODULE>-INV-1`)
 ## Non fa
 
 - <confine esplicito del contratto>
-

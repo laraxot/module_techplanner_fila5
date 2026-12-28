@@ -160,7 +160,7 @@ related:
 
 - Ricerca FSM/CMMS (Jobber, ServiceTitan, Simpro, Radix+, Romaldent, ADonePRO,
   CMMS Medical, ecc.): report `docs/research/market-fsm-competitors-research.md`
-- Nuova pagina concept: [competitor-landscape.md](./concepts/competitor-landscape.md)
+- Nuova pagina concept: [competitor-landscape.md](competitor-landscape.md)
 - Expiry workflow controlli: widget, reminder giornaliero, auto-cadenza
   `next_control_date`, filtri — story `0008-controls-expiry-workflow.story.md`
 - Fix: `control.php` lang (placeholder `control.navigation`) + icona svg
@@ -169,7 +169,7 @@ related:
 ## [2026-06-06] bootstrap | wiki modulo dominio business
 
 - Creato `docs/wiki/` con index, concepts, entities, harness
-- Sintesi: [techplanner-business-domain.md](./concepts/techplanner-business-domain.md)
+- Sintesi: [techplanner-business-domain.md](techplanner-business-domain.md)
 - Entità: Client, Device, Appointment
 - QMD collection: `tp-mod-techplanner-wiki`
 - Remote modulo: `laraxot/module_techplanner_fila5` (monorepo owner fino a repo modulo pubblicato)
@@ -186,7 +186,7 @@ related:
 
 ## 2026-11-19 — clients: ultimo appuntamento + filtro per tipo
 
-- **Decisione** ([concepts/last-appointment-purpose.md](./concepts/last-appointment-purpose.md)): il "per cosa" dell'appuntamento si deriva dai `controls.appointment_id` + `control_type` — nessun campo `type` nuovo su `appointments`.
+- **Decisione** ([concepts/last-appointment-purpose.md](last-appointment-purpose.md)): il "per cosa" dell'appuntamento si deriva dai `controls.appointment_id` + `control_type` — nessun campo `type` nuovo su `appointments`.
 - **Modello**: `Client::latestAppointment()` (hasOne `latestOfMany('date')`), `Appointment::controls()` (hasMany).
 - **Tabella clienti**: colonna `last_appointment` (data + tipi controllo, eager-load `latestAppointment.controls` in `ListClients::getTableQuery`) e `SelectFilter last_appointment_type` (enum + `none` = mai visitati; `whereHas` su `latestAppointment` → solo ultimo appuntamento).
 - **i18n**: `client.fields.last_appointment` + `client.filters.last_appointment_type` in it/en/de/es.

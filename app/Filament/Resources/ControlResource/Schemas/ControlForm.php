@@ -21,7 +21,7 @@ use Modules\Xot\Filament\Resources\Schemas\XotBaseResourceForm;
 /**
  * Form controllo tecnico (device / tipo / checklist).
  *
- * @see docs/ui-ux-audit.md Sezioni form, sezioni riusabili, policy etichette
+ * @see docs/audits/ui-ux-audit.md Sezioni form, sezioni riusabili, policy etichette
  * @see lang/it/control_form.php Chiavi etichette (no stringhe hardcoded nel form)
  */
 class ControlForm extends XotBaseResourceForm
