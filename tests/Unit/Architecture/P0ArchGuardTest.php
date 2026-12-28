@@ -27,3 +27,11 @@ it('has no unnamed lang file in any locale', function (): void {
     }
     expect($found)->toBe([]);
 });
+
+it('keeps module config to domain files only, no base config copies', function (): void {
+    $files = array_map('basename', glob(tpP0ModulePath('config/*.php')) ?: []);
+    sort($files);
+    // Consumatori reali riverificati 2026-12-28 su modulo e base fresco:
+    // solo techplanner.contact.* (+ techplanner.name da config.php).
+    expect($files)->toBe(['config.php', 'contact.php']);
+});
